@@ -1,0 +1,101 @@
+{
+ "ma": "TT-20",
+ "ten_tap": "Phiến đá giải mã Ai Cập",
+ "ten_tap_en": "The Stone That Unlocked Egypt",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 7. Ai Cập và Lưỡng Hà cổ đại"
+ },
+ "nguon_mo_rong": [
+  "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/",
+  "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations",
+  "https://www.livescience.com/60154-rosetta-stone.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chi tiết ngất xỉu được kể lại qua gia đình nhà nghiên cứu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn một nghìn năm, không ai trên đời đọc được những chữ này. Cho tới khi có người đào trúng… một hòn đá!",
+     "For over a thousand years nobody on Earth could read these signs. Until someone dug up… a stone!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1799, lính Pháp tìm thấy nó ở Rô-dét-ta, Ai Cập. Một nội dung, khắc bằng ba kiểu chữ: chữ tượng hình, chữ bình dân, và chữ Hi Lạp cổ. Khoan! Chữ Hi Lạp thì… đọc được!",
+     "In 1799 French soldiers found it at Rosetta, Egypt. One text in three scripts: hieroglyphs, everyday script and ancient Greek. Wait! Greek… we can read!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả châu Âu lao vào giải mã. Hai mươi ba năm trôi qua. Năm 1822, học giả Pháp Săm-pô-li-ông bỗng bật dậy:",
+     "All Europe raced to crack it. Twenty-three years went by. In 1822 the French scholar Champollion suddenly jumped up:"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Săm-pô-li-ông",
+     "Em tìm ra rồi!",
+     "I've got it!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người ta kể rằng, anh chạy đi báo cho anh trai, hét xong… ngất xỉu!",
+     "They say he ran to tell his brother, shouted, and… fainted!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Từ đó, những bức tường Ai Cập bắt đầu kể chuyện.",
+     "Since then, the walls of Egypt have been telling their stories."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu đọc được một bí mật cổ xưa, bạn muốn đọc gì?",
+     "If you could read one ancient secret, what would it be?"
+    ]
+   ]
+  }
+ ]
+}
