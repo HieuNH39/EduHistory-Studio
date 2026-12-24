@@ -1,0 +1,112 @@
+{
+ "ma": "TT-32",
+ "ten_tap": "Cả thành phố không thể ngừng nhảy",
+ "ten_tap_en": "The City That Couldn't Stop Dancing",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo"
+ },
+ "nguon_mo_rong": [
+  "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+  "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+  "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người ta nhảy múa suốt nhiều ngày… mà không dừng lại được!",
+     "People danced for days on end… and could not stop!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mùa hè năm 1518, ở thành phố Xtra-xbua, một phụ nữ bước ra phố, và… nhảy.",
+     "In the summer of 1518, in the city of Strasbourg, a woman stepped into the street and… danced."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một ngày. Hai ngày. Ba ngày. Rồi hàng chục người nhảy theo. Có tài liệu ghi tới bốn trăm người!",
+     "One day. Two days. Three days. Then dozens joined in. Some records mention four hundred people!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Quan thành phố",
+     "Cứ để họ nhảy, mệt rồi sẽ hết!",
+     "Let them dance. They'll tire and stop!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế là dựng sân khấu, thuê nhạc công. Kết quả… người nhảy càng đông hơn!",
+     "So they built a stage and hired musicians. The result… even more dancers!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cuối cùng, họ được đưa đi hành hương, và cơn nhảy múa tắt dần.",
+     "In the end the dancers were taken on a pilgrimage, and the mania faded away."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vì sao? Có nhà nghiên cứu cho là căng thẳng tập thể sau những năm đói kém, dịch bệnh. Đến nay vẫn là bí ẩn.",
+     "Why? Some researchers blame collective stress after years of hunger and disease. It is still a mystery."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bài nhạc nào khiến bạn không thể đứng yên?",
+     "Which song makes it impossible for you to stand still?"
+    ]
+   ]
+  }
+ ]
+}
