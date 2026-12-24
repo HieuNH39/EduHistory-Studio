@@ -1,0 +1,112 @@
+{
+ "ma": "TT-34",
+ "ten_tap": "Người đem bán… tháp Ép-phen",
+ "ten_tap_en": "The Man Who Sold the Eiffel Tower",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945"
+ },
+ "nguon_mo_rong": [
+  "https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower",
+  "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+  "https://www.mentalfloss.com/article/12809/smooth-operator-how-victor-lustig-sold-eiffel-tower"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện dựa theo các bài viết về Vích-to Lớt-xtích; một số chi tiết chỉ là lời kể. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Có kẻ từng đem bán tháp Ép-phen! Mà tháp… đâu phải của hắn!",
+     "A man once put the Eiffel Tower up for sale! Except… it wasn't his!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Pa-ri, năm 1925. Báo viết: tháp đã cũ, sửa rất tốn tiền. Kẻ lừa đảo Lớt-xtích đọc xong, nảy ra một ý.",
+     "Paris, 1925. Newspapers said the ageing tower cost a fortune to maintain. A swindler named Lustig read this and had an idea."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hắn làm giấy tờ giả, tự xưng là quan chức, mời mấy nhà buôn sắt vụn đến khách sạn sang.",
+     "He forged papers, posed as an official and invited scrap-metal dealers to a grand hotel."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lớt-xtích",
+     "Tháp sắp bị dỡ, bảy nghìn tấn sắt! Nhưng phải giữ bí mật nhé!",
+     "The tower is coming down. Seven thousand tons of iron! But keep it secret!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một người tin ngay, trả tiền. Lớt-xtích ôm tiền… biến mất!",
+     "One dealer believed him and paid. Lustig took the money… and vanished!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nạn nhân xấu hổ quá, không dám báo cảnh sát. Thế là ít lâu sau, hắn quay lại, bán lần nữa!",
+     "The victim was too ashamed to go to the police. So before long he came back and tried to sell it again!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lần này có người báo cảnh sát, hắn phải chạy trốn sang Mỹ.",
+     "This time someone told the police, and he fled to America."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Món hời khó tin? Kiểm tra đã! Bạn từng suýt bị lừa vụ nào?",
+     "A deal too good to be true? Check first! What scam nearly got you?"
+    ]
+   ]
+  }
+ ]
+}
