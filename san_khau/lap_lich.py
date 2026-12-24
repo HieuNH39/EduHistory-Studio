@@ -11,7 +11,9 @@ GIONG = {"kc": ("Anh Khôi", 1.05, 0), "Sứ giả": ("Minh Đức", 1.08, 0), "
          "Vua Lý Thánh Tông": ("Thiện Minh", 1.06, 0), "Săm-pô-li-ông": ("Adam", 1.1, 1), "Công chúa": ("Đoan Trang", 1.08, 1.5), "Lính Đức": ("Adam", 1.05, 0),
          "Bà nông dân": ("Kim Thanh", 1.08, -1), "Ga-ga-rin": ("Hải Đăng", 1.08, 0), "Vua Pháp": ("Minh Đức", 1.08, 0), "Mông-gôn-phi-ê": ("Đức Trí", 1.1, 0),
          "Quan nhà Minh": ("Minh Triết", 1.08, 0), "Hoàng đế nhà Minh": ("Minh Đức", 1.06, 0), "Pác-măng-chi-ê": ("Đức Trí", 1.08, 0), "Lính nhà Trần": ("Quốc Tuấn", 1.1, 0), "Phạm Ngũ Lão": ("Xuân Vĩnh", 1.06, 0), "Vua Nguyên": ("Phạm Tuyên", 1.06, 0),
-         "Mạc Đĩnh Chi": ("Hải Đăng", 1.06, 0), "Phùng Hưng": ("Quốc Tuấn", 1.05, 0), "Vua Trần": ("Thiện Minh", 1.05, 0), "Trần Quốc Toản": ("Mạnh Dũng", 1.06, 3), "Nông dân Úc": ("Kim Thanh", 1.1, 0), "Thiếu tá": ("Minh Đức", 1.1, 0), "Quan thành phố": ("Minh Triết", 1.06, 0)}
+         "Mạc Đĩnh Chi": ("Hải Đăng", 1.06, 0), "Phùng Hưng": ("Quốc Tuấn", 1.05, 0), "Vua Trần": ("Thiện Minh", 1.05, 0), "Trần Quốc Toản": ("Mạnh Dũng", 1.06, 3), "Nông dân Úc": ("Kim Thanh", 1.1, 0), "Thiếu tá": ("Minh Đức", 1.1, 0), "Quan thành phố": ("Minh Triết", 1.06, 0),
+         "Giáo sư": ("Thiện Minh", 1.05, 0), "Lớt-xtích": ("Adam", 1.1, 0), "Đô đốc Anh": ("Minh Đức", 1.08, -1), "Quốc vương": ("Hải Đăng", 1.08, 0), "Bác nông dân": ("Quốc Tuấn", 1.12, 1), "Lính Bô-lô-nha": ("Đức Trí", 1.1, 0), "Lính Mô-đê-na": ("Mạnh Dũng", 1.1, 0),
+         "Đinh Bộ Lĩnh": ("Mạnh Dũng", 1.06, 4), "Bà cụ": ("Kim Thanh", 1.03, -1.5), "Cao Bá Quát": ("Mạnh Dũng", 1.06, 2), "Người xin chức": ("Đức Trí", 1.12, 0), "Trần Thủ Độ": ("Xuân Vĩnh", 1.04, -.5)}
 
 def tach(cau):
     """→ (chữ đọc, danh sách từ: {w, cat, nhan, tieng})"""

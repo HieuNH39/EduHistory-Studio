@@ -250,3 +250,98 @@ chuyen("TT-32", "Cả thành phố không thể ngừng nhảy", "The City That 
   ["kc", "| Vì sao? Có nhà nghiên cứu cho là *căng thẳng tập thể* sau những năm đói kém, dịch bệnh. | Đến nay vẫn là {lap}*bí ẩn*."],
   ["kc", "| Bài nhạc nào khiến bạn không thể đứng yên?"]],
  ["People danced for days on end… and could not stop!", "In the summer of 1518, in the city of Strasbourg, a woman stepped into the street and… danced.", "One day. Two days. Three days. Then dozens joined in. Some records mention four hundred people!", "Let them dance. They'll tire and stop!", "So they built a stage and hired musicians. The result… even more dancers!", "In the end the dancers were taken on a pilgrimage, and the mania faded away.", "Why? Some researchers blame collective stress after years of hunger and disease. It is still a mystery.", "Which song makes it impossible for you to stand still?"], TD)
+
+# ---------------------------------------------------------------- đợt 3 (TT-33 → TT-40)
+chuyen("TT-33", "Chú chó đợi chủ gần mười năm", "The Dog Who Waited Nearly Ten Years", S9, "Bài 3. Châu Á từ năm 1918 đến năm 1945",
+ ["https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html", "https://en.wikipedia.org/wiki/Hachik%C5%8D", "https://www.worldhistory.org/image/21043/anniversary-of-hachikos-death/"], "lost-memories", ["pho"],
+ [["kc", "Chủ đã mất rồi… | mà chú chó này vẫn ra ga đợi, suốt {lap}*gần mười năm*!"],
+  ["kc", "| Nhật Bản, năm 1924. Chiều nào, Ha-chi-kô | cũng ra ga Si-bu-y-a *đón chủ*, một giáo sư đại học."],
+  ["Giáo sư", "| Ha-chi! Mình về nhà thôi!"],
+  ["kc", "| Tháng 5 năm 1925, giáo sư đột ngột *qua đời* khi đang làm việc. | Chiều hôm ấy, {gio}không ai bước ra."],
+  ["kc", "| Ha-chi-kô không biết. | Mùa hè, {tich}mùa thu, {tich}mùa đông… | chú vẫn đến, *nhìn từng người* đi qua."],
+  ["kc", "| Cả nước xúc động, góp tiền dựng {ding}*tượng đồng* ngay trước ga. | Ngày khánh thành, chú cũng có mặt!"],
+  ["kc", "| Nay, bức tượng ấy là chỗ hẹn nổi tiếng của *Tô-ky-ô*. | Còn bạn, bạn từng chờ ai lâu nhất là bao lâu?"]],
+ ["His master was gone… yet this dog kept waiting at the station for almost ten years!", "Japan, 1924. Every afternoon Hachiko went to Shibuya Station to meet his master, a university professor.", "Hachi! Let's go home!", "In May 1925 the professor died suddenly at work. That afternoon, no one stepped out.", "Hachiko didn't know. Summer, autumn, winter… he still came, looking at everyone who passed.", "The whole country was moved and raised money for a bronze statue in front of the station. Hachiko was there at the unveiling!", "Today the statue is one of Tokyo's best-known meeting spots. How long have you ever waited for someone?"], TD)
+
+chuyen("TT-34", "Người đem bán… tháp Ép-phen", "The Man Who Sold the Eiffel Tower", S9, "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+ ["https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower", "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/", "https://www.mentalfloss.com/article/12809/smooth-operator-how-victor-lustig-sold-eiffel-tower"], "atlas-vietnam", ["pho"],
+ [["kc", "Có kẻ từng đem bán *tháp Ép-phen*! | Mà tháp… {truot}*đâu phải của hắn*!"],
+  ["kc", "| Pa-ri, năm 1925. Báo viết: tháp đã cũ, sửa rất tốn tiền. | Kẻ lừa đảo Lớt-xtích đọc xong, {ding}*nảy ra một ý*."],
+  ["kc", "| Hắn làm giấy tờ giả, tự xưng là *quan chức*, | mời mấy nhà buôn sắt vụn đến khách sạn sang."],
+  ["Lớt-xtích", "| Tháp sắp bị dỡ, bảy nghìn tấn sắt! Nhưng phải *giữ bí mật* nhé!"],
+  ["kc", "| Một người tin ngay, {bop}*trả tiền*. | Lớt-xtích ôm tiền… {vut}*biến mất*!"],
+  ["kc", "| Nạn nhân xấu hổ quá, không dám báo cảnh sát. | Thế là ít lâu sau, hắn quay lại, {boom}*bán lần nữa*!"],
+  ["kc", "| Lần này có người báo cảnh sát, hắn phải {go}*chạy trốn* sang Mỹ."],
+  ["kc", "| Món hời khó tin? *Kiểm tra* đã! | Bạn từng suýt bị lừa vụ nào?"]],
+ ["A man once put the Eiffel Tower up for sale! Except… it wasn't his!", "Paris, 1925. Newspapers said the ageing tower cost a fortune to maintain. A swindler named Lustig read this and had an idea.", "He forged papers, posed as an official and invited scrap-metal dealers to a grand hotel.", "The tower is coming down. Seven thousand tons of iron! But keep it secret!", "One dealer believed him and paid. Lustig took the money… and vanished!", "The victim was too ashamed to go to the police. So before long he came back and tried to sell it again!", "This time someone told the police, and he fled to America.", "A deal too good to be true? Check first! What scam nearly got you?"], "Chuyện dựa theo các bài viết về Vích-to Lớt-xtích; một số chi tiết chỉ là lời kể. " + TD)
+
+chuyen("TT-35", "Cuộc chiến ngắn hơn một tiết học", "The War Shorter Than a Class Period", S8, "Bài 10. Sự hình thành chủ nghĩa đế quốc ở các nước Âu – Mỹ (cuối thế kỉ XIX – đầu thế kỉ XX)",
+ ["https://www.historytoday.com/archive/months-past/anglo-zanzibar-war", "https://www.history.org.uk/student/categories/107/resource/7950", "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"], "imperial-grandeur", ["song"],
+ [["kc", "Có một cuộc chiến ngắn hơn cả… | {truot}*một tiết học*!"],
+  ["kc", "| Năm 1896, ở đảo *Dan-di-ba*, ngoài khơi Đông Phi, | quốc vương mới lên ngôi, | mà {sai}*không xin phép* nước Anh."],
+  ["Đô đốc Anh", "| Chín giờ sáng mai, phải rời *cung điện*!"],
+  ["Quốc vương", "| Ta không tin họ dám bắn!"],
+  ["kc", "| Đúng khoảng chín giờ, {boom}tàu chiến Anh *nổ súng*. | Cung điện chìm trong khói. | Cờ bị {gio}*hạ xuống*."],
+  ["kc", "| Tất cả chỉ kéo dài khoảng {ding}*ba mươi tám phút*: | cuộc chiến ngắn nhất lịch sử!"],
+  ["kc", "| Ngắn, nhưng khoảng *năm trăm người* Dan-di-ba thương vong. | Đó là cách các đế quốc giành thuộc địa."],
+  ["kc", "| Theo bạn, kẻ mạnh hơn có phải luôn đúng?"]],
+ ["There was once a war shorter than… a class period!", "In 1896, on the island of Zanzibar off East Africa, a new sultan took the throne without asking Britain's permission.", "Leave the palace by nine o'clock tomorrow morning!", "I don't believe they will dare to fire!", "At about nine, British warships opened fire. The palace vanished in smoke. The flag came down.", "It all lasted about thirty-eight minutes: the shortest war in history!", "Short, but about five hundred Zanzibaris were killed or wounded. This is how empires took colonies.", "In your view, is the stronger side always right?"], "Các tài liệu ghi thời gian từ 38 đến 45 phút. " + TD)
+
+chuyen("TT-36", "Ngủ ngày 4, dậy ngày 15", "Asleep on the 4th, Awake on the 15th", S7, "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo",
+ ["https://blog.oup.com/2011/10/gregorian-calendar/", "https://encyclopediavirginia.org/entries/the-gregorian-calendar/", "https://www.atlasobscura.com/articles/when-the-pope-made-10-days-disappear"], "vietnam-festival", ["dong_que"],
+ [["kc", "Đi ngủ ngày *mồng bốn*. | Sáng dậy, đã là… {boom}*ngày mười lăm*!"],
+  ["kc", "| Chuyện có thật, tháng 10 năm 1582, ở I-ta-li-a, Tây Ban Nha, Bồ Đào Nha."],
+  ["Bác nông dân", "| Hả? *Mười ngày* của tôi đâu rồi?"],
+  ["kc", "| Lịch cũ tính một năm dài hơn thật khoảng {tich}*mười một phút*. | Ít nhỉ? Nhưng cộng dồn hơn một nghìn năm… {da}lệch tới *mười ngày*!"],
+  ["kc", "| Thế là Giáo hoàng ra lệnh: {vut}*xoá luôn mười ngày*, | rồi sửa quy tắc năm nhuận."],
+  ["kc", "| Đó chính là *dương lịch* chúng ta dùng hôm nay. | Nhiều điện thoại kéo về tháng ấy vẫn thấy… {bop}*thiếu mười ngày*!"],
+  ["kc", "| Nếu được xoá một ngày trong năm, bạn xoá ngày nào?"]],
+ ["Go to bed on the fourth. Wake up and it's… the fifteenth!", "It really happened, in October 1582, in Italy, Spain and Portugal.", "What? Where did my ten days go?", "The old calendar made each year about eleven minutes too long. Not much? Over more than a thousand years it added up to ten days!", "So the Pope gave the order: delete ten days, and fix the leap-year rule.", "That is the calendar we use today. Scroll back to that month on many phones and ten days are still missing!", "If you could erase one day of the year, which would it be?"], TD)
+
+chuyen("TT-37", "Đánh nhau vì một cái xô?", "A War Over a Bucket?", S7, "Bài 1. Quá trình hình thành và phát triển của chế độ phong kiến ở Tây Âu",
+ ["https://www.thecollector.com/medieval-legend-war-bucket/", "https://en.wikipedia.org/wiki/War_of_the_Bucket", "https://thestar.com.my/news/true-or-not/2023/01/30/quickcheck-did-stealing-a-bucket-spark-a-bloody-war"], "atlas-vietnam", ["dong_que"],
+ [["kc", "Gần *bốn vạn* quân đánh nhau, | chỉ vì… {truot}*một cái xô*?"],
+  ["kc", "| I-ta-li-a, năm 1325. Hai thành phố hàng xóm, | Bô-lô-nha và Mô-đê-na, {bich}*ghét nhau ra mặt*."],
+  ["kc", "| Người ta kể: lính Mô-đê-na lẻn vào thành, | lấy trộm {bop}*xô múc nước* ở giếng."],
+  ["Lính Bô-lô-nha", "| Trả xô đây!"],
+  ["Lính Mô-đê-na", "| Không trả!"],
+  ["kc", "| Hơn ba vạn quân Bô-lô-nha kéo đến, gặp *bảy nghìn* quân Mô-đê-na, | và… {boom}*thua to*!"],
+  ["kc", "| Nhưng thật ra, họ đánh nhau vì *đất đai, quyền lực*. | Cái xô bị lấy *sau* trận thắng, {ding}để trêu tức thôi!"],
+  ["kc", "| Mô-đê-na vẫn giữ một chiếc xô ấy. | Là bạn, bạn có trả không?"]],
+ ["Nearly forty thousand soldiers fighting over… a bucket?", "Italy, 1325. Two neighbouring cities, Bologna and Modena, could not stand each other.", "People say Modenese soldiers sneaked into the city and stole the bucket from a well.", "Give back our bucket!", "Never!", "More than thirty thousand Bolognese marched out, met seven thousand Modenese and… lost badly!", "In truth they fought over land and power. The bucket was taken after the victory, just to tease!", "Modena still keeps a bucket like that. Would you give it back?"], TD)
+
+chuyen("TT-38", "Cậu bé cờ lau thành hoàng đế", "The Reed-Flag Boy Who Became Emperor", S7, "Bài 10. Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)",
+ ["https://luatminhkhue.vn/tai-sao-dinh-bo-linh-thong-nhat-duoc-dat-nuoc.aspx", "https://nhandan.vn/dinh-tien-hoang-post464023.html", "https://daidoanket.vn/tai-hien-man-tap-tran-co-lau-gan-voi-vua-dinh-tien-hoang-10275933.html"], "imperial-grandeur", ["dong_que"],
+ [["kc", "Cờ là *bông lau*, | kiệu là… {bop}*tay bạn bè*! | Cậu bé này sẽ trở thành {boom}*hoàng đế*."],
+  ["kc", "| Hoa Lư, thế kỉ mười. Đinh Bộ Lĩnh mồ côi cha, | theo mẹ về quê, sống cùng lũ trẻ *chăn trâu*."],
+  ["Đinh Bộ Lĩnh", "| Theo tớ! {tru}*Xung phong*!"],
+  ["kc", "| Bạn bè khoanh tay làm kiệu rước cậu. | Trẻ làng bên thấy là… {go}*chạy hết*!"],
+  ["kc", "| Lớn lên, đất nước rối loạn: *mười hai sứ quân* chia nhau từng vùng."],
+  ["kc", "| Đinh Bộ Lĩnh {trong}dẹp yên tất cả, *thống nhất* non sông."],
+  ["kc", "| Năm 968, ông lên ngôi, đặt tên nước là {chuong}*Đại Cồ Việt*."],
+  ["kc", "| Hồi nhỏ, bạn là thủ lĩnh, hay là… người khiêng kiệu?"]],
+ ["His flags were reeds, his throne was… his friends' arms! This boy would become an emperor.", "Hoa Lu, tenth century. Fatherless, Dinh Bo Linh went home with his mother and lived among the buffalo boys.", "Follow me! Charge!", "His friends locked arms to carry him. The boys next door took one look and… ran!", "When he grew up the country was in chaos: twelve warlords had split it among themselves.", "Dinh Bo Linh pacified them all and united the land.", "In 968 he took the throne and named the country Dai Co Viet.", "As a kid, were you the leader, or… the one carrying the chair?"], TD)
+
+chuyen("TT-39", "Thua kiện vì… chữ xấu", "The Case Lost to Bad Handwriting", S8, "Bài 16. Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)",
+ ["https://loigiaihay.com/soan-bai-van-hay-chu-tot-trang-129-sgk-tieng-viet-4-tap-1-a17985.html", "https://vietjack.com/tieng-viet-lop-4/tap-doc-van-hay-chu-tot.jsp", "https://en.wikipedia.org/wiki/Cao_B%C3%A1_Qu%C3%A1t"], "lost-memories", ["dong_que"],
+ [["kc", "Văn hay, lí lẽ đúng… | mà vẫn {boom}*hỏng việc*, chỉ vì… {truot}*chữ xấu*!"],
+  ["kc", "| Giai thoại kể: thời nhà Nguyễn, có cậu học trò Cao Bá Quát, | văn rất hay, nhưng chữ như {bop}*gà bới*."],
+  ["Bà cụ", "| Cậu ơi, viết giúp bà *lá đơn kêu oan*!"],
+  ["Cao Bá Quát", "| Bà yên tâm, có cháu đây ạ!"],
+  ["kc", "| Quan mở đơn ra… {sai}*không đọc nổi*, | đuổi luôn bà cụ về."],
+  ["kc", "| Cao Bá Quát ân hận vô cùng. | Sáng, cậu cầm que {vach}vạch chữ lên *cột nhà*. | Tối, viết xong *mười trang* mới đi ngủ."],
+  ["kc", "| Mấy năm sau, khắp nơi khen ông {ding}*văn hay chữ tốt*."],
+  ["kc", "| Chữ của bạn bây giờ: gà bới, hay rồng bay?"]],
+ ["Well written, well argued… and still it failed, because of… bad handwriting!", "The tale goes that under the Nguyen a student named Cao Ba Quat wrote beautifully, but his letters looked like chicken scratches.", "Young man, please write a petition for me!", "Don't worry, Grandma, leave it to me!", "The mandarin opened it… could not read a word, and sent the old lady away.", "Cao Ba Quat was filled with regret. Mornings, he traced strokes on a house post. Evenings, he wrote ten pages before bed.", "A few years later people everywhere praised both his writing and his hand.", "And your handwriting: chicken scratches, or flying dragons?"], "Chuyện luyện chữ là giai thoại, từng kể trong sách Tiếng Việt lớp 4. " + TD)
+
+chuyen("TT-40", "Muốn làm quan? Chặt ngón chân!", "Want the Job? Lose a Toe!", S7, "Bài 13. Đại Việt thời Trần (1226 – 1400)",
+ ["https://loigiaihay.com/soan-bai-thai-su-tran-thu-do-trich-dai-viet-su-ki-toan-thu-ngo-si-lien-a5310.html", "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%E1%BB%A7_%C4%90%E1%BB%99"], "vietnam-festival", ["dong_que"],
+ [["kc", "Muốn làm quan? | Được thôi! Nhưng phải… {boom}*chặt một ngón chân*!"],
+  ["kc", "| Người ra điều kiện là *Trần Thủ Độ*, | thái sư đầu triều nhà Trần."],
+  ["kc", "| Sử chép: có người nhờ vợ ông xin giúp một chức nhỏ trong xã. | Ông nghe xong, {ding}*gật đầu*!"],
+  ["Người xin chức", "| Dạ, con đây ạ! Con cảm ơn thái sư!"],
+  ["Trần Thủ Độ", "| Ngươi nhờ phu nhân xin hộ, thì phải khác người ta. *Chặt một ngón chân* làm dấu!"],
+  ["kc", "| Anh ta {truot}*tái mặt*, kêu van mãi | mới được {go}*tha về*."],
+  ["kc", "| Từ đó, không ai dám đến nhà ông {sai}*xin xỏ việc riêng*."],
+  ["kc", "| Bạn chấm cách xử lí này mấy điểm?"]],
+ ["Want to be an official? Fine! But first… chop off a toe!", "The man who set that condition was Tran Thu Do, grand chancellor of the Tran court.", "The chronicle says someone asked his wife to get him a small village post. He listened… and nodded!", "Yes, that's me, sir! Thank you, Grand Chancellor!", "My wife asked on your behalf, so you must look different from the others. Cut off a toe as a mark!", "The man went pale and begged and begged until he was let go.", "From then on nobody dared come to his house asking for favours.", "How many points would you give this solution?"], TD)
