@@ -1,0 +1,122 @@
+{
+ "ma": "TT-30",
+ "ten_tap": "Quả cam nổi tiếng nhất sử Việt",
+ "ten_tap_en": "The Most Famous Orange in Vietnam",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Qu%E1%BB%91c_To%E1%BA%A3n",
+  "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Qu%E1%BB%91c_To%E1%BA%A3n"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một quả cam bị bóp nát… mà hơn bảy trăm năm sau vẫn được nhắc!",
+     "A crushed orange… still remembered more than seven hundred years later!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1282, giặc Nguyên lăm le xâm lược. Vua Trần họp bàn ở Bình Than.",
+     "In 1282 the Yuan threatened to invade. The Tran king held a war council at Binh Than."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trần Quốc Toản cũng tới. Nhưng cậu còn nhỏ, nên… không được vào họp.",
+     "Tran Quoc Toan came too. But he was too young, so… he was not allowed in."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Trần",
+     "Cháu còn nhỏ, ăn quả cam này đã!",
+     "You are still young. Have this orange first!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vừa tủi, vừa căm giặc, tay cậu siết chặt. Mở ra, quả cam đã… nát bét!",
+     "Ashamed and furious at the enemy, he clenched his fist. When he opened it, the orange was… crushed!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Về nhà, cậu gom hơn nghìn người, sắm vũ khí, dựng cờ thêu sáu chữ:",
+     "Back home he gathered over a thousand people, prepared weapons and raised a flag with six words:"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Trần Quốc Toản",
+     "Phá cường địch, báo hoàng ân!",
+     "Defeat the strong enemy, repay the king!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nghĩa là: phá giặc mạnh, đền ơn vua. Ra trận, cậu luôn xông lên trước!",
+     "In battle, he always charged at the front!"
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bị chê còn nhỏ, bạn sẽ làm gì?",
+     "If people said you were too young, what would you do?"
+    ]
+   ]
+  }
+ ]
+}
