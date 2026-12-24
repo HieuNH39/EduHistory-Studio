@@ -1,0 +1,112 @@
+{
+ "ma": "TT-23",
+ "ten_tap": "Vị khách rơi xuống ruộng khoai",
+ "ten_tap_en": "The Visitor Who Fell into a Potato Field",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 10. Liên Xô và Đông Âu từ năm 1945 đến năm 1991"
+ },
+ "nguon_mo_rong": [
+  "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1",
+  "https://www.rferl.org/a/3553827.html",
+  "https://www.irishtimes.com/life-and-style/people/the-man-who-fell-to-earth-1.567958"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hai bà cháu đang trồng khoai, bỗng từ trên trời… rơi xuống một người!",
+     "A grandmother and girl were planting potatoes when, out of the sky… a man fell down!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Áo cam, mũ trắng to đùng. Bà sợ quá, định bỏ chạy!",
+     "Orange suit, huge white helmet. Grandma was so scared she wanted to run!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bà nông dân",
+     "Anh từ vũ trụ xuống đấy à?",
+     "Have you come from outer space?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Ga-ga-rin",
+     "Vâng! Nhưng đừng sợ, cháu là người Liên Xô!",
+     "Yes! But don't be afraid, I'm a Soviet like you!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó là Ga-ga-rin, ngày 12 tháng 4 năm 1961, người đầu tiên bay vào vũ trụ.",
+     "This was Gagarin, 12 April 1961, the first human in space."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chưa đầy hai tiếng trước, anh còn ngồi trên bệ phóng. Phóng! Một vòng quanh Trái Đất, rồi lao về. Ở độ cao khoảng bảy ki-lô-mét, anh bật khỏi tàu, bung dù, và đáp trúng ruộng khoai!",
+     "Less than two hours earlier he was still on the launch pad. Lift-off! Once around the Earth, then plunging home. About seven kilometres up he ejected, opened his parachute, and landed right by a potato field!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả chuyến đi: khoảng 108 phút. Chỉ dài bằng một bộ phim!",
+     "The whole trip: about 108 minutes. As long as a film!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gặp người rơi từ trên trời xuống, bạn hỏi gì đầu tiên?",
+     "If someone fell from the sky, what would you ask first?"
+    ]
+   ]
+  }
+ ]
+}
