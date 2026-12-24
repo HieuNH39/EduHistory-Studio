@@ -1,0 +1,111 @@
+{
+ "ma": "TT-21",
+ "ten_tap": "Bí mật trong mũ công chúa",
+ "ten_tap_en": "The Secret in the Princess's Crown",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 9. Trung Quốc cổ đại"
+ },
+ "nguon_mo_rong": [
+  "https://www.britishmuseum.org/collection/object/A_1907-1111-73",
+  "https://dsr.nii.ac.jp/rarebook/03/"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Đây là truyền thuyết về vương quốc Khô-tan, do nhà sư Huyền Trang ghi lại.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một vụ buôn lậu thời cổ đại, giấu ngay trong mũ công chúa!",
+     "An ancient smuggling case, hidden right inside a princess's crown!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ngày xưa, tơ lụa là bí mật của Trung Quốc. Mang trứng tằm ra nước ngoài? Cấm!",
+     "Long ago, silk was China's secret. Take silkworm eggs abroad? Forbidden!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Truyền thuyết kể, có nàng công chúa sắp gả sang xứ Khô-tan, nơi chưa hề có lụa.",
+     "Legend tells of a princess about to marry into Khotan, a land with no silk at all."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Công chúa",
+     "Không có lụa? Ta mặc gì đây!",
+     "No silk? What will I wear!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế là nàng giấu trứng tằm, hạt dâu, vào chiếc mũ cao.",
+     "So she hid silkworm eggs and mulberry seeds in her tall crown."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tới cửa ải, lính lục tung hành lí… nhưng ai dám khám đầu công chúa?",
+     "At the border, guards turned the luggage upside down… but who dares search a princess's head?"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nàng đi qua. Và nghề tơ lụa nở rộ giữa sa mạc.",
+     "She walked through. And silk-making blossomed in the desert."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chuyện còn vẽ trên một tấm gỗ cổ, nay ở Bảo tàng Anh. Bạn thấy nàng thông minh, hay liều?",
+     "The tale is painted on an old wooden panel, now in the British Museum. Clever, or reckless?"
+    ]
+   ]
+  }
+ ]
+}

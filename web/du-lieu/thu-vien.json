@@ -11133,6 +11133,26 @@
    ]
   },
   {
+   "ma": "TT-21",
+   "ten": "Bí mật trong mũ công chúa",
+   "ten_en": "The Secret in the Princess's Crown",
+   "trang": "chuyen-su/TT-21.html",
+   "video": {
+    "thoi_luong": 27.6,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-21.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-21.jpg",
+   "bai_goc": "L6-B9",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 9. Trung Quốc cổ đại",
+   "nguon_mo_rong": [
+    "https://www.britishmuseum.org/collection/object/A_1907-1111-73",
+    "https://dsr.nii.ac.jp/rarebook/03/"
+   ]
+  },
+  {
    "ma": "TT-22",
    "ten": "Đêm Giáng sinh im tiếng súng",
    "ten_en": "The Christmas the Guns Fell Silent",
