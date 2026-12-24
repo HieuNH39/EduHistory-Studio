@@ -11443,6 +11443,27 @@
    ]
   },
   {
+   "ma": "TT-36",
+   "ten": "Ngủ ngày 4, dậy ngày 15",
+   "ten_en": "Asleep on the 4th, Awake on the 15th",
+   "trang": "chuyen-su/TT-36.html",
+   "video": {
+    "thoi_luong": 26.8,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-36.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-36.jpg",
+   "bai_goc": "L7-B3",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo",
+   "nguon_mo_rong": [
+    "https://blog.oup.com/2011/10/gregorian-calendar/",
+    "https://encyclopediavirginia.org/entries/the-gregorian-calendar/",
+    "https://www.atlasobscura.com/articles/when-the-pope-made-10-days-disappear"
+   ]
+  },
+  {
    "ma": "TT-01",
    "ten": "Kho vũ khí bí mật dưới lòng đất Cổ Loa",
    "ten_en": "The Secret Arsenal under Co Loa",
