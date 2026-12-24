@@ -1,0 +1,111 @@
+{
+ "ma": "TT-17",
+ "ten_tap": "Người Việt chế súng thần cơ",
+ "ten_tap_en": "The Vietnamese Who Built Fire Cannons",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 15. Nước Đại Ngu thời Hồ (1400 – 1407)"
+ },
+ "nguon_mo_rong": [
+  "https://daibieunhandan.vn/nha-ky-nghe-nha-van-ho-nguyen-trung-10014451.html",
+  "https://viettimes.vn/luc-tim-trong-minh-thuc-luc-ky-ii-giac-mong-cua-ong-gia-nguoi-nam-post142612.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân Minh bắt được ông, rồi… cúng ông như cúng thần súng! Ông là ai?",
+     "The Ming captured him, then honoured him like the god of guns! Who was he?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đầu thế kỉ mười lăm, giặc Minh sắp đánh sang. Con trai cả của Hồ Quý Ly bước ra:",
+     "Early 15th century, the Ming were about to invade. Ho Quy Ly's eldest son stepped forward:"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Hồ Nguyên Trừng",
+     "Thần không sợ đánh, chỉ sợ lòng dân không theo!",
+     "I do not fear battle, only that the people will not follow!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó là Hồ Nguyên Trừng, một kĩ sư thứ thiệt: đóng thuyền chiến, đúc súng thần cơ… đoàng!",
+     "This was Ho Nguyen Trung, a true engineer: he built warships and cast firearms… boom!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng đúng như ông lo. Lòng dân không theo, năm 1407, nhà Hồ sụp đổ.",
+     "But his fear came true. The people did not follow, and in 1407 the Ho fell."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông bị giải sang Trung Quốc. Nhà Minh nể tài, giao cho ông chế súng. Lê Quý Đôn chép: mỗi lần tế súng, quân Minh đều tế ông.",
+     "He was taken to China. The Ming admired his talent and had him make guns. Le Quy Don wrote that they honoured him at every gun ceremony."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tuổi già nơi đất khách, ông viết sách, kể chuyện… quê nhà.",
+     "Old and far away, he wrote a book of stories… about home."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Súng mạnh hay lòng dân mạnh, bạn chọn gì?",
+     "Strong guns or the people's hearts: which would you choose?"
+    ]
+   ]
+  }
+ ]
+}
