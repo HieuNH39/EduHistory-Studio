@@ -1,0 +1,111 @@
+{
+ "ma": "TT-27",
+ "ten_tap": "Bị giáo đâm vẫn ngồi đan sọt",
+ "ten_tap_en": "The Basket Weaver Who Felt No Spear",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên"
+ },
+ "nguon_mo_rong": [
+  "https://mekongasean.vn/ve-phu-ung-nghe-chuyen-ke-ve-danh-tuong-pham-ngu-lao-va-nhung-di-tich-54281.html",
+  "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Ng%C5%A9_L%C3%A3o"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện giáo đâm vào đùi là giai thoại. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bị giáo chọc vào đùi, chàng trai này vẫn… ngồi đan sọt!",
+     "Poked in the thigh with a spear, this young man just kept… weaving his basket!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thời Trần, đoàn quân của Hưng Đạo Vương đi qua làng Phù Ủng. Lính hô tránh đường! Chàng không nhúc nhích.",
+     "Under the Tran, Prince Hung Dao's troops passed through Phu Ung village. Soldiers shouted: make way! He did not move."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính nhà Trần",
+     "Này! Có nghe thấy không?",
+     "Hey! Can't you hear?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, lính lấy giáo đâm vào đùi, chàng vẫn không hay biết.",
+     "Legend says a soldier jabbed his thigh with a spear, and he still did not notice."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Phạm Ngũ Lão",
+     "Ấy chết! Tôi mải nghĩ một câu trong binh thư.",
+     "Oh dear! I was lost in a line from a book of war."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hỏi phép dùng binh, chàng đáp vanh vách. Hưng Đạo Vương mừng quá, mời luôn về kinh.",
+     "Asked about strategy, he answered perfectly. The prince was delighted and took him to the capital."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chàng đan sọt ấy là Phạm Ngũ Lão, sau thành danh tướng đánh quân Nguyên.",
+     "That basket weaver was Pham Ngu Lao, later a famous general against the Yuan."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lần gần nhất bạn mải mê đến quên cả trời đất là khi nào?",
+     "When were you last so absorbed that you forgot the whole world?"
+    ]
+   ]
+  }
+ ]
+}
