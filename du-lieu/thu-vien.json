@@ -11339,6 +11339,27 @@
    ]
   },
   {
+   "ma": "TT-32",
+   "ten": "Cả thành phố không thể ngừng nhảy",
+   "ten_en": "The City That Couldn't Stop Dancing",
+   "trang": "chuyen-su/TT-32.html",
+   "video": {
+    "thoi_luong": 29.6,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-32.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-32.jpg",
+   "bai_goc": "L7-B3",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo",
+   "nguon_mo_rong": [
+    "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+    "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+    "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"
+   ]
+  },
+  {
    "ma": "TT-01",
    "ten": "Kho vũ khí bí mật dưới lòng đất Cổ Loa",
    "ten_en": "The Secret Arsenal under Co Loa",
