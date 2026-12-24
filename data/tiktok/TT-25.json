@@ -1,0 +1,112 @@
+{
+ "ma": "TT-25",
+ "ten_tap": "Hươu cao cổ hoá… kì lân",
+ "ten_tap_en": "The Giraffe Who Became a Unicorn",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 4. Trung Quốc từ thế kỉ III TCN đến giữa thế kỉ XIX"
+ },
+ "nguon_mo_rong": [
+  "https://metmuseum.org/art/collection/search/51649",
+  "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/",
+  "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả triều đình làm thơ ca ngợi… một con hươu cao cổ! Chuyện gì vậy?",
+     "A whole court wrote poems praising… a giraffe! What happened?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1414, vua xứ Ben-gan gửi tặng hoàng đế nhà Minh một con vật chưa ai từng thấy.",
+     "In 1414, the king of Bengal sent the Ming emperor an animal nobody there had ever seen."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Quan nhà Minh",
+     "Cổ dài, chân hươu, lại có sừng! Là kì lân!",
+     "Long neck, deer legs, and horns! It's a qilin!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kì lân là thần thú trong truyền thuyết, chỉ xuất hiện khi… vua tài giỏi.",
+     "The qilin is a mythical beast that only appears when the ruler is… brilliant."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Hoàng đế nhà Minh",
+     "Ồ, thế thì… chuẩn rồi!",
+     "Oh, well then… that must be right!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quan lại thi nhau viết thơ chúc mừng. Con vật còn được vẽ tranh, nhiều bản nay vẫn còn.",
+     "Officials raced to write congratulations. The animal was painted too, and many copies survive."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nó đến từ tận châu Phi, vượt cả Ấn Độ Dương, đúng thời Trịnh Hoà dẫn hạm đội khổng lồ đi biển xa.",
+     "It came all the way from Africa, across the Indian Ocean, in the age when Zheng He led giant fleets overseas."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Con vật nào lần đầu nhìn thấy làm bạn sốc nhất?",
+     "Which animal shocked you most the first time you saw it?"
+    ]
+   ]
+  }
+ ]
+}
