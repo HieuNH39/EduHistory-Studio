@@ -1,0 +1,100 @@
+{
+ "ma": "TT-16",
+ "ten_tap": "Vua Đầm Đêm",
+ "ten_tap_en": "The King of the Night Marsh",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X"
+ },
+ "nguon_mo_rong": [
+  "https://znews.vn/10-tran-thuy-chien-vang-danh-su-viet-khien-quan-thu-kinh-hon-bat-via-post919180.html",
+  "https://vnreview.vn/threads/trieu-viet-vuong-da-dung-cach-gi-danh-tan-quan-luong.51114/"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ban ngày, đầm lầy này không một bóng người. Ban đêm, nó nuốt chửng cả đội quân!",
+     "By day, this marsh was empty. By night, it swallowed an army!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế kỉ sáu, quân Lương tràn vào nước Vạn Xuân. Lý Bí trao quyền chỉ huy cho Triệu Quang Phục.",
+     "In the 6th century, Liang troops poured into Van Xuan. Ly Bi handed command to Trieu Quang Phuc."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân ít, đánh sao đây? Ông rút vào đầm Dạ Trạch: lau sậy ngút đầu, bùn lầy, chỉ thuyền độc mộc mới lọt.",
+     "Outnumbered, how could he fight? He withdrew into Da Trach marsh: towering reeds, deep mud, only dugout canoes could slip through."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Triệu Quang Phục",
+     "Ban ngày, tắt hết khói lửa! Đêm xuống, ta đánh!",
+     "By day, no smoke, no fire! At night, we strike!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đêm nào giặc cũng bị đánh úp. Sáng ra thì… chẳng thấy ai. Dân gọi ông là Dạ Trạch Vương, vua Đầm Đêm.",
+     "Every night the enemy was raided. Every morning, nobody in sight. People called him Da Trach Vuong, King of the Night Marsh."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 550, vua Đầm Đêm phản công, đánh tan quân Lương. Không cần quân đông, chỉ cần hiểu đất của mình.",
+     "In 550 the Night King struck back and crushed the Liang. No need for numbers, just know your own land."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Theo bạn, vũ khí mạnh nhất của ông là gì?",
+     "What do you think was his strongest weapon?"
+    ]
+   ]
+  }
+ ]
+}

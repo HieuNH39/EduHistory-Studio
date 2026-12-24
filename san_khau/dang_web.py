@@ -4,7 +4,7 @@ import os, re, sys, json, shutil, subprocess, time
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE); import kich_ban
 GHP = os.environ.get("GHP", "/tmp/ghp"); G = ["-c", "user.name=HieuNH39", "-c", "user.email=HieuNH39@users.noreply.github.com"]
 DUOI = "\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01XUaCeG6RmrTP1nxBNNZ2CP"
-BIA = {"TT-13": 6.9, "TT-14": 1.3, "TT-15": 5.2, "TT-22": .9, "TT-23": 10.6, "TT-24": 5.2, "TT-16": 15.7, "TT-17": 2.2, "TT-18": 9.9, "TT-19": 9.5, "TT-20": 10.9, "TT-21": 2.5, "TT-25": 2.3, "TT-26": 2.7, "TT-27": 2.0, "TT-28": 3.6, "TT-29": 8.95, "TT-30": 14.6, "TT-31": 1.9, "TT-32": 1.2}   # giây chụp ảnh bìa
+BIA = {"TT-13": 6.9, "TT-14": 1.3, "TT-15": 5.2, "TT-22": .9, "TT-23": 10.6, "TT-24": 5.2, "TT-16": 15.7, "TT-17": 2.2, "TT-18": 9.9, "TT-19": 9.5, "TT-20": 10.9, "TT-21": 2.5, "TT-25": 2.3, "TT-26": 2.7, "TT-27": 2.0, "TT-28": 3.6, "TT-29": 8.95, "TT-30": 14.6, "TT-31": 1.9, "TT-32": 1.2, "TT-33": .7, "TT-34": 1.2, "TT-35": 17.8, "TT-36": 2.7, "TT-37": 2.5, "TT-38": 1.9, "TT-39": 8.0, "TT-40": 2.6}   # giây chụp ảnh bìa
 def r(*a, cwd=ROOT, **k): return subprocess.run(a, cwd=cwd, check=True, text=True, capture_output=True, **k).stdout.strip()
 sach = lambda s: re.sub(r"\s+", " ", re.sub(r"\{[^}]*\}|[|*]", "", s)).strip()
 def du_lieu(ma):

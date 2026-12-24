@@ -11053,6 +11053,26 @@
    ]
   },
   {
+   "ma": "TT-16",
+   "ten": "Vua Đầm Đêm",
+   "ten_en": "The King of the Night Marsh",
+   "trang": "chuyen-su/TT-16.html",
+   "video": {
+    "thoi_luong": 29.9,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-16.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-16.jpg",
+   "bai_goc": "L6-B16",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X",
+   "nguon_mo_rong": [
+    "https://znews.vn/10-tran-thuy-chien-vang-danh-su-viet-khien-quan-thu-kinh-hon-bat-via-post919180.html",
+    "https://vnreview.vn/threads/trieu-viet-vuong-da-dung-cach-gi-danh-tan-quan-luong.51114/"
+   ]
+  },
+  {
    "ma": "TT-22",
    "ten": "Đêm Giáng sinh im tiếng súng",
    "ten_en": "The Christmas the Guns Fell Silent",
