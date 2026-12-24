@@ -11279,6 +11279,27 @@
    ]
   },
   {
+   "ma": "TT-26",
+   "ten": "Muốn dân ăn khoai? Hãy cấm họ!",
+   "ten_en": "The Forbidden Potatoes",
+   "trang": "chuyen-su/TT-26.html",
+   "video": {
+    "thoi_luong": 29.4,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-26.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-26.jpg",
+   "bai_goc": "L8-B2",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII",
+   "nguon_mo_rong": [
+    "https://www.nationalgeographic.com/history/article/potato-history-france-western-europe",
+    "https://en.wikipedia.org/wiki/Antoine-Augustin_Parmentier",
+    "https://en.chateauversailles.fr/discover/history/great-characters/antoine-augustin-parmentier"
+   ]
+  },
+  {
    "ma": "TT-27",
    "ten": "Bị giáo đâm vẫn ngồi đan sọt",
    "ten_en": "The Basket Weaver Who Felt No Spear",

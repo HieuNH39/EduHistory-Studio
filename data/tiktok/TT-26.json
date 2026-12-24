@@ -1,0 +1,112 @@
+{
+ "ma": "TT-26",
+ "ten_tap": "Muốn dân ăn khoai? Hãy cấm họ!",
+ "ten_tap_en": "The Forbidden Potatoes",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII"
+ },
+ "nguon_mo_rong": [
+  "https://www.nationalgeographic.com/history/article/potato-history-france-western-europe",
+  "https://en.wikipedia.org/wiki/Antoine-Augustin_Parmentier",
+  "https://en.chateauversailles.fr/discover/history/great-characters/antoine-augustin-parmentier"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Mẹo cho lính gác ruộng khoai là giai thoại. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Muốn cả nước ăn khoai tây? Đừng mời. Hãy… cấm họ lấy!",
+     "Want a whole country to eat potatoes? Don't invite them. Forbid them!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế kỉ mười tám, nhiều người Pháp chê khoai tây: đồ cho… lợn ăn!",
+     "In the 18th century many French people sneered at potatoes: food for pigs!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Dược sĩ Pác-măng-chi-ê thì khác. Hồi làm tù binh, ông từng sống nhờ khoai tây.",
+     "The pharmacist Parmentier disagreed. As a prisoner of war he had lived on potatoes."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Pác-măng-chi-ê",
+     "Tâu bệ hạ, xin cho thần một mảnh ruộng!",
+     "Your Majesty, please grant me a field!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, ban ngày, lính gác kín ruộng khoai. Dân tò mò: chắc phải quý lắm! Đêm xuống, lính rút hết, và dân… lẻn vào đào trộm!",
+     "Legend says that by day guards surrounded the potato field. People wondered: it must be precious! At night the guards left, and people… sneaked in to steal them!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trúng kế! Khoai tây mọc khắp nơi.",
+     "It worked! Potatoes spread everywhere."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mẹo lính gác có thể chỉ là giai thoại. Nhưng món khoai nghiền Pháp mang tên ông là có thật.",
+     "The guard trick may be just a tale. But the French potato dish that bears his name is real."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Càng cấm càng thích. Bạn từng bị thế chưa?",
+     "Forbidden things are tempting. Has that ever happened to you?"
+    ]
+   ]
+  }
+ ]
+}
