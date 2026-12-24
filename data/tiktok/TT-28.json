@@ -1,0 +1,111 @@
+{
+ "ma": "TT-28",
+ "ten_tap": "Phố đông nghịt mà chỉ có hai người",
+ "ten_tap_en": "Only Two People on a Crowded Street",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 13. Đại Việt thời Trần (1226 – 1400)"
+ },
+ "nguon_mo_rong": [
+  "https://baophapluat.vn/giai-thoai-quan-trang-dau-tri-ca-trieu-dinh-phuong-bac-post179335.html",
+  "https://plo.vn/cau-be-xau-xi-thanh-luong-quoc-trang-nguyen-post388040.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện đối đáp là giai thoại về Mạc Đĩnh Chi. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua Nguyên hỏi: mỗi ngày có bao nhiêu người đi trên phố kinh đô? Đáp án là… hai!",
+     "The Yuan emperor asked: how many people walk the capital's streets each day? The answer: two!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người trả lời là Trạng nguyên nước Việt, Mạc Đĩnh Chi, đang đi sứ nhà Nguyên.",
+     "The man who answered was the Vietnamese laureate Mac Dinh Chi, on a mission to the Yuan court."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Nguyên",
+     "Phố đông nghịt, sao chỉ có hai?",
+     "The streets are packed. How can there be only two?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Mạc Đĩnh Chi",
+     "Tâu, một người vì danh, một người vì lợi!",
+     "Sire, one walks for fame, and one walks for profit!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ai ra đường mà chẳng vì một trong hai. Cả triều đình… cứng họng.",
+     "Who goes out for anything else? The whole court was speechless."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trước đó, ông tới cửa ải muộn, cửa đóng im ỉm. Quan gác ra một vế đối hóc búa. Ông đáp ngay, và… cửa mở!",
+     "Earlier he had reached the border gate late and found it shut. The guards set him a fiendish couplet. He answered at once, and… the gate opened!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, vua Nguyên phục tài, phong ông là Lưỡng quốc Trạng nguyên.",
+     "Legend says the impressed emperor named him Laureate of Two Nations."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Theo bạn, trên phố còn có người thứ ba đi vì điều gì?",
+     "What do you think a third person on that street would walk for?"
+    ]
+   ]
+  }
+ ]
+}
