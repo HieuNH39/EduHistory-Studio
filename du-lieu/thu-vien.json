@@ -11054,6 +11054,27 @@
    ]
   },
   {
+   "ma": "TT-23",
+   "ten": "Vị khách rơi xuống ruộng khoai",
+   "ten_en": "The Visitor Who Fell into a Potato Field",
+   "trang": "chuyen-su/TT-23.html",
+   "video": {
+    "thoi_luong": 32.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-23.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-23.jpg",
+   "bai_goc": "L9-B10",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 10. Liên Xô và Đông Âu từ năm 1945 đến năm 1991",
+   "nguon_mo_rong": [
+    "https://www.esa.int/About_Us/ESA_history/50_years_of_humans_in_space/The_flight_of_Vostok_1",
+    "https://www.rferl.org/a/3553827.html",
+    "https://www.irishtimes.com/life-and-style/people/the-man-who-fell-to-earth-1.567958"
+   ]
+  },
+  {
    "ma": "TT-24",
    "ten": "Cừu, vịt, gà: ba phi hành khách đầu tiên",
    "ten_en": "Sheep, Duck, Rooster: First to Fly",
