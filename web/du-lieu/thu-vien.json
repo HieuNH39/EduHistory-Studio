@@ -11133,6 +11133,27 @@
    ]
   },
   {
+   "ma": "TT-19",
+   "ten": "Đội quân ngủ quên 2 000 năm",
+   "ten_en": "The Army That Slept for 2,000 Years",
+   "trang": "chuyen-su/TT-19.html",
+   "video": {
+    "thoi_luong": 26.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-19.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-19.jpg",
+   "bai_goc": "L6-B9",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 9. Trung Quốc cổ đại",
+   "nguon_mo_rong": [
+    "https://liverpoolmuseums.org.uk/stories/top-10-facts-about-terracotta-warriors",
+    "https://www.nationalgeographic.com/history/history-magazine/article/china-terra-cotta-warriors-made-by-army-artisans",
+    "https://en.wikipedia.org/wiki/Terracotta_Army"
+   ]
+  },
+  {
    "ma": "TT-20",
    "ten": "Phiến đá giải mã Ai Cập",
    "ten_en": "The Stone That Unlocked Egypt",

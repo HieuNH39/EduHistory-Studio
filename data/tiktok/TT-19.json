@@ -1,0 +1,101 @@
+{
+ "ma": "TT-19",
+ "ten_tap": "Đội quân ngủ quên 2 000 năm",
+ "ten_tap_en": "The Army That Slept for 2,000 Years",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 9. Trung Quốc cổ đại"
+ },
+ "nguon_mo_rong": [
+  "https://liverpoolmuseums.org.uk/stories/top-10-facts-about-terracotta-warriors",
+  "https://www.nationalgeographic.com/history/history-magazine/article/china-terra-cotta-warriors-made-by-army-artisans",
+  "https://en.wikipedia.org/wiki/Terracotta_Army"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đang đào giếng, bác nông dân đào trúng… một cái đầu!",
+     "While digging a well, a farmer struck… a head!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng 3 năm 1974, gần Tây An, Trung Quốc. Đào tiếp… thêm một người, mười người, cả một đội quân!",
+     "March 1974, near Xi'an, China. They dug on: another man, ten men, a whole army!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Khoảng tám nghìn chiến binh đất nung, đứng gác cho Tần Thuỷ Hoàng hơn hai nghìn năm.",
+     "Some 8,000 terracotta warriors, guarding Emperor Qin Shi Huang for over two thousand years."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mỗi người một khuôn mặt, một kiểu tóc. Và ngày xưa, họ… có màu, rực rỡ!",
+     "Each has his own face and hairstyle. And long ago they were in full colour!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng vừa đào lên, gặp không khí khô, lớp sơn có thể bong chỉ sau vài phút.",
+     "But once dug up, in dry air, the paint can flake off within minutes."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế nên hàng nghìn chiến binh vẫn được để yên dưới đất, chờ công nghệ của… thế hệ bạn.",
+     "So thousands of warriors are still left underground, waiting for the technology of… your generation."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu là bạn: đào tiếp, hay chờ?",
+     "Your call: keep digging, or wait?"
+    ]
+   ]
+  }
+ ]
+}
