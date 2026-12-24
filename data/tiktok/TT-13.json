@@ -1,0 +1,111 @@
+{
+ "ma": "TT-13",
+ "ten_tap": "Trạng nguyên 13 tuổi và chú kiến",
+ "ten_tap_en": "The 13-Year-Old Laureate and the Ant",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 13. Đại Việt thời Trần (1226 – 1400)"
+ },
+ "nguon_mo_rong": [
+  "https://baolamdong.vn/nguyen-hien-trang-nguyen-13-tuoi-tre-nhat-lich-su-viet-nam-397665.html",
+  "https://ngoisao.vn/theo-dong-su-kien/ho-so-tu-lieu/trang-nguyen-nho-tuoi-nhat-trong-lich-su-viet-la-ai-d487429.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện xâu chỉ qua vỏ ốc là giai thoại dân gian.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Luồn sợi chỉ này qua ruột một con ốc xoắn. Cả triều đình… bó tay!",
+     "Thread this string through a spiral shell. The whole court gave up!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, đây là câu đố của sứ giả phương Bắc, thời nhà Trần.",
+     "Legend says it was a riddle from a northern envoy, under the Tran dynasty."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Sứ giả",
+     "Không ai giải được sao?",
+     "Can nobody solve it?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua sực nhớ tới một người: Nguyễn Hiền, Trạng nguyên khi mới mười ba tuổi. Mà ông Trạng ấy đang… thả diều ở quê!",
+     "The king remembered one person: Nguyen Hien, top laureate at just thirteen. And he was… flying a kite back home!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nguyễn Hiền",
+     "Dễ thôi! Buộc chỉ vào con kiến càng, rồi bôi mỡ ở đầu bên kia!",
+     "Easy! Tie the thread to an ant, then smear fat at the other end!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kiến ngửi thấy mùi mỡ, bò một mạch xuyên ruột ốc, kéo theo sợi chỉ. Xong!",
+     "The ant smelled the fat, marched straight through the shell and pulled the thread along. Done!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sứ giả tròn mắt. Đỗ đầu năm 1247, Nguyễn Hiền là Trạng nguyên trẻ nhất sử Việt.",
+     "The envoy was stunned. Top of the 1247 exam, Nguyen Hien is Vietnam's youngest laureate ever."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn bạn, mười ba tuổi, bạn đang làm gì?",
+     "And you, what are you doing at thirteen?"
+    ]
+   ]
+  }
+ ]
+}
