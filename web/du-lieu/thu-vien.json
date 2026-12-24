@@ -11318,6 +11318,27 @@
    ]
   },
   {
+   "ma": "TT-31",
+   "ten": "Khi quân đội thua… đà điểu",
+   "ten_en": "The War Australia Lost to Birds",
+   "trang": "chuyen-su/TT-31.html",
+   "video": {
+    "thoi_luong": 30.1,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-31.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-31.jpg",
+   "bai_goc": "L9-B2",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+   "nguon_mo_rong": [
+    "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+    "https://en.wikipedia.org/wiki/Emu_War",
+    "https://www.historyhit.com/the-great-emu-war/"
+   ]
+  },
+  {
    "ma": "TT-01",
    "ten": "Kho vũ khí bí mật dưới lòng đất Cổ Loa",
    "ten_en": "The Secret Arsenal under Co Loa",

@@ -1,0 +1,112 @@
+{
+ "ma": "TT-31",
+ "ten_tap": "Khi quân đội thua… đà điểu",
+ "ten_tap_en": "The War Australia Lost to Birds",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945"
+ },
+ "nguon_mo_rong": [
+  "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+  "https://en.wikipedia.org/wiki/Emu_War",
+  "https://www.historyhit.com/the-great-emu-war/"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân đội Úc mang súng máy đi đánh… đà điểu. Và… thua!",
+     "The Australian army took machine guns to fight… emus. And… lost!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1932, giữa thời Đại khủng hoảng, khoảng hai vạn con đà điểu ê-mu tràn vào ruộng lúa mì.",
+     "In 1932, during the Great Depression, about twenty thousand emus poured into the wheat fields."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nông dân Úc",
+     "Cứu với! Chúng phá hết lúa rồi!",
+     "Help! They're ruining all the wheat!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ba người lính, hai khẩu súng máy, mười nghìn viên đạn. Súng vừa nổ, đàn chim… toả ra chạy mất hút!",
+     "Three soldiers, two machine guns, ten thousand rounds. At the first shot, the birds… scattered and vanished!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Thiếu tá",
+     "Lên xe! Đuổi theo! … Ơ, không kịp!",
+     "Get in the truck! After them! … Oh, too slow!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn một tháng, báo cáo ghi: hạ được 986 con. Số còn lại vẫn… ung dung ăn lúa.",
+     "After more than a month, the report said 986 birds. The rest calmly… went on eating wheat."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân đội đành rút lui. Báo chí gọi đó là Chiến tranh Ê-mu.",
+     "The army withdrew. Newspapers called it the Emu War."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Theo bạn, tỉ số chung cuộc là bao nhiêu?",
+     "So what do you think the final score was?"
+    ]
+   ]
+  }
+ ]
+}
