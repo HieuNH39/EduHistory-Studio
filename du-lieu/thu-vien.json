@@ -11013,6 +11013,26 @@
  ],
  "chuyen_su": [
   {
+   "ma": "TT-13",
+   "ten": "Trạng nguyên 13 tuổi và chú kiến",
+   "ten_en": "The 13-Year-Old Laureate and the Ant",
+   "trang": "chuyen-su/TT-13.html",
+   "video": {
+    "thoi_luong": 28.3,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-13.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-13.jpg",
+   "bai_goc": "L7-B13",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 13. Đại Việt thời Trần (1226 – 1400)",
+   "nguon_mo_rong": [
+    "https://baolamdong.vn/nguyen-hien-trang-nguyen-13-tuoi-tre-nhat-lich-su-viet-nam-397665.html",
+    "https://ngoisao.vn/theo-dong-su-kien/ho-so-tu-lieu/trang-nguyen-nho-tuoi-nhat-trong-lich-su-viet-la-ai-d487429.html"
+   ]
+  },
+  {
    "ma": "TT-14",
    "ten": "Cân voi bằng một chiếc thuyền",
    "ten_en": "Weighing an Elephant with a Boat",
