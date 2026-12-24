@@ -11133,6 +11133,27 @@
    ]
   },
   {
+   "ma": "TT-20",
+   "ten": "Phiến đá giải mã Ai Cập",
+   "ten_en": "The Stone That Unlocked Egypt",
+   "trang": "chuyen-su/TT-20.html",
+   "video": {
+    "thoi_luong": 33.1,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-20.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-20.jpg",
+   "bai_goc": "L6-B7",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 7. Ai Cập và Lưỡng Hà cổ đại",
+   "nguon_mo_rong": [
+    "https://www.smithsonianmag.com/history/rosetta-stone-hieroglyphs-champollion-decipherment-egypt-180980834/",
+    "https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations",
+    "https://www.livescience.com/60154-rosetta-stone.html"
+   ]
+  },
+  {
    "ma": "TT-21",
    "ten": "Bí mật trong mũ công chúa",
    "ten_en": "The Secret in the Princess's Crown",
