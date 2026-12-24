@@ -16,7 +16,7 @@ export class PhuDe {
     const { W, H, L } = this, k = W / 1080; c.save(); c.scale(k, k); c.lineJoin = 'round'; c.textBaseline = 'alphabetic';
     // dấu kênh
     c.textAlign = 'left'; c.globalAlpha = .86; c.font = '800 34px BVP'; c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 10; c.fillStyle = '#fff'; c.fillText('EduHistory', 60, 172); const w0 = c.measureText('EduHistory').width; c.fillStyle = '#ffd52e'; c.fillText('.', 60 + w0, 172); c.globalAlpha = 1; c.shadowBlur = 0;
-    const cuoi = L.canh.at(-1); if (L.ghi && t > cuoi + .3) { c.globalAlpha = .92 * em((t - cuoi - .3) / .3); this.doan(c, L.ghi, 60, 212, 820, 24, 32); c.globalAlpha = 1; }
+    const cuoi = L.canh.at(-1); if (L.ghi && t > cuoi + .3) { c.globalAlpha = .92 * em((t - cuoi - .3) / .3); this.doan(c, L.ghi, 540, 1500, 860, 24, 32); c.globalAlpha = 1; }
     const g = this.G.find(q => t >= q.t - .03 && t < q.het - .03); if (g) {
       const size = 88, max = 880; let dong = [[]], wd = 0; c.textAlign = 'center'; const O = g.tu.map(x => { const s = x.n ? size * 1.16 : size; c.font = `900 ${s}px BVP`; return { x, s, w: c.measureText(x.w).width, sp: s * (x.n ? .34 : .29) }; });
       const tong = O.reduce((a, o) => a + o.w + o.sp, 0); const lim = tong > max ? Math.max(tong / 2 + 60, ...O.map(o => o.w)) : max; for (const o of O) { if (wd + o.w > Math.min(lim, max) && dong.at(-1).length) { dong.push([]); wd = 0; } dong.at(-1).push(o); wd += o.w + o.sp; }
@@ -27,5 +27,5 @@ export class PhuDe {
     }
     c.restore();
   }
-  doan(c, s, x, y, w, size, lh) { c.font = `600 ${size}px BVP`; c.textAlign = 'left'; let d = ''; const D = []; for (const t of s.split(' ')) { if (c.measureText(d + t).width > w) { D.push(d); d = ''; } d += t + ' '; } D.push(d); c.lineJoin = 'round'; D.forEach((l, i) => { c.strokeStyle = 'rgba(15,10,8,.75)'; c.lineWidth = 7; c.strokeText(l, x, y + i * lh); c.fillStyle = '#fff'; c.fillText(l, x, y + i * lh); }); }
+  doan(c, s, x, y, w, size, lh) { c.font = `600 ${size}px BVP`; c.textAlign = 'center'; let d = ''; const D = []; for (const t of s.split(' ')) { if (c.measureText(d + t).width > w) { D.push(d); d = ''; } d += t + ' '; } D.push(d); c.lineJoin = 'round'; D.forEach((l, i) => { c.strokeStyle = 'rgba(15,10,8,.75)'; c.lineWidth = 7; c.strokeText(l, x, y + i * lh); c.fillStyle = '#fff'; c.fillText(l, x, y + i * lh); }); }
 }

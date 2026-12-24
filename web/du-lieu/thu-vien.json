@@ -11033,6 +11033,27 @@
    ]
   },
   {
+   "ma": "TT-22",
+   "ten": "Đêm Giáng sinh im tiếng súng",
+   "ten_en": "The Christmas the Guns Fell Silent",
+   "trang": "chuyen-su/TT-22.html",
+   "video": {
+    "thoi_luong": 35.1,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-22.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-22.jpg",
+   "bai_goc": "L8-B12",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 12. Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917",
+   "nguon_mo_rong": [
+    "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+    "https://www.worldhistory.org/The_Christmas_Truce/",
+    "https://www.nam.ac.uk/explore/christmas-ww1"
+   ]
+  },
+  {
    "ma": "TT-01",
    "ten": "Kho vũ khí bí mật dưới lòng đất Cổ Loa",
    "ten_en": "The Secret Arsenal under Co Loa",

@@ -1,0 +1,123 @@
+{
+ "ma": "TT-22",
+ "ten_tap": "Đêm Giáng sinh im tiếng súng",
+ "ten_tap_en": "The Christmas the Guns Fell Silent",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 12. Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917"
+ },
+ "nguon_mo_rong": [
+  "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+  "https://www.worldhistory.org/The_Christmas_Truce/",
+  "https://www.nam.ac.uk/explore/christmas-ww1"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đêm nay, họ là kẻ thù. Sáng mai, họ sẽ đá bóng cùng nhau! Chuyện có thật, Giáng sinh năm 1914.",
+     "Tonight they are enemies. Tomorrow morning they'll play football together! A true story: Christmas 1914."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chiến tranh thế giới thứ nhất. Lính Anh và lính Đức nằm trong chiến hào, có nơi chỉ cách nhau vài chục mét.",
+     "The First World War. British and German soldiers lay in trenches, in places just dozens of metres apart."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bỗng… phía quân Đức, một cây thông sáng nến. Rồi cây thứ hai, rồi… tiếng hát.",
+     "Then… on the German side, a fir tree lit with candles. Then a second. Then… singing."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Đức",
+     "Giáng sinh vui vẻ, các bạn Anh!",
+     "Merry Christmas, Englishmen!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lính Anh ngơ ngác, rồi cũng hát đáp lại.",
+     "The British stared, then sang back."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sáng hôm sau, một người bước ra. Không ai bắn. Rồi họ ùa ra, bắt tay, đổi quà, có nơi còn đá bóng!",
+     "Next morning, one man stepped out. Nobody fired. Then they poured out, shook hands, swapped gifts, and in places even played football!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Không vị tướng nào ra lệnh. Những người lính tự ngừng bắn.",
+     "No general ordered it. The soldiers stopped shooting by themselves."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng chỉ ít ngày sau, tiếng súng lại vang. Chiến tranh kéo dài thêm gần bốn năm.",
+     "But within days the guns were back. The war went on for almost four more years."
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu có mặt đêm ấy, bạn sẽ tặng gì cho người bên kia?",
+     "If you'd been there that night, what would you give the other side?"
+    ]
+   ]
+  }
+ ]
+}
