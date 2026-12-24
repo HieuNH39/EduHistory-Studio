@@ -151,3 +151,102 @@ chuyen("TT-24", "Cừu, vịt, gà: ba phi hành khách đầu tiên", "Sheep, D
   ["kc", "| Chỉ hai tháng sau, con người {gio}cũng *bay* theo."],
   ["kc", "| Nếu còn một chỗ trống trên khí cầu, bạn có dám lên không?"]],
  ["The first balloon passengers… weren't human. They were a sheep, a duck and a rooster!", "In 1783 France's Montgolfier brothers built a hot-air balloon. But could you breathe up there? Nobody knew!", "Send some prisoners up!", "Oh no, let the animals go first!", "The palace of Versailles, packed with people. Three, two, one… lift-off!", "Eight minutes in the sky, over three kilometres, then… thud! Down in the woods. All three were safe!", "Just two months later, humans flew too.", "If there were one free spot on the balloon, would you dare?"])
+
+# ================================================================= đợt 2 (25/12/2026)
+TD = "Lời thoại nhân vật là phần dựng lại cho sinh động."
+chuyen("TT-25", "Hươu cao cổ hoá… kì lân", "The Giraffe Who Became a Unicorn", S7, "Bài 4. Trung Quốc từ thế kỉ III TCN đến giữa thế kỉ XIX",
+ ["https://metmuseum.org/art/collection/search/51649", "https://www.smithsonianmag.com/smart-news/peculiar-story-giraffes-medieval-china-180963737/", "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china"], "imperial-grandeur", ["cung_dien"],
+ [["kc", "Cả triều đình {boom}*làm thơ ca ngợi*… | một con *hươu cao cổ*! | Chuyện gì vậy?"],
+  ["kc", "| Năm 1414, vua xứ Ben-gan gửi tặng hoàng đế nhà Minh | một con vật *chưa ai từng thấy*."],
+  ["Quan nhà Minh", "| Cổ dài, chân hươu, lại có sừng! Là {ding}*kì lân*!"],
+  ["kc", "| Kì lân là thần thú trong truyền thuyết, | chỉ xuất hiện khi… vua {lap}*tài giỏi*."],
+  ["Hoàng đế nhà Minh", "| Ồ, thế thì… *chuẩn rồi*!"],
+  ["kc", "| Quan lại thi nhau viết thơ chúc mừng. | Con vật còn được *vẽ tranh*, nhiều bản nay vẫn còn."],
+  ["kc", "| Nó đến từ tận *châu Phi*, | vượt cả Ấn Độ Dương, | đúng thời Trịnh Hoà dẫn {trong}*hạm đội khổng lồ* đi biển xa."],
+  ["kc", "| Con vật nào lần đầu nhìn thấy làm bạn *sốc* nhất?"]],
+ ["A whole court wrote poems praising… a giraffe! What happened?", "In 1414, the king of Bengal sent the Ming emperor an animal nobody there had ever seen.", "Long neck, deer legs, and horns! It's a qilin!", "The qilin is a mythical beast that only appears when the ruler is… brilliant.", "Oh, well then… that must be right!", "Officials raced to write congratulations. The animal was painted too, and many copies survive.", "It came all the way from Africa, across the Indian Ocean, in the age when Zheng He led giant fleets overseas.", "Which animal shocked you most the first time you saw it?"], TD)
+
+chuyen("TT-26", "Muốn dân ăn khoai? Hãy cấm họ!", "The Forbidden Potatoes", S8, "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII",
+ ["https://www.nationalgeographic.com/history/article/potato-history-france-western-europe", "https://en.wikipedia.org/wiki/Antoine-Augustin_Parmentier", "https://en.chateauversailles.fr/discover/history/great-characters/antoine-augustin-parmentier"], "vietnam-festival", ["dong_que"],
+ [["kc", "Muốn cả nước ăn khoai tây? | Đừng mời. | Hãy… {sai}*cấm* họ lấy!"],
+  ["kc", "| Thế kỉ mười tám, nhiều người Pháp chê khoai tây: | đồ cho… {truot}*lợn ăn*!"],
+  ["kc", "| Dược sĩ {ding}*Pác-măng-chi-ê* thì khác. | Hồi làm tù binh, ông từng sống nhờ khoai tây."],
+  ["Pác-măng-chi-ê", "| Tâu bệ hạ, xin cho thần một mảnh ruộng!"],
+  ["kc", "| Tương truyền, ban ngày, lính {dao}*gác kín* ruộng khoai. | Dân tò mò: chắc phải *quý lắm*! | Đêm xuống, lính rút hết, | và dân… {gio}*lẻn vào đào trộm*!"],
+  ["kc", "| Trúng kế! | Khoai tây {bop}*mọc khắp nơi*."],
+  ["kc", "| Mẹo lính gác có thể chỉ là giai thoại. | Nhưng món khoai nghiền Pháp *mang tên ông* là có thật."],
+  ["kc", "| Càng cấm càng thích. Bạn từng bị thế chưa?"]],
+ ["Want a whole country to eat potatoes? Don't invite them. Forbid them!", "In the 18th century many French people sneered at potatoes: food for pigs!", "The pharmacist Parmentier disagreed. As a prisoner of war he had lived on potatoes.", "Your Majesty, please grant me a field!", "Legend says that by day guards surrounded the potato field. People wondered: it must be precious! At night the guards left, and people… sneaked in to steal them!", "It worked! Potatoes spread everywhere.", "The guard trick may be just a tale. But the French potato dish that bears his name is real.", "Forbidden things are tempting. Has that ever happened to you?"], "Mẹo cho lính gác ruộng khoai là giai thoại. " + TD)
+
+chuyen("TT-27", "Bị giáo đâm vẫn ngồi đan sọt", "The Basket Weaver Who Felt No Spear", S7, "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên",
+ ["https://mekongasean.vn/ve-phu-ung-nghe-chuyen-ke-ve-danh-tuong-pham-ngu-lao-va-nhung-di-tich-54281.html", "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Ng%C5%A9_L%C3%A3o"], "vietnam-festival", ["dong_que"],
+ [["kc", "Bị giáo chọc vào đùi, | chàng trai này vẫn… {truot}*ngồi đan sọt*!"],
+  ["kc", "| Thời Trần, đoàn quân của Hưng Đạo Vương đi qua làng Phù Ủng. | Lính hô {trong}*tránh đường*! | Chàng không nhúc nhích."],
+  ["Lính nhà Trần", "| Này! Có nghe thấy không?"],
+  ["kc", "| Tương truyền, lính lấy giáo {vach}*đâm vào đùi*, | chàng vẫn không hay biết."],
+  ["Phạm Ngũ Lão", "| Ấy chết! Tôi mải nghĩ một câu trong *binh thư*."],
+  ["kc", "| Hỏi phép dùng binh, chàng đáp {ding}*vanh vách*. | Hưng Đạo Vương mừng quá, mời luôn về kinh."],
+  ["kc", "| Chàng đan sọt ấy là {boom}*Phạm Ngũ Lão*, | sau thành danh tướng đánh quân Nguyên."],
+  ["kc", "| Lần gần nhất bạn mải mê đến quên cả trời đất là khi nào?"]],
+ ["Poked in the thigh with a spear, this young man just kept… weaving his basket!", "Under the Tran, Prince Hung Dao's troops passed through Phu Ung village. Soldiers shouted: make way! He did not move.", "Hey! Can't you hear?", "Legend says a soldier jabbed his thigh with a spear, and he still did not notice.", "Oh dear! I was lost in a line from a book of war.", "Asked about strategy, he answered perfectly. The prince was delighted and took him to the capital.", "That basket weaver was Pham Ngu Lao, later a famous general against the Yuan.", "When were you last so absorbed that you forgot the whole world?"], "Chuyện giáo đâm vào đùi là giai thoại. " + TD)
+
+chuyen("TT-28", "Phố đông nghịt mà chỉ có hai người", "Only Two People on a Crowded Street", S7, "Bài 13. Đại Việt thời Trần (1226 – 1400)",
+ ["https://baophapluat.vn/giai-thoai-quan-trang-dau-tri-ca-trieu-dinh-phuong-bac-post179335.html", "https://plo.vn/cau-be-xau-xi-thanh-luong-quoc-trang-nguyen-post388040.html"], "imperial-grandeur", ["cung_dien"],
+ [["kc", "Vua Nguyên hỏi: | mỗi ngày có *bao nhiêu người* đi trên phố kinh đô? | Đáp án là… {boom}*hai*!"],
+  ["kc", "| Người trả lời là Trạng nguyên nước Việt, {ding}*Mạc Đĩnh Chi*, | đang đi sứ nhà Nguyên."],
+  ["Vua Nguyên", "| Phố đông nghịt, sao chỉ có hai?"],
+  ["Mạc Đĩnh Chi", "| Tâu, một người vì *danh*, | một người vì *lợi*!"],
+  ["kc", "| Ai ra đường mà chẳng vì một trong hai. | Cả triều đình… {truot}*cứng họng*."],
+  ["kc", "| Trước đó, ông tới cửa ải muộn, cửa đóng im ỉm. | Quan gác ra một vế đối {tich}*hóc búa*. | Ông đáp ngay, | và… {chuong}*cửa mở*!"],
+  ["kc", "| Tương truyền, vua Nguyên phục tài, phong ông là {trong}*Lưỡng quốc Trạng nguyên*."],
+  ["kc", "| Theo bạn, trên phố còn có người thứ ba đi vì điều gì?"]],
+ ["The Yuan emperor asked: how many people walk the capital's streets each day? The answer: two!", "The man who answered was the Vietnamese laureate Mac Dinh Chi, on a mission to the Yuan court.", "The streets are packed. How can there be only two?", "Sire, one walks for fame, and one walks for profit!", "Who goes out for anything else? The whole court was speechless.", "Earlier he had reached the border gate late and found it shut. The guards set him a fiendish couplet. He answered at once, and… the gate opened!", "Legend says the impressed emperor named him Laureate of Two Nations.", "What do you think a third person on that street would walk for?"], "Chuyện đối đáp là giai thoại về Mạc Đĩnh Chi. " + TD)
+
+chuyen("TT-29", "Người khiến tướng giặc sợ phát ốm", "The Man Who Scared a Governor Sick", S6, "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X",
+ ["https://daibieunhandan.vn/viet-su-giai-thoai-bo-cai-dai-vuong-phung-hung-10039041.html", "https://www.vtcnews.vn/vi-vua-nao-giet-ho-du-khien-tuong-giac-so-hai-phat-benh-ma-chet-ar768798.html"], "imperial-grandeur", ["dong_que"],
+ [["kc", "Ông nổi dậy, | tướng giặc sợ quá… {truot}*phát ốm*! | Ông là ai?"],
+  ["kc", "| Thế kỉ tám, nước ta bị nhà Đường đô hộ. | Ở Đường Lâm có một người khoẻ lạ thường:"],
+  ["kc", "| {bich}*vật được trâu*, | {boom}*đánh được hổ*! | Đó là {ding}*Phùng Hưng*."],
+  ["kc", "| Quan đô hộ Cao Chính Bình vơ vét, bắt dân đóng thuế nặng. | Phùng Hưng đứng lên."],
+  ["Phùng Hưng", "| Bà con! Theo ta, {reo}*vây thành*!"],
+  ["kc", "| Quân Đường thua trận. | Cao Chính Bình lo sợ, đổ bệnh rồi {go}*chết*."],
+  ["kc", "| Ông làm chủ thành, lo cho dân. | Sau khi mất, ông được gọi là {trong}*Bố Cái Đại Vương*. | Bố là cha, cái là *mẹ*."],
+  ["kc", "| Cả cha lẫn mẹ trong một cái tên. Bạn thấy tên này hay không?"]],
+ ["He rose up, and the enemy governor was so scared… he fell ill! Who was he?", "In the 8th century our land was ruled by the Tang. In Duong Lam lived an unusually strong man:", "he could wrestle a buffalo and fight a tiger! This was Phung Hung.", "The governor Cao Chinh Binh plundered the people with heavy taxes. Phung Hung stood up.", "Everyone! Follow me, surround the citadel!", "The Tang troops lost. Cao Chinh Binh, sick with fear, died.", "Phung Hung took the citadel and cared for the people. After his death he was called Bo Cai Dai Vuong. Bo means father, cai means mother.", "Father and mother in one name. Do you like it?"], TD)
+
+chuyen("TT-30", "Quả cam nổi tiếng nhất sử Việt", "The Most Famous Orange in Vietnam", S7, "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên",
+ ["https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Qu%E1%BB%91c_To%E1%BA%A3n", "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Qu%E1%BB%91c_To%E1%BA%A3n"], "imperial-grandeur", ["song"],
+ [["kc", "Một quả cam bị bóp nát… | mà hơn {boom}*bảy trăm năm* sau vẫn được nhắc!"],
+  ["kc", "| Năm 1282, giặc Nguyên lăm le xâm lược. | Vua Trần họp bàn ở {trong}*Bình Than*."],
+  ["kc", "| {ding}*Trần Quốc Toản* cũng tới. | Nhưng cậu còn nhỏ, nên… *không được vào họp*."],
+  ["Vua Trần", "| Cháu còn nhỏ, ăn quả cam này đã!"],
+  ["kc", "| Vừa tủi, vừa căm giặc, tay cậu siết chặt. | Mở ra, quả cam đã… {bich}*nát bét*!"],
+  ["kc", "| Về nhà, cậu gom hơn nghìn người, sắm vũ khí, | dựng cờ thêu sáu chữ:"],
+  ["Trần Quốc Toản", "| {tru}*Phá cường địch, báo hoàng ân*!"],
+  ["kc", "| Nghĩa là: phá giặc mạnh, đền ơn vua. | Ra trận, cậu luôn {ngua}*xông lên trước*!"],
+  ["kc", "| Bị chê còn nhỏ, bạn sẽ làm gì?"]],
+ ["A crushed orange… still remembered more than seven hundred years later!", "In 1282 the Yuan threatened to invade. The Tran king held a war council at Binh Than.", "Tran Quoc Toan came too. But he was too young, so… he was not allowed in.", "You are still young. Have this orange first!", "Ashamed and furious at the enemy, he clenched his fist. When he opened it, the orange was… crushed!", "Back home he gathered over a thousand people, prepared weapons and raised a flag with six words:", "Defeat the strong enemy, repay the king!", "In battle, he always charged at the front!", "If people said you were too young, what would you do?"], TD)
+
+chuyen("TT-31", "Khi quân đội thua… đà điểu", "The War Australia Lost to Birds", S9, "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945",
+ ["https://www.nationalgeographic.com/history/article/australian-emu-war-history", "https://en.wikipedia.org/wiki/Emu_War", "https://www.historyhit.com/the-great-emu-war/"], "atlas-vietnam", ["dong_que"],
+ [["kc", "Quân đội Úc mang *súng máy* | đi đánh… {truot}*đà điểu*. | Và… {boom}*thua*!"],
+  ["kc", "| Năm 1932, giữa thời Đại khủng hoảng, | khoảng {reo}*hai vạn* con đà điểu ê-mu tràn vào ruộng lúa mì."],
+  ["Nông dân Úc", "| Cứu với! Chúng phá hết lúa rồi!"],
+  ["kc", "| Ba người lính, hai khẩu súng máy, *mười nghìn viên đạn*. | Súng vừa nổ, {phao}đàn chim… {gio}*toả ra chạy mất hút*!"],
+  ["Thiếu tá", "| Lên xe! Đuổi theo! … Ơ, không kịp!"],
+  ["kc", "| Hơn một tháng, báo cáo ghi: hạ được *986* con. | Số còn lại vẫn… {bop}*ung dung ăn lúa*."],
+  ["kc", "| Quân đội đành {go}*rút lui*. | Báo chí gọi đó là *Chiến tranh Ê-mu*."],
+  ["kc", "| Theo bạn, tỉ số chung cuộc là bao nhiêu?"]],
+ ["The Australian army took machine guns to fight… emus. And… lost!", "In 1932, during the Great Depression, about twenty thousand emus poured into the wheat fields.", "Help! They're ruining all the wheat!", "Three soldiers, two machine guns, ten thousand rounds. At the first shot, the birds… scattered and vanished!", "Get in the truck! After them! … Oh, too slow!", "After more than a month, the report said 986 birds. The rest calmly… went on eating wheat.", "The army withdrew. Newspapers called it the Emu War.", "So what do you think the final score was?"], TD)
+
+chuyen("TT-32", "Cả thành phố không thể ngừng nhảy", "The City That Couldn't Stop Dancing", S7, "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo",
+ ["https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania", "https://www.history.com/articles/what-was-the-dancing-plague-of-1518", "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/"], "atlas-vietnam", ["pho"],
+ [["kc", "Người ta nhảy múa suốt nhiều ngày… | mà {boom}*không dừng lại được*!"],
+  ["kc", "| Mùa hè năm 1518, ở thành phố *Xtra-xbua*, | một phụ nữ bước ra phố, và… {bop}*nhảy*."],
+  ["kc", "| Một ngày. {tich}Hai ngày. {tich}Ba ngày. | Rồi hàng chục người {reo}*nhảy theo*. | Có tài liệu ghi tới *bốn trăm* người!"],
+  ["Quan thành phố", "| Cứ để họ nhảy, mệt rồi sẽ hết!"],
+  ["kc", "| Thế là dựng sân khấu, thuê nhạc công. | Kết quả… {truot}người nhảy *càng đông hơn*!"],
+  ["kc", "| Cuối cùng, họ được đưa đi hành hương, | và cơn nhảy múa {gio}*tắt dần*."],
+  ["kc", "| Vì sao? Có nhà nghiên cứu cho là *căng thẳng tập thể* sau những năm đói kém, dịch bệnh. | Đến nay vẫn là {lap}*bí ẩn*."],
+  ["kc", "| Bài nhạc nào khiến bạn không thể đứng yên?"]],
+ ["People danced for days on end… and could not stop!", "In the summer of 1518, in the city of Strasbourg, a woman stepped into the street and… danced.", "One day. Two days. Three days. Then dozens joined in. Some records mention four hundred people!", "Let them dance. They'll tire and stop!", "So they built a stage and hired musicians. The result… even more dancers!", "In the end the dancers were taken on a pilgrimage, and the mania faded away.", "Why? Some researchers blame collective stress after years of hunger and disease. It is still a mystery.", "Which song makes it impossible for you to stand still?"], TD)

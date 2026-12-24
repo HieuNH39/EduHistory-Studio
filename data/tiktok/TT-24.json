@@ -1,0 +1,112 @@
+{
+ "ma": "TT-24",
+ "ten_tap": "Cừu, vịt, gà: ba phi hành khách đầu tiên",
+ "ten_tap_en": "Sheep, Duck, Rooster: First to Fly",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 13. Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX"
+ },
+ "nguon_mo_rong": [
+  "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight",
+  "https://www.space.com/16595-montgolfiers-first-balloon-flight.html",
+  "https://www.guinnessworldrecords.com/world-records/first-living-creatures-to-take-flight-in-a-man-made-craft"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hành khách đầu tiên bay bằng khí cầu… không phải con người. Mà là một con cừu, một con vịt, và một con gà trống!",
+     "The first balloon passengers… weren't human. They were a sheep, a duck and a rooster!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1783, anh em Mông-gôn-phi-ê ở Pháp làm ra khí cầu bay bằng khí nóng. Nhưng trên kia có thở được không? Chẳng ai biết!",
+     "In 1783 France's Montgolfier brothers built a hot-air balloon. But could you breathe up there? Nobody knew!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Pháp",
+     "Cho tù nhân bay thử đi!",
+     "Send some prisoners up!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Mông-gôn-phi-ê",
+     "Ấy, để thú vật đi trước ạ!",
+     "Oh no, let the animals go first!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cung điện Véc-xai, đông nghịt người. Ba, hai, một… bay!",
+     "The palace of Versailles, packed with people. Three, two, one… lift-off!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tám phút trên trời, hơn ba ki-lô-mét, rồi… bịch! Đáp xuống rừng. Cả ba vẫn an toàn!",
+     "Eight minutes in the sky, over three kilometres, then… thud! Down in the woods. All three were safe!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chỉ hai tháng sau, con người cũng bay theo.",
+     "Just two months later, humans flew too."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu còn một chỗ trống trên khí cầu, bạn có dám lên không?",
+     "If there were one free spot on the balloon, would you dare?"
+    ]
+   ]
+  }
+ ]
+}

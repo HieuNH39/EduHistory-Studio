@@ -29,7 +29,7 @@ export class May {
       float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233))+t*3.7)*43758.5453);}
       void o(vec2 d){float R=.34*fv/z0;float z=Zs(v+d*R*vec2(px.x/px.y,1.));float dz=z0-z;O+=smoothstep(.02,.16,dz)*(1.-smoothstep(.35,.8,dz));}
       vec3 A(vec3 x){return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.);}
-      void main(){vec3 c=texture2D(tc,v).rgb;vec3 nb=(texture2D(tc,v+vec2(px.x,0.)).rgb+texture2D(tc,v-vec2(px.x,0.)).rgb+texture2D(tc,v+vec2(0.,px.y)).rgb+texture2D(tc,v-vec2(0.,px.y)).rgb)*.25;c=max(c+clamp(c-nb,-.12,.12)*.45,0.);z0=Zs(v);O=0.;if(ao>0.&&z0<60.){${ao}}c*=1.-ao*min(O/7.*1.5,.75);vec4 m=texture2D(tm,v);c=mix(c,m.rgb,smoothstep(.03,.2,m.a));c+=texture2D(tb,v).rgb*loe;
+      void main(){vec3 c=texture2D(tc,v).rgb;vec3 nb=(texture2D(tc,v+vec2(px.x,0.)).rgb+texture2D(tc,v-vec2(px.x,0.)).rgb+texture2D(tc,v+vec2(0.,px.y)).rgb+texture2D(tc,v-vec2(0.,px.y)).rgb)*.25;c=max(c+clamp(c-nb,-.12,.12)*.45,0.);z0=Zs(v);O=0.;if(ao>0.&&z0<60.){${ao}}c*=1.-ao*min(O/7.*1.5,.75);vec4 m=(texture2D(tm,v+px*vec2(2.,.7))+texture2D(tm,v+px*vec2(-.7,2.))+texture2D(tm,v+px*vec2(-2.,-.7))+texture2D(tm,v+px*vec2(.7,-2.)))*.25;c=mix(c,m.rgb,smoothstep(.03,.2,m.a));c+=texture2D(tb,v).rgb*loe;
       c*=sangT*am;c=A(c*.82);float l=dot(c,vec3(.299,.587,.114));c=mix(vec3(l),c,sac);c=mix(vec3(.5),c,tuong);c+=bong*(1.-l)*(1.-l);
       vec2 p=v-vec2(.5,.52);c*=1.-toi_*smoothstep(.16,.72,dot(p*vec2(1.,.9),p*vec2(1.,.9))*2.1);c=pow(max(c,0.),vec3(1./2.2));c+=(h(v*937.)-.5)*.02;c=mix(c,vec3(1.),trang);c*=1.-den;gl_FragColor=vec4(c,1.);}`);
   }

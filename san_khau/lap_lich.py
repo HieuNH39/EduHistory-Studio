@@ -9,7 +9,9 @@ RA = os.path.join(ROOT, "renders/san_khau"); SR = 48000
 GIONG = {"kc": ("Anh Khôi", 1.05, 0), "Sứ giả": ("Minh Đức", 1.08, 0), "Nguyễn Hiền": ("Mạnh Dũng", 1.05, 4.5), "Sứ nhà Minh": ("Minh Triết", 1.05, 0),
          "Tướng giặc": ("Phạm Tuyên", 1.08, -1), "Yết Kiêu": ("Quốc Tuấn", 1.1, 0), "Triệu Quang Phục": ("Xuân Vĩnh", 1.05, 0), "Hồ Nguyên Trừng": ("Hải Đăng", 1.05, 0),
          "Vua Lý Thánh Tông": ("Thiện Minh", 1.06, 0), "Săm-pô-li-ông": ("Adam", 1.1, 1), "Công chúa": ("Đoan Trang", 1.08, 1.5), "Lính Đức": ("Adam", 1.05, 0),
-         "Bà nông dân": ("Kim Thanh", 1.08, -1), "Ga-ga-rin": ("Hải Đăng", 1.08, 0), "Vua Pháp": ("Minh Đức", 1.08, 0), "Mông-gôn-phi-ê": ("Đức Trí", 1.1, 0)}
+         "Bà nông dân": ("Kim Thanh", 1.08, -1), "Ga-ga-rin": ("Hải Đăng", 1.08, 0), "Vua Pháp": ("Minh Đức", 1.08, 0), "Mông-gôn-phi-ê": ("Đức Trí", 1.1, 0),
+         "Quan nhà Minh": ("Minh Triết", 1.08, 0), "Hoàng đế nhà Minh": ("Minh Đức", 1.06, 0), "Pác-măng-chi-ê": ("Đức Trí", 1.08, 0), "Lính nhà Trần": ("Quốc Tuấn", 1.1, 0), "Phạm Ngũ Lão": ("Xuân Vĩnh", 1.06, 0), "Vua Nguyên": ("Phạm Tuyên", 1.06, 0),
+         "Mạc Đĩnh Chi": ("Hải Đăng", 1.06, 0), "Phùng Hưng": ("Quốc Tuấn", 1.05, 0), "Vua Trần": ("Thiện Minh", 1.05, 0), "Trần Quốc Toản": ("Mạnh Dũng", 1.06, 3), "Nông dân Úc": ("Kim Thanh", 1.1, 0), "Thiếu tá": ("Minh Đức", 1.1, 0), "Quan thành phố": ("Minh Triết", 1.06, 0)}
 
 def tach(cau):
     """→ (chữ đọc, danh sách từ: {w, cat, nhan, tieng})"""
