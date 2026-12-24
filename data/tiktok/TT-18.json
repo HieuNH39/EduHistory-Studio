@@ -1,0 +1,111 @@
+{
+ "ma": "TT-18",
+ "ten_tap": "Cô gái hái dâu trị nước",
+ "ten_tap_en": "The Mulberry Girl Who Ran a Kingdom",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 11. Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)"
+ },
+ "nguon_mo_rong": [
+  "https://nhandan.vn/hoang-thai-hau-y-lan-post467406.html",
+  "https://daidoanket.vn/thai-hau-y-lan-nguoi-phu-nu-vi-dai-10153525.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện gặp gỡ bên gốc lan được kể theo sử cũ và truyền thuyết.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua đi qua, cả làng ùa ra xem. Chỉ một cô gái… không thèm nhìn.",
+     "The king passed by and the whole village rushed out. Only one girl… didn't even look."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Lý Thánh Tông",
+     "Sao nàng không ra xem?",
+     "Why don't you come and see?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, cô mải hái dâu, đứng tựa gốc lan. Vua mến cô gái thông minh, đón vào cung, gọi là Ỷ Lan: tựa gốc lan.",
+     "Legend says she was busy picking mulberry leaves, leaning on an orchid tree. Charmed by her wit, the king took her to the palace and named her Y Lan, 'leaning on the orchid'."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1069, vua đi đánh Chiêm Thành, giao cả đất nước cho nàng.",
+     "In 1069 the king went to war with Champa and left the whole country to her."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua đánh mãi không thắng, chán nản quay về. Dọc đường, dân khen nức nở: nhờ bà Ỷ Lan, nước yên, dân no!",
+     "He couldn't win and turned back, dejected. On the road people were full of praise: thanks to Lady Y Lan, the land is at peace and well fed!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Lý Thánh Tông",
+     "Nàng làm được thế, lẽ nào ta chịu thua?",
+     "If she can do that, how can I give up?"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua quay ngựa, đánh tiếp, và thắng!",
+     "He turned his horse around, fought on, and won!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một cô gái hái dâu, trị cả một đất nước. Bạn còn biết người phụ nữ nào giỏi như thế trong sử Việt?",
+     "A mulberry girl ran a kingdom. Which other great women in Vietnamese history do you know?"
+    ]
+   ]
+  }
+ ]
+}
