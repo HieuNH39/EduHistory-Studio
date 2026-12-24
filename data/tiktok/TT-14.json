@@ -1,0 +1,122 @@
+{
+ "ma": "TT-14",
+ "ten_tap": "Cân voi bằng một chiếc thuyền",
+ "ten_tap_en": "Weighing an Elephant with a Boat",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 17. Đại Việt thời Lê sơ (1428 – 1527)"
+ },
+ "nguon_mo_rong": [
+  "https://tuoitre.vn/lam-cach-nao-can-mot-con-ca-voi-190-tan-dang-boi-tren-bien-20191002145015029.htm",
+  "https://vietnamnet.vn/trieu-dai-dau-tien-nao-dua-mon-toan-vao-noi-dung-thi-cu-2188569.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện cân voi là giai thoại về Lương Thế Vinh.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đố bạn: cân con voi này kiểu gì, khi cái cân chỉ bé bằng bàn tay?",
+     "Quick puzzle: how do you weigh this elephant when the scale is only as big as your hand?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sứ nhà Minh mang đúng câu đố ấy ra thách Trạng nguyên Lương Thế Vinh.",
+     "A Ming envoy brought that very riddle to challenge laureate Luong The Vinh."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Sứ nhà Minh",
+     "Quan Trạng cân nổi không?",
+     "Can you weigh it, sir?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ai cũng nín thở. Ông chỉ mỉm cười, rồi dắt voi… xuống thuyền!",
+     "Everyone held their breath. He just smiled and led the elephant… onto a boat!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thuyền chìm một đoạn. Ông vạch ngay một vạch sát mép nước.",
+     "The boat sank a little. He marked the waterline at once."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Voi lên bờ, đá đổ xuống: một hòn, mười hòn, trăm hòn… tới khi thuyền chìm đúng vạch cũ.",
+     "Elephant off, stones on: one, ten, a hundred… until the boat sank to the very same mark."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vậy là đá nặng bằng voi! Cân từng hòn, cộng lại là xong.",
+     "So the stones weigh as much as the elephant! Weigh each stone and add them up."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sứ giả há hốc mồm. Từ đó, dân gian gọi ông là Trạng Lường.",
+     "The envoy's jaw dropped. From then on people called him the Measuring Laureate."
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giai thoại thôi, nhưng mẹo này đúng vật lí đấy. Còn bạn, bạn cân voi kiểu gì?",
+     "It's only a folk tale, but the physics is right. How would you weigh an elephant?"
+    ]
+   ]
+  }
+ ]
+}

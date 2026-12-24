@@ -1,6 +1,6 @@
 {
  "nguon": "Sinh tự động bởi web/_cong-cu/tao_thu_vien.py từ data/catalog, data/scripts, video đã dựng, web/mo-phong, web/du-lieu/lien-ket.json",
- "cap_nhat": "19/11/2026",
+ "cap_nhat": "24/12/2026",
  "bai": [
   {
    "id": "L6-B1",
@@ -1228,8 +1228,8 @@
    ],
    "video": {
     "thoi_luong": 47.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B1-01.mp4"
    },
    "youtube": null,
@@ -1254,8 +1254,8 @@
    ],
    "video": {
     "thoi_luong": 109.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B1-02.mp4"
    },
    "youtube": null,
@@ -1280,8 +1280,8 @@
    ],
    "video": {
     "thoi_luong": 127.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B1-03.mp4"
    },
    "youtube": null,
@@ -1306,8 +1306,8 @@
    ],
    "video": {
     "thoi_luong": 44.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B1-04.mp4"
    },
    "youtube": null,
@@ -1334,8 +1334,8 @@
    ],
    "video": {
     "thoi_luong": 48.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B2-01.mp4"
    },
    "youtube": null,
@@ -1362,8 +1362,8 @@
    ],
    "video": {
     "thoi_luong": 131.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B2-02.mp4"
    },
    "youtube": null,
@@ -1388,8 +1388,8 @@
    ],
    "video": {
     "thoi_luong": 118.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B2-03.mp4"
    },
    "youtube": null,
@@ -1414,8 +1414,8 @@
    ],
    "video": {
     "thoi_luong": 44.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B2-04.mp4"
    },
    "youtube": null,
@@ -1442,8 +1442,8 @@
    ],
    "video": {
     "thoi_luong": 183.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B2-05.mp4"
    },
    "youtube": null,
@@ -1469,8 +1469,8 @@
    ],
    "video": {
     "thoi_luong": 49.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B3-01.mp4"
    },
    "youtube": null,
@@ -1496,8 +1496,8 @@
    ],
    "video": {
     "thoi_luong": 127.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B3-02.mp4"
    },
    "youtube": null,
@@ -1523,8 +1523,8 @@
    ],
    "video": {
     "thoi_luong": 160.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B3-03.mp4"
    },
    "youtube": null,
@@ -1552,8 +1552,8 @@
    ],
    "video": {
     "thoi_luong": 140.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B4-01.mp4"
    },
    "youtube": null,
@@ -1579,8 +1579,8 @@
    ],
    "video": {
     "thoi_luong": 133.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B4-02.mp4"
    },
    "youtube": null,
@@ -1607,8 +1607,8 @@
    ],
    "video": {
     "thoi_luong": 121.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B4-03.mp4"
    },
    "youtube": null,
@@ -1635,8 +1635,8 @@
    ],
    "video": {
     "thoi_luong": 63.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B4-04.mp4"
    },
    "youtube": null,
@@ -1661,9 +1661,9 @@
     21
    ],
    "video": {
-    "thoi_luong": 51.1,
-    "rong": 1080,
-    "cao": 1920,
+    "thoi_luong": 51.2,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B5-01.mp4"
    },
    "youtube": null,
@@ -1689,8 +1689,8 @@
    ],
    "video": {
     "thoi_luong": 43.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B5-02.mp4"
    },
    "youtube": null,
@@ -1717,8 +1717,8 @@
    ],
    "video": {
     "thoi_luong": 154.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B5-03.mp4"
    },
    "youtube": null,
@@ -1745,8 +1745,8 @@
    ],
    "video": {
     "thoi_luong": 92.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B5-04.mp4"
    },
    "youtube": null,
@@ -1772,8 +1772,8 @@
    ],
    "video": {
     "thoi_luong": 153.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B6-01.mp4"
    },
    "youtube": null,
@@ -1799,8 +1799,8 @@
    ],
    "video": {
     "thoi_luong": 127.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B6-02.mp4"
    },
    "youtube": null,
@@ -1827,8 +1827,8 @@
    ],
    "video": {
     "thoi_luong": 231.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B6-03.mp4"
    },
    "youtube": null,
@@ -1856,8 +1856,8 @@
    ],
    "video": {
     "thoi_luong": 52.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B6-04.mp4"
    },
    "youtube": null,
@@ -1883,8 +1883,8 @@
    ],
    "video": {
     "thoi_luong": 143.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B7-01.mp4"
    },
    "youtube": null,
@@ -1910,8 +1910,8 @@
    ],
    "video": {
     "thoi_luong": 160.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B7-02.mp4"
    },
    "youtube": null,
@@ -1936,9 +1936,9 @@
     32
    ],
    "video": {
-    "thoi_luong": 48.5,
-    "rong": 1080,
-    "cao": 1920,
+    "thoi_luong": 48.6,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B7-03.mp4"
    },
    "youtube": null,
@@ -1964,8 +1964,8 @@
    ],
    "video": {
     "thoi_luong": 170.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B7-04.mp4"
    },
    "youtube": null,
@@ -1991,8 +1991,8 @@
    ],
    "video": {
     "thoi_luong": 130.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B8-01.mp4"
    },
    "youtube": null,
@@ -2016,9 +2016,9 @@
     36
    ],
    "video": {
-    "thoi_luong": 180.3,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 180.4,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B8-02.mp4"
    },
    "youtube": null,
@@ -2045,8 +2045,8 @@
    ],
    "video": {
     "thoi_luong": 164.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B8-03.mp4"
    },
    "youtube": null,
@@ -2072,8 +2072,8 @@
    ],
    "video": {
     "thoi_luong": 48.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B8-04.mp4"
    },
    "youtube": null,
@@ -2098,8 +2098,8 @@
    ],
    "video": {
     "thoi_luong": 115.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B9-01.mp4"
    },
    "youtube": null,
@@ -2126,9 +2126,9 @@
     43
    ],
    "video": {
-    "thoi_luong": 212.1,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 212.2,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B9-02.mp4"
    },
    "youtube": null,
@@ -2155,8 +2155,8 @@
    ],
    "video": {
     "thoi_luong": 157.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B9-03.mp4"
    },
    "youtube": null,
@@ -2183,8 +2183,8 @@
    ],
    "video": {
     "thoi_luong": 153.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B9-04.mp4"
    },
    "youtube": null,
@@ -2211,8 +2211,8 @@
    ],
    "video": {
     "thoi_luong": 148.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B10-01.mp4"
    },
    "youtube": null,
@@ -2239,8 +2239,8 @@
    ],
    "video": {
     "thoi_luong": 193.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B10-02.mp4"
    },
    "youtube": null,
@@ -2266,8 +2266,8 @@
    ],
    "video": {
     "thoi_luong": 116.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B10-03.mp4"
    },
    "youtube": null,
@@ -2293,8 +2293,8 @@
    ],
    "video": {
     "thoi_luong": 52.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B10-04.mp4"
    },
    "youtube": null,
@@ -2319,8 +2319,8 @@
    ],
    "video": {
     "thoi_luong": 49.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B11-01.mp4"
    },
    "youtube": null,
@@ -2347,8 +2347,8 @@
    ],
    "video": {
     "thoi_luong": 150.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B11-02.mp4"
    },
    "youtube": null,
@@ -2375,8 +2375,8 @@
    ],
    "video": {
     "thoi_luong": 126.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B11-03.mp4"
    },
    "youtube": null,
@@ -2401,8 +2401,8 @@
    ],
    "video": {
     "thoi_luong": 118.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B12-01.mp4"
    },
    "youtube": null,
@@ -2428,8 +2428,8 @@
    ],
    "video": {
     "thoi_luong": 136.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B12-02.mp4"
    },
    "youtube": null,
@@ -2455,8 +2455,8 @@
    ],
    "video": {
     "thoi_luong": 54.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B12-03.mp4"
    },
    "youtube": null,
@@ -2482,8 +2482,8 @@
    ],
    "video": {
     "thoi_luong": 52.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B13-01.mp4"
    },
    "youtube": null,
@@ -2509,8 +2509,8 @@
    ],
    "video": {
     "thoi_luong": 110.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B13-02.mp4"
    },
    "youtube": null,
@@ -2536,8 +2536,8 @@
    ],
    "video": {
     "thoi_luong": 119.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B13-03.mp4"
    },
    "youtube": null,
@@ -2564,8 +2564,8 @@
    ],
    "video": {
     "thoi_luong": 175.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B13-04.mp4"
    },
    "youtube": null,
@@ -2592,8 +2592,8 @@
    ],
    "video": {
     "thoi_luong": 128.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B14-01.mp4"
    },
    "youtube": null,
@@ -2620,8 +2620,8 @@
    ],
    "video": {
     "thoi_luong": 130.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B14-02.mp4"
    },
    "youtube": null,
@@ -2647,8 +2647,8 @@
    ],
    "video": {
     "thoi_luong": 130.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B14-03.mp4"
    },
    "youtube": null,
@@ -2674,8 +2674,8 @@
    ],
    "video": {
     "thoi_luong": 108.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B14-04.mp4"
    },
    "youtube": null,
@@ -2701,8 +2701,8 @@
    ],
    "video": {
     "thoi_luong": 45.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B14-05.mp4"
    },
    "youtube": null,
@@ -2729,8 +2729,8 @@
    ],
    "video": {
     "thoi_luong": 145.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B15-01.mp4"
    },
    "youtube": null,
@@ -2757,8 +2757,8 @@
    ],
    "video": {
     "thoi_luong": 135.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B15-02.mp4"
    },
    "youtube": null,
@@ -2784,8 +2784,8 @@
    ],
    "video": {
     "thoi_luong": 138.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B15-03.mp4"
    },
    "youtube": null,
@@ -2812,8 +2812,8 @@
    ],
    "video": {
     "thoi_luong": 56.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B15-04.mp4"
    },
    "youtube": null,
@@ -2840,8 +2840,8 @@
    ],
    "video": {
     "thoi_luong": 149.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B16-01.mp4"
    },
    "youtube": null,
@@ -2867,8 +2867,8 @@
    ],
    "video": {
     "thoi_luong": 69.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B16-02.mp4"
    },
    "youtube": null,
@@ -2895,8 +2895,8 @@
    ],
    "video": {
     "thoi_luong": 159.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B16-03.mp4"
    },
    "youtube": null,
@@ -2923,8 +2923,8 @@
    ],
    "video": {
     "thoi_luong": 163.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B16-04.mp4"
    },
    "youtube": null,
@@ -2950,8 +2950,8 @@
    ],
    "video": {
     "thoi_luong": 49.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B17-01.mp4"
    },
    "youtube": null,
@@ -2977,8 +2977,8 @@
    ],
    "video": {
     "thoi_luong": 133.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B17-02.mp4"
    },
    "youtube": null,
@@ -3004,8 +3004,8 @@
    ],
    "video": {
     "thoi_luong": 113.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B17-03.mp4"
    },
    "youtube": null,
@@ -3030,8 +3030,8 @@
    ],
    "video": {
     "thoi_luong": 63.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B18-01.mp4"
    },
    "youtube": null,
@@ -3058,8 +3058,8 @@
    ],
    "video": {
     "thoi_luong": 153.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B18-02.mp4"
    },
    "youtube": null,
@@ -3086,8 +3086,8 @@
    ],
    "video": {
     "thoi_luong": 156.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B18-03.mp4"
    },
    "youtube": null,
@@ -3114,8 +3114,8 @@
    ],
    "video": {
     "thoi_luong": 193.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B18-04.mp4"
    },
    "youtube": null,
@@ -3140,8 +3140,8 @@
    ],
    "video": {
     "thoi_luong": 50.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B19-01.mp4"
    },
    "youtube": null,
@@ -3167,8 +3167,8 @@
    ],
    "video": {
     "thoi_luong": 136.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B19-02.mp4"
    },
    "youtube": null,
@@ -3193,9 +3193,9 @@
     89
    ],
    "video": {
-    "thoi_luong": 123.2,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 123.3,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B19-03.mp4"
    },
    "youtube": null,
@@ -3222,8 +3222,8 @@
    ],
    "video": {
     "thoi_luong": 221.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B19-04.mp4"
    },
    "youtube": null,
@@ -3249,8 +3249,8 @@
    ],
    "video": {
     "thoi_luong": 52.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L6-B20-01.mp4"
    },
    "youtube": null,
@@ -3277,8 +3277,8 @@
    ],
    "video": {
     "thoi_luong": 130.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B20-02.mp4"
    },
    "youtube": null,
@@ -3304,8 +3304,8 @@
    ],
    "video": {
     "thoi_luong": 162.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L6-B20-03.mp4"
    },
    "youtube": null,
@@ -3331,8 +3331,8 @@
    ],
    "video": {
     "thoi_luong": 150.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B1-01.mp4"
    },
    "youtube": null,
@@ -3358,8 +3358,8 @@
    ],
    "video": {
     "thoi_luong": 206.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B1-02.mp4"
    },
    "youtube": null,
@@ -3385,8 +3385,8 @@
    ],
    "video": {
     "thoi_luong": 57.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B1-03.mp4"
    },
    "youtube": null,
@@ -3412,8 +3412,8 @@
    ],
    "video": {
     "thoi_luong": 198.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B1-04.mp4"
    },
    "youtube": null,
@@ -3439,8 +3439,8 @@
    ],
    "video": {
     "thoi_luong": 57.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B2-01.mp4"
    },
    "youtube": null,
@@ -3467,8 +3467,8 @@
    ],
    "video": {
     "thoi_luong": 243.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B2-02.mp4"
    },
    "youtube": null,
@@ -3495,8 +3495,8 @@
    ],
    "video": {
     "thoi_luong": 104.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B2-03.mp4"
    },
    "youtube": null,
@@ -3522,8 +3522,8 @@
    ],
    "video": {
     "thoi_luong": 155.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B2-04.mp4"
    },
    "youtube": null,
@@ -3548,8 +3548,8 @@
    ],
    "video": {
     "thoi_luong": 49.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B2-05.mp4"
    },
    "youtube": null,
@@ -3575,8 +3575,8 @@
    ],
    "video": {
     "thoi_luong": 125.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B3-01.mp4"
    },
    "youtube": null,
@@ -3604,8 +3604,8 @@
    ],
    "video": {
     "thoi_luong": 230.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B3-02.mp4"
    },
    "youtube": null,
@@ -3631,9 +3631,9 @@
     22
    ],
    "video": {
-    "thoi_luong": 160.9,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 161.0,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B3-03.mp4"
    },
    "youtube": null,
@@ -3661,8 +3661,8 @@
    ],
    "video": {
     "thoi_luong": 51.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B3-04.mp4"
    },
    "youtube": null,
@@ -3688,8 +3688,8 @@
    ],
    "video": {
     "thoi_luong": 170.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B4-01.mp4"
    },
    "youtube": null,
@@ -3716,8 +3716,8 @@
    ],
    "video": {
     "thoi_luong": 200.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B4-02.mp4"
    },
    "youtube": null,
@@ -3743,8 +3743,8 @@
    ],
    "video": {
     "thoi_luong": 111.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B4-03.mp4"
    },
    "youtube": null,
@@ -3770,8 +3770,8 @@
    ],
    "video": {
     "thoi_luong": 149.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B4-04.mp4"
    },
    "youtube": null,
@@ -3796,8 +3796,8 @@
    ],
    "video": {
     "thoi_luong": 38.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B4-05.mp4"
    },
    "youtube": null,
@@ -3823,8 +3823,8 @@
    ],
    "video": {
     "thoi_luong": 52.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B5-01.mp4"
    },
    "youtube": null,
@@ -3849,8 +3849,8 @@
    ],
    "video": {
     "thoi_luong": 149.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B5-02.mp4"
    },
    "youtube": null,
@@ -3877,8 +3877,8 @@
    ],
    "video": {
     "thoi_luong": 165.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B5-03.mp4"
    },
    "youtube": null,
@@ -3905,8 +3905,8 @@
    ],
    "video": {
     "thoi_luong": 168.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B5-04.mp4"
    },
    "youtube": null,
@@ -3934,8 +3934,8 @@
    ],
    "video": {
     "thoi_luong": 149.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B5-05.mp4"
    },
    "youtube": null,
@@ -3962,8 +3962,8 @@
    ],
    "video": {
     "thoi_luong": 141.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B6-01.mp4"
    },
    "youtube": null,
@@ -3989,8 +3989,8 @@
    ],
    "video": {
     "thoi_luong": 154.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B6-02.mp4"
    },
    "youtube": null,
@@ -4016,8 +4016,8 @@
    ],
    "video": {
     "thoi_luong": 57.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B6-03.mp4"
    },
    "youtube": null,
@@ -4043,8 +4043,8 @@
    ],
    "video": {
     "thoi_luong": 119.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B6-04.mp4"
    },
    "youtube": null,
@@ -4070,8 +4070,8 @@
    ],
    "video": {
     "thoi_luong": 106.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B6-05.mp4"
    },
    "youtube": null,
@@ -4096,8 +4096,8 @@
    ],
    "video": {
     "thoi_luong": 59.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B7-01.mp4"
    },
    "youtube": null,
@@ -4124,8 +4124,8 @@
    ],
    "video": {
     "thoi_luong": 160.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B7-02.mp4"
    },
    "youtube": null,
@@ -4151,8 +4151,8 @@
    ],
    "video": {
     "thoi_luong": 99.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B7-03.mp4"
    },
    "youtube": null,
@@ -4178,8 +4178,8 @@
    ],
    "video": {
     "thoi_luong": 137.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B8-01.mp4"
    },
    "youtube": null,
@@ -4205,8 +4205,8 @@
    ],
    "video": {
     "thoi_luong": 221.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B8-02.mp4"
    },
    "youtube": null,
@@ -4232,8 +4232,8 @@
    ],
    "video": {
     "thoi_luong": 124.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B8-03.mp4"
    },
    "youtube": null,
@@ -4258,8 +4258,8 @@
    ],
    "video": {
     "thoi_luong": 45.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B8-04.mp4"
    },
    "youtube": null,
@@ -4286,8 +4286,8 @@
    ],
    "video": {
     "thoi_luong": 150.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B9-01.mp4"
    },
    "youtube": null,
@@ -4312,8 +4312,8 @@
    ],
    "video": {
     "thoi_luong": 57.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B9-02.mp4"
    },
    "youtube": null,
@@ -4341,8 +4341,8 @@
    ],
    "video": {
     "thoi_luong": 225.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B9-03.mp4"
    },
    "youtube": null,
@@ -4367,8 +4367,8 @@
    ],
    "video": {
     "thoi_luong": 56.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B10-01.mp4"
    },
    "youtube": null,
@@ -4394,8 +4394,8 @@
    ],
    "video": {
     "thoi_luong": 161.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B10-02.mp4"
    },
    "youtube": null,
@@ -4422,8 +4422,8 @@
    ],
    "video": {
     "thoi_luong": 133.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B10-03.mp4"
    },
    "youtube": null,
@@ -4448,8 +4448,8 @@
    ],
    "video": {
     "thoi_luong": 54.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B10-04.mp4"
    },
    "youtube": null,
@@ -4475,8 +4475,8 @@
    ],
    "video": {
     "thoi_luong": 160.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B11-01.mp4"
    },
    "youtube": null,
@@ -4501,8 +4501,8 @@
    ],
    "video": {
     "thoi_luong": 161.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B11-02.mp4"
    },
    "youtube": null,
@@ -4528,8 +4528,8 @@
    ],
    "video": {
     "thoi_luong": 150.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B11-03.mp4"
    },
    "youtube": null,
@@ -4555,8 +4555,8 @@
    ],
    "video": {
     "thoi_luong": 62.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B11-04.mp4"
    },
    "youtube": null,
@@ -4582,8 +4582,8 @@
    ],
    "video": {
     "thoi_luong": 164.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B12-01.mp4"
    },
    "youtube": null,
@@ -4609,8 +4609,8 @@
    ],
    "video": {
     "thoi_luong": 195.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B12-02.mp4"
    },
    "youtube": null,
@@ -4636,8 +4636,8 @@
    ],
    "video": {
     "thoi_luong": 156.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B12-03.mp4"
    },
    "youtube": null,
@@ -4663,8 +4663,8 @@
    ],
    "video": {
     "thoi_luong": 53.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B12-04.mp4"
    },
    "youtube": null,
@@ -4689,8 +4689,8 @@
    ],
    "video": {
     "thoi_luong": 56.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B13-01.mp4"
    },
    "youtube": null,
@@ -4716,8 +4716,8 @@
    ],
    "video": {
     "thoi_luong": 157.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B13-02.mp4"
    },
    "youtube": null,
@@ -4743,8 +4743,8 @@
    ],
    "video": {
     "thoi_luong": 158.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B13-03.mp4"
    },
    "youtube": null,
@@ -4771,8 +4771,8 @@
    ],
    "video": {
     "thoi_luong": 202.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B13-04.mp4"
    },
    "youtube": null,
@@ -4798,8 +4798,8 @@
    ],
    "video": {
     "thoi_luong": 63.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B14-01.mp4"
    },
    "youtube": null,
@@ -4825,8 +4825,8 @@
    ],
    "video": {
     "thoi_luong": 146.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B14-02.mp4"
    },
    "youtube": null,
@@ -4855,8 +4855,8 @@
    ],
    "video": {
     "thoi_luong": 216.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B14-03.mp4"
    },
    "youtube": null,
@@ -4882,8 +4882,8 @@
    ],
    "video": {
     "thoi_luong": 231.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B14-04.mp4"
    },
    "youtube": null,
@@ -4913,8 +4913,8 @@
    ],
    "video": {
     "thoi_luong": 177.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B14-05.mp4"
    },
    "youtube": null,
@@ -4939,9 +4939,9 @@
     75
    ],
    "video": {
-    "thoi_luong": 126.8,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 126.9,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B15-01.mp4"
    },
    "youtube": null,
@@ -4967,8 +4967,8 @@
    ],
    "video": {
     "thoi_luong": 219.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B15-02.mp4"
    },
    "youtube": null,
@@ -4993,8 +4993,8 @@
    ],
    "video": {
     "thoi_luong": 60.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B15-03.mp4"
    },
    "youtube": null,
@@ -5020,8 +5020,8 @@
    ],
    "video": {
     "thoi_luong": 57.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B16-01.mp4"
    },
    "youtube": null,
@@ -5046,8 +5046,8 @@
    ],
    "video": {
     "thoi_luong": 174.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B16-02.mp4"
    },
    "youtube": null,
@@ -5072,8 +5072,8 @@
    ],
    "video": {
     "thoi_luong": 144.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B16-03.mp4"
    },
    "youtube": null,
@@ -5099,8 +5099,8 @@
    ],
    "video": {
     "thoi_luong": 150.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B16-04.mp4"
    },
    "youtube": null,
@@ -5126,8 +5126,8 @@
    ],
    "video": {
     "thoi_luong": 191.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B16-05.mp4"
    },
    "youtube": null,
@@ -5155,8 +5155,8 @@
    ],
    "video": {
     "thoi_luong": 148.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B16-06.mp4"
    },
    "youtube": null,
@@ -5181,8 +5181,8 @@
    ],
    "video": {
     "thoi_luong": 52.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B17-01.mp4"
    },
    "youtube": null,
@@ -5211,8 +5211,8 @@
    ],
    "video": {
     "thoi_luong": 182.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B17-02.mp4"
    },
    "youtube": null,
@@ -5239,8 +5239,8 @@
    ],
    "video": {
     "thoi_luong": 203.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B17-03.mp4"
    },
    "youtube": null,
@@ -5266,8 +5266,8 @@
    ],
    "video": {
     "thoi_luong": 165.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B18-01.mp4"
    },
    "youtube": null,
@@ -5293,8 +5293,8 @@
    ],
    "video": {
     "thoi_luong": 146.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B18-02.mp4"
    },
    "youtube": null,
@@ -5320,8 +5320,8 @@
    ],
    "video": {
     "thoi_luong": 122.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-B18-03.mp4"
    },
    "youtube": null,
@@ -5346,8 +5346,8 @@
    ],
    "video": {
     "thoi_luong": 55.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-B18-04.mp4"
    },
    "youtube": null,
@@ -5373,8 +5373,8 @@
    ],
    "video": {
     "thoi_luong": 54.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-CD1-01.mp4"
    },
    "youtube": null,
@@ -5402,8 +5402,8 @@
    ],
    "video": {
     "thoi_luong": 197.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-CD1-02.mp4"
    },
    "youtube": null,
@@ -5430,8 +5430,8 @@
    ],
    "video": {
     "thoi_luong": 177.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-CD1-03.mp4"
    },
    "youtube": null,
@@ -5456,8 +5456,8 @@
    ],
    "video": {
     "thoi_luong": 100.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-CD1-04.mp4"
    },
    "youtube": null,
@@ -5482,8 +5482,8 @@
    ],
    "video": {
     "thoi_luong": 172.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-CD2-01.mp4"
    },
    "youtube": null,
@@ -5510,8 +5510,8 @@
    ],
    "video": {
     "thoi_luong": 157.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-CD2-02.mp4"
    },
    "youtube": null,
@@ -5537,8 +5537,8 @@
    ],
    "video": {
     "thoi_luong": 132.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L7-CD2-03.mp4"
    },
    "youtube": null,
@@ -5564,8 +5564,8 @@
    ],
    "video": {
     "thoi_luong": 57.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L7-CD2-04.mp4"
    },
    "youtube": null,
@@ -5591,8 +5591,8 @@
    ],
    "video": {
     "thoi_luong": 51.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B1-01.mp4"
    },
    "youtube": null,
@@ -5618,9 +5618,9 @@
     11
    ],
    "video": {
-    "thoi_luong": 144.3,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 144.4,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B1-02.mp4"
    },
    "youtube": null,
@@ -5645,8 +5645,8 @@
    ],
    "video": {
     "thoi_luong": 53.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B1-03.mp4"
    },
    "youtube": null,
@@ -5672,8 +5672,8 @@
    ],
    "video": {
     "thoi_luong": 156.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B1-04.mp4"
    },
    "youtube": null,
@@ -5701,8 +5701,8 @@
    ],
    "video": {
     "thoi_luong": 181.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B1-05.mp4"
    },
    "youtube": null,
@@ -5728,8 +5728,8 @@
    ],
    "video": {
     "thoi_luong": 158.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B2-01.mp4"
    },
    "youtube": null,
@@ -5754,8 +5754,8 @@
    ],
    "video": {
     "thoi_luong": 48.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B2-02.mp4"
    },
    "youtube": null,
@@ -5781,8 +5781,8 @@
    ],
    "video": {
     "thoi_luong": 192.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B2-03.mp4"
    },
    "youtube": null,
@@ -5808,8 +5808,8 @@
    ],
    "video": {
     "thoi_luong": 145.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B2-04.mp4"
    },
    "youtube": null,
@@ -5834,8 +5834,8 @@
    ],
    "video": {
     "thoi_luong": 46.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B3-01.mp4"
    },
    "youtube": null,
@@ -5862,8 +5862,8 @@
    ],
    "video": {
     "thoi_luong": 120.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B3-02.mp4"
    },
    "youtube": null,
@@ -5889,8 +5889,8 @@
    ],
    "video": {
     "thoi_luong": 134.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B3-03.mp4"
    },
    "youtube": null,
@@ -5916,8 +5916,8 @@
    ],
    "video": {
     "thoi_luong": 132.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B3-04.mp4"
    },
    "youtube": null,
@@ -5943,8 +5943,8 @@
    ],
    "video": {
     "thoi_luong": 132.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B3-05.mp4"
    },
    "youtube": null,
@@ -5970,8 +5970,8 @@
    ],
    "video": {
     "thoi_luong": 49.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B4-01.mp4"
    },
    "youtube": null,
@@ -5999,8 +5999,8 @@
    ],
    "video": {
     "thoi_luong": 149.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B4-02.mp4"
    },
    "youtube": null,
@@ -6027,8 +6027,8 @@
    ],
    "video": {
     "thoi_luong": 179.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B4-03.mp4"
    },
    "youtube": null,
@@ -6056,8 +6056,8 @@
    ],
    "video": {
     "thoi_luong": 293.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B4-04.mp4"
    },
    "youtube": null,
@@ -6083,8 +6083,8 @@
    ],
    "video": {
     "thoi_luong": 120.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B5-01.mp4"
    },
    "youtube": null,
@@ -6111,8 +6111,8 @@
    ],
    "video": {
     "thoi_luong": 257.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B5-02.mp4"
    },
    "youtube": null,
@@ -6141,8 +6141,8 @@
    ],
    "video": {
     "thoi_luong": 273.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B5-03.mp4"
    },
    "youtube": null,
@@ -6168,8 +6168,8 @@
    ],
    "video": {
     "thoi_luong": 65.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B5-04.mp4"
    },
    "youtube": null,
@@ -6195,8 +6195,8 @@
    ],
    "video": {
     "thoi_luong": 50.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B6-01.mp4"
    },
    "youtube": null,
@@ -6223,8 +6223,8 @@
    ],
    "video": {
     "thoi_luong": 165.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B6-02.mp4"
    },
    "youtube": null,
@@ -6250,8 +6250,8 @@
    ],
    "video": {
     "thoi_luong": 119.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B6-03.mp4"
    },
    "youtube": null,
@@ -6275,9 +6275,9 @@
     30
    ],
    "video": {
-    "thoi_luong": 118.3,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 118.4,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B6-04.mp4"
    },
    "youtube": null,
@@ -6303,8 +6303,8 @@
    ],
    "video": {
     "thoi_luong": 52.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B7-01.mp4"
    },
    "youtube": null,
@@ -6332,8 +6332,8 @@
    ],
    "video": {
     "thoi_luong": 264.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B7-02.mp4"
    },
    "youtube": null,
@@ -6359,8 +6359,8 @@
    ],
    "video": {
     "thoi_luong": 111.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B7-03.mp4"
    },
    "youtube": null,
@@ -6386,8 +6386,8 @@
    ],
    "video": {
     "thoi_luong": 60.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B8-01.mp4"
    },
    "youtube": null,
@@ -6413,8 +6413,8 @@
    ],
    "video": {
     "thoi_luong": 150.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B8-02.mp4"
    },
    "youtube": null,
@@ -6440,8 +6440,8 @@
    ],
    "video": {
     "thoi_luong": 187.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B8-03.mp4"
    },
    "youtube": null,
@@ -6467,8 +6467,8 @@
    ],
    "video": {
     "thoi_luong": 156.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B8-04.mp4"
    },
    "youtube": null,
@@ -6495,8 +6495,8 @@
    ],
    "video": {
     "thoi_luong": 93.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B9-01.mp4"
    },
    "youtube": null,
@@ -6523,8 +6523,8 @@
    ],
    "video": {
     "thoi_luong": 129.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B9-02.mp4"
    },
    "youtube": null,
@@ -6550,8 +6550,8 @@
    ],
    "video": {
     "thoi_luong": 161.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B9-03.mp4"
    },
    "youtube": null,
@@ -6576,8 +6576,8 @@
    ],
    "video": {
     "thoi_luong": 48.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B9-04.mp4"
    },
    "youtube": null,
@@ -6602,8 +6602,8 @@
    ],
    "video": {
     "thoi_luong": 53.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B10-01.mp4"
    },
    "youtube": null,
@@ -6630,8 +6630,8 @@
    ],
    "video": {
     "thoi_luong": 133.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B10-02.mp4"
    },
    "youtube": null,
@@ -6657,8 +6657,8 @@
    ],
    "video": {
     "thoi_luong": 146.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B10-03.mp4"
    },
    "youtube": null,
@@ -6684,8 +6684,8 @@
    ],
    "video": {
     "thoi_luong": 51.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B11-01.mp4"
    },
    "youtube": null,
@@ -6712,8 +6712,8 @@
    ],
    "video": {
     "thoi_luong": 173.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B11-02.mp4"
    },
    "youtube": null,
@@ -6740,8 +6740,8 @@
    ],
    "video": {
     "thoi_luong": 219.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B11-03.mp4"
    },
    "youtube": null,
@@ -6767,8 +6767,8 @@
    ],
    "video": {
     "thoi_luong": 157.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B11-04.mp4"
    },
    "youtube": null,
@@ -6795,8 +6795,8 @@
    ],
    "video": {
     "thoi_luong": 145.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B12-01.mp4"
    },
    "youtube": null,
@@ -6822,8 +6822,8 @@
    ],
    "video": {
     "thoi_luong": 66.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B12-02.mp4"
    },
    "youtube": null,
@@ -6849,8 +6849,8 @@
    ],
    "video": {
     "thoi_luong": 110.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B12-03.mp4"
    },
    "youtube": null,
@@ -6877,8 +6877,8 @@
    ],
    "video": {
     "thoi_luong": 241.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B12-04.mp4"
    },
    "youtube": null,
@@ -6903,8 +6903,8 @@
    ],
    "video": {
     "thoi_luong": 67.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B12-05.mp4"
    },
    "youtube": null,
@@ -6930,8 +6930,8 @@
    ],
    "video": {
     "thoi_luong": 128.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B13-01.mp4"
    },
    "youtube": null,
@@ -6956,8 +6956,8 @@
    ],
    "video": {
     "thoi_luong": 108.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B13-02.mp4"
    },
    "youtube": null,
@@ -6983,8 +6983,8 @@
    ],
    "video": {
     "thoi_luong": 127.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B13-03.mp4"
    },
    "youtube": null,
@@ -7009,8 +7009,8 @@
    ],
    "video": {
     "thoi_luong": 57.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B13-04.mp4"
    },
    "youtube": null,
@@ -7035,9 +7035,9 @@
     63
    ],
    "video": {
-    "thoi_luong": 131.8,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 131.9,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B14-01.mp4"
    },
    "youtube": null,
@@ -7064,8 +7064,8 @@
    ],
    "video": {
     "thoi_luong": 219.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B14-02.mp4"
    },
    "youtube": null,
@@ -7092,8 +7092,8 @@
    ],
    "video": {
     "thoi_luong": 196.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B14-03.mp4"
    },
    "youtube": null,
@@ -7119,8 +7119,8 @@
    ],
    "video": {
     "thoi_luong": 121.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B14-04.mp4"
    },
    "youtube": null,
@@ -7148,8 +7148,8 @@
    ],
    "video": {
     "thoi_luong": 59.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B14-05.mp4"
    },
    "youtube": null,
@@ -7175,8 +7175,8 @@
    ],
    "video": {
     "thoi_luong": 157.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B15-01.mp4"
    },
    "youtube": null,
@@ -7203,8 +7203,8 @@
    ],
    "video": {
     "thoi_luong": 249.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B15-02.mp4"
    },
    "youtube": null,
@@ -7230,8 +7230,8 @@
    ],
    "video": {
     "thoi_luong": 140.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B15-03.mp4"
    },
    "youtube": null,
@@ -7258,8 +7258,8 @@
    ],
    "video": {
     "thoi_luong": 52.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B15-04.mp4"
    },
    "youtube": null,
@@ -7284,8 +7284,8 @@
    ],
    "video": {
     "thoi_luong": 49.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B16-01.mp4"
    },
    "youtube": null,
@@ -7311,8 +7311,8 @@
    ],
    "video": {
     "thoi_luong": 144.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B16-02.mp4"
    },
    "youtube": null,
@@ -7337,8 +7337,8 @@
    ],
    "video": {
     "thoi_luong": 161.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B16-03.mp4"
    },
    "youtube": null,
@@ -7364,8 +7364,8 @@
    ],
    "video": {
     "thoi_luong": 138.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B16-04.mp4"
    },
    "youtube": null,
@@ -7391,8 +7391,8 @@
    ],
    "video": {
     "thoi_luong": 233.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B16-05.mp4"
    },
    "youtube": null,
@@ -7419,8 +7419,8 @@
    ],
    "video": {
     "thoi_luong": 51.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B17-01.mp4"
    },
    "youtube": null,
@@ -7446,8 +7446,8 @@
    ],
    "video": {
     "thoi_luong": 149.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B17-02.mp4"
    },
    "youtube": null,
@@ -7474,8 +7474,8 @@
    ],
    "video": {
     "thoi_luong": 290.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B17-03.mp4"
    },
    "youtube": null,
@@ -7501,8 +7501,8 @@
    ],
    "video": {
     "thoi_luong": 137.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B17-04.mp4"
    },
    "youtube": null,
@@ -7527,8 +7527,8 @@
    ],
    "video": {
     "thoi_luong": 50.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B18-01.mp4"
    },
    "youtube": null,
@@ -7555,8 +7555,8 @@
    ],
    "video": {
     "thoi_luong": 149.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B18-02.mp4"
    },
    "youtube": null,
@@ -7582,8 +7582,8 @@
    ],
    "video": {
     "thoi_luong": 109.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B18-03.mp4"
    },
    "youtube": null,
@@ -7610,8 +7610,8 @@
    ],
    "video": {
     "thoi_luong": 198.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B18-04.mp4"
    },
    "youtube": null,
@@ -7637,8 +7637,8 @@
    ],
    "video": {
     "thoi_luong": 146.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B19-01.mp4"
    },
    "youtube": null,
@@ -7667,8 +7667,8 @@
    ],
    "video": {
     "thoi_luong": 265.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-B19-02.mp4"
    },
    "youtube": null,
@@ -7694,8 +7694,8 @@
    ],
    "video": {
     "thoi_luong": 68.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-B19-03.mp4"
    },
    "youtube": null,
@@ -7723,8 +7723,8 @@
    ],
    "video": {
     "thoi_luong": 168.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD1-01.mp4"
    },
    "youtube": null,
@@ -7754,8 +7754,8 @@
    ],
    "video": {
     "thoi_luong": 267.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD1-02.mp4"
    },
    "youtube": null,
@@ -7783,8 +7783,8 @@
    ],
    "video": {
     "thoi_luong": 263.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD1-03.mp4"
    },
    "youtube": null,
@@ -7812,8 +7812,8 @@
    ],
    "video": {
     "thoi_luong": 55.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-CD1-04.mp4"
    },
    "youtube": null,
@@ -7839,8 +7839,8 @@
    ],
    "video": {
     "thoi_luong": 46.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L8-CD2-01.mp4"
    },
    "youtube": null,
@@ -7869,8 +7869,8 @@
    ],
    "video": {
     "thoi_luong": 139.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD2-02.mp4"
    },
    "youtube": null,
@@ -7895,8 +7895,8 @@
    ],
    "video": {
     "thoi_luong": 113.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD2-03.mp4"
    },
    "youtube": null,
@@ -7923,8 +7923,8 @@
    ],
    "video": {
     "thoi_luong": 139.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD2-04.mp4"
    },
    "youtube": null,
@@ -7952,8 +7952,8 @@
    ],
    "video": {
     "thoi_luong": 204.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L8-CD2-05.mp4"
    },
    "youtube": null,
@@ -7979,8 +7979,8 @@
    ],
    "video": {
     "thoi_luong": 165.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B1-01.mp4"
    },
    "youtube": null,
@@ -8005,8 +8005,8 @@
    ],
    "video": {
     "thoi_luong": 54.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B1-02.mp4"
    },
    "youtube": null,
@@ -8033,8 +8033,8 @@
    ],
    "video": {
     "thoi_luong": 189.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B1-03.mp4"
    },
    "youtube": null,
@@ -8060,8 +8060,8 @@
    ],
    "video": {
     "thoi_luong": 111.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B1-04.mp4"
    },
    "youtube": null,
@@ -8087,8 +8087,8 @@
    ],
    "video": {
     "thoi_luong": 188.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B2-01.mp4"
    },
    "youtube": null,
@@ -8115,8 +8115,8 @@
    ],
    "video": {
     "thoi_luong": 53.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B2-02.mp4"
    },
    "youtube": null,
@@ -8143,8 +8143,8 @@
    ],
    "video": {
     "thoi_luong": 146.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B2-03.mp4"
    },
    "youtube": null,
@@ -8170,8 +8170,8 @@
    ],
    "video": {
     "thoi_luong": 134.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B2-04.mp4"
    },
    "youtube": null,
@@ -8197,8 +8197,8 @@
    ],
    "video": {
     "thoi_luong": 176.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B3-01.mp4"
    },
    "youtube": null,
@@ -8225,8 +8225,8 @@
    ],
    "video": {
     "thoi_luong": 153.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B3-02.mp4"
    },
    "youtube": null,
@@ -8253,8 +8253,8 @@
    ],
    "video": {
     "thoi_luong": 62.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B3-03.mp4"
    },
    "youtube": null,
@@ -8280,8 +8280,8 @@
    ],
    "video": {
     "thoi_luong": 154.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B3-04.mp4"
    },
    "youtube": null,
@@ -8308,8 +8308,8 @@
    ],
    "video": {
     "thoi_luong": 254.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B3-05.mp4"
    },
    "youtube": null,
@@ -8335,8 +8335,8 @@
    ],
    "video": {
     "thoi_luong": 135.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B4-01.mp4"
    },
    "youtube": null,
@@ -8362,8 +8362,8 @@
    ],
    "video": {
     "thoi_luong": 242.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B4-02.mp4"
    },
    "youtube": null,
@@ -8389,8 +8389,8 @@
    ],
    "video": {
     "thoi_luong": 195.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B4-03.mp4"
    },
    "youtube": null,
@@ -8416,8 +8416,8 @@
    ],
    "video": {
     "thoi_luong": 43.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B4-04.mp4"
    },
    "youtube": null,
@@ -8442,8 +8442,8 @@
    ],
    "video": {
     "thoi_luong": 105.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B4-05.mp4"
    },
    "youtube": null,
@@ -8468,8 +8468,8 @@
    ],
    "video": {
     "thoi_luong": 51.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B5-01.mp4"
    },
    "youtube": null,
@@ -8494,9 +8494,9 @@
     27
    ],
    "video": {
-    "thoi_luong": 132.8,
-    "rong": 1920,
-    "cao": 1080,
+    "thoi_luong": 132.9,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B5-02.mp4"
    },
    "youtube": null,
@@ -8522,8 +8522,8 @@
    ],
    "video": {
     "thoi_luong": 136.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B5-03.mp4"
    },
    "youtube": null,
@@ -8549,8 +8549,8 @@
    ],
    "video": {
     "thoi_luong": 221.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B5-04.mp4"
    },
    "youtube": null,
@@ -8576,8 +8576,8 @@
    ],
    "video": {
     "thoi_luong": 272.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B5-05.mp4"
    },
    "youtube": null,
@@ -8603,8 +8603,8 @@
    ],
    "video": {
     "thoi_luong": 54.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B6-01.mp4"
    },
    "youtube": null,
@@ -8630,8 +8630,8 @@
    ],
    "video": {
     "thoi_luong": 173.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B6-02.mp4"
    },
    "youtube": null,
@@ -8656,8 +8656,8 @@
    ],
    "video": {
     "thoi_luong": 123.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B6-03.mp4"
    },
    "youtube": null,
@@ -8683,8 +8683,8 @@
    ],
    "video": {
     "thoi_luong": 276.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B6-04.mp4"
    },
    "youtube": null,
@@ -8709,8 +8709,8 @@
    ],
    "video": {
     "thoi_luong": 51.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B7-01.mp4"
    },
    "youtube": null,
@@ -8736,8 +8736,8 @@
    ],
    "video": {
     "thoi_luong": 166.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B7-02.mp4"
    },
    "youtube": null,
@@ -8763,8 +8763,8 @@
    ],
    "video": {
     "thoi_luong": 171.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B7-03.mp4"
    },
    "youtube": null,
@@ -8792,8 +8792,8 @@
    ],
    "video": {
     "thoi_luong": 172.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B7-04.mp4"
    },
    "youtube": null,
@@ -8819,8 +8819,8 @@
    ],
    "video": {
     "thoi_luong": 58.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B8-01.mp4"
    },
    "youtube": null,
@@ -8846,8 +8846,8 @@
    ],
    "video": {
     "thoi_luong": 126.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B8-02.mp4"
    },
    "youtube": null,
@@ -8874,8 +8874,8 @@
    ],
    "video": {
     "thoi_luong": 172.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B8-03.mp4"
    },
    "youtube": null,
@@ -8901,8 +8901,8 @@
    ],
    "video": {
     "thoi_luong": 225.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B8-04.mp4"
    },
    "youtube": null,
@@ -8928,8 +8928,8 @@
    ],
    "video": {
     "thoi_luong": 59.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B8-05.mp4"
    },
    "youtube": null,
@@ -8957,8 +8957,8 @@
    ],
    "video": {
     "thoi_luong": 114.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B8-06.mp4"
    },
    "youtube": null,
@@ -8985,8 +8985,8 @@
    ],
    "video": {
     "thoi_luong": 53.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B9-01.mp4"
    },
    "youtube": null,
@@ -9012,8 +9012,8 @@
    ],
    "video": {
     "thoi_luong": 131.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B9-02.mp4"
    },
    "youtube": null,
@@ -9040,8 +9040,8 @@
    ],
    "video": {
     "thoi_luong": 277.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B9-03.mp4"
    },
    "youtube": null,
@@ -9066,8 +9066,8 @@
    ],
    "video": {
     "thoi_luong": 84.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B9-04.mp4"
    },
    "youtube": null,
@@ -9094,8 +9094,8 @@
    ],
    "video": {
     "thoi_luong": 170.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B10-01.mp4"
    },
    "youtube": null,
@@ -9121,8 +9121,8 @@
    ],
    "video": {
     "thoi_luong": 164.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B10-02.mp4"
    },
    "youtube": null,
@@ -9149,8 +9149,8 @@
    ],
    "video": {
     "thoi_luong": 154.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B10-03.mp4"
    },
    "youtube": null,
@@ -9178,8 +9178,8 @@
    ],
    "video": {
     "thoi_luong": 65.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B10-04.mp4"
    },
    "youtube": null,
@@ -9205,8 +9205,8 @@
    ],
    "video": {
     "thoi_luong": 156.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B11-01.mp4"
    },
    "youtube": null,
@@ -9231,8 +9231,8 @@
    ],
    "video": {
     "thoi_luong": 56.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B11-02.mp4"
    },
    "youtube": null,
@@ -9257,8 +9257,8 @@
    ],
    "video": {
     "thoi_luong": 249.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B11-03.mp4"
    },
    "youtube": null,
@@ -9284,8 +9284,8 @@
    ],
    "video": {
     "thoi_luong": 120.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B12-01.mp4"
    },
    "youtube": null,
@@ -9312,8 +9312,8 @@
    ],
    "video": {
     "thoi_luong": 264.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B12-02.mp4"
    },
    "youtube": null,
@@ -9339,8 +9339,8 @@
    ],
    "video": {
     "thoi_luong": 272.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B12-03.mp4"
    },
    "youtube": null,
@@ -9366,8 +9366,8 @@
    ],
    "video": {
     "thoi_luong": 169.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B12-04.mp4"
    },
    "youtube": null,
@@ -9392,8 +9392,8 @@
    ],
    "video": {
     "thoi_luong": 109.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B12-05.mp4"
    },
    "youtube": null,
@@ -9419,8 +9419,8 @@
    ],
    "video": {
     "thoi_luong": 222.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B12-06.mp4"
    },
    "youtube": null,
@@ -9447,8 +9447,8 @@
    ],
    "video": {
     "thoi_luong": 52.5,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B13-01.mp4"
    },
    "youtube": null,
@@ -9475,8 +9475,8 @@
    ],
    "video": {
     "thoi_luong": 173.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B13-02.mp4"
    },
    "youtube": null,
@@ -9502,8 +9502,8 @@
    ],
    "video": {
     "thoi_luong": 146.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B13-03.mp4"
    },
    "youtube": null,
@@ -9530,8 +9530,8 @@
    ],
    "video": {
     "thoi_luong": 236.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B13-04.mp4"
    },
    "youtube": null,
@@ -9557,8 +9557,8 @@
    ],
    "video": {
     "thoi_luong": 57.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B14-01.mp4"
    },
    "youtube": null,
@@ -9583,8 +9583,8 @@
    ],
    "video": {
     "thoi_luong": 88.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B14-02.mp4"
    },
    "youtube": null,
@@ -9612,8 +9612,8 @@
    ],
    "video": {
     "thoi_luong": 248.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B14-03.mp4"
    },
    "youtube": null,
@@ -9639,8 +9639,8 @@
    ],
    "video": {
     "thoi_luong": 227.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B14-04.mp4"
    },
    "youtube": null,
@@ -9666,8 +9666,8 @@
    ],
    "video": {
     "thoi_luong": 125.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B14-05.mp4"
    },
    "youtube": null,
@@ -9692,8 +9692,8 @@
    ],
    "video": {
     "thoi_luong": 103.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B15-01.mp4"
    },
    "youtube": null,
@@ -9719,8 +9719,8 @@
    ],
    "video": {
     "thoi_luong": 232.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B15-02.mp4"
    },
    "youtube": null,
@@ -9746,8 +9746,8 @@
    ],
    "video": {
     "thoi_luong": 228.8,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B15-03.mp4"
    },
    "youtube": null,
@@ -9772,8 +9772,8 @@
    ],
    "video": {
     "thoi_luong": 111.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B15-04.mp4"
    },
    "youtube": null,
@@ -9799,8 +9799,8 @@
    ],
    "video": {
     "thoi_luong": 49.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B15-05.mp4"
    },
    "youtube": null,
@@ -9826,8 +9826,8 @@
    ],
    "video": {
     "thoi_luong": 120.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B16-01.mp4"
    },
    "youtube": null,
@@ -9854,8 +9854,8 @@
    ],
    "video": {
     "thoi_luong": 168.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B16-02.mp4"
    },
    "youtube": null,
@@ -9881,8 +9881,8 @@
    ],
    "video": {
     "thoi_luong": 162.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B16-03.mp4"
    },
    "youtube": null,
@@ -9908,8 +9908,8 @@
    ],
    "video": {
     "thoi_luong": 138.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B16-04.mp4"
    },
    "youtube": null,
@@ -9937,9 +9937,9 @@
     84
    ],
    "video": {
-    "thoi_luong": 67.5,
-    "rong": 1080,
-    "cao": 1920,
+    "thoi_luong": 67.6,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B16-05.mp4"
    },
    "youtube": null,
@@ -9965,8 +9965,8 @@
    ],
    "video": {
     "thoi_luong": 151.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B17-01.mp4"
    },
    "youtube": null,
@@ -9992,8 +9992,8 @@
    ],
    "video": {
     "thoi_luong": 54.2,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B17-02.mp4"
    },
    "youtube": null,
@@ -10019,8 +10019,8 @@
    ],
    "video": {
     "thoi_luong": 124.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B17-03.mp4"
    },
    "youtube": null,
@@ -10046,8 +10046,8 @@
    ],
    "video": {
     "thoi_luong": 193.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B17-04.mp4"
    },
    "youtube": null,
@@ -10074,8 +10074,8 @@
    ],
    "video": {
     "thoi_luong": 216.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B17-05.mp4"
    },
    "youtube": null,
@@ -10100,8 +10100,8 @@
    ],
    "video": {
     "thoi_luong": 96.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B17-06.mp4"
    },
    "youtube": null,
@@ -10127,8 +10127,8 @@
    ],
    "video": {
     "thoi_luong": 135.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B18-01.mp4"
    },
    "youtube": null,
@@ -10153,8 +10153,8 @@
    ],
    "video": {
     "thoi_luong": 137.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B18-02.mp4"
    },
    "youtube": null,
@@ -10181,8 +10181,8 @@
    ],
    "video": {
     "thoi_luong": 255.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B18-03.mp4"
    },
    "youtube": null,
@@ -10208,8 +10208,8 @@
    ],
    "video": {
     "thoi_luong": 45.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B18-04.mp4"
    },
    "youtube": null,
@@ -10234,8 +10234,8 @@
    ],
    "video": {
     "thoi_luong": 50.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B19-01.mp4"
    },
    "youtube": null,
@@ -10261,8 +10261,8 @@
    ],
    "video": {
     "thoi_luong": 125.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B19-02.mp4"
    },
    "youtube": null,
@@ -10288,8 +10288,8 @@
    ],
    "video": {
     "thoi_luong": 147.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B19-03.mp4"
    },
    "youtube": null,
@@ -10314,8 +10314,8 @@
    ],
    "video": {
     "thoi_luong": 142.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B19-04.mp4"
    },
    "youtube": null,
@@ -10341,8 +10341,8 @@
    ],
    "video": {
     "thoi_luong": 256.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B19-05.mp4"
    },
    "youtube": null,
@@ -10368,8 +10368,8 @@
    ],
    "video": {
     "thoi_luong": 118.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B19-06.mp4"
    },
    "youtube": null,
@@ -10395,8 +10395,8 @@
    ],
    "video": {
     "thoi_luong": 66.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B20-01.mp4"
    },
    "youtube": null,
@@ -10422,8 +10422,8 @@
    ],
    "video": {
     "thoi_luong": 267.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B20-02.mp4"
    },
    "youtube": null,
@@ -10449,8 +10449,8 @@
    ],
    "video": {
     "thoi_luong": 163.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B20-03.mp4"
    },
    "youtube": null,
@@ -10477,8 +10477,8 @@
    ],
    "video": {
     "thoi_luong": 117.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B20-04.mp4"
    },
    "youtube": null,
@@ -10507,8 +10507,8 @@
    ],
    "video": {
     "thoi_luong": 172.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B20-05.mp4"
    },
    "youtube": null,
@@ -10535,8 +10535,8 @@
    ],
    "video": {
     "thoi_luong": 143.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B21-01.mp4"
    },
    "youtube": null,
@@ -10562,8 +10562,8 @@
    ],
    "video": {
     "thoi_luong": 130.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B21-02.mp4"
    },
    "youtube": null,
@@ -10589,8 +10589,8 @@
    ],
    "video": {
     "thoi_luong": 111.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-B21-03.mp4"
    },
    "youtube": null,
@@ -10616,8 +10616,8 @@
    ],
    "video": {
     "thoi_luong": 47.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-B21-04.mp4"
    },
    "youtube": null,
@@ -10643,8 +10643,8 @@
    ],
    "video": {
     "thoi_luong": 51.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-CD1-01.mp4"
    },
    "youtube": null,
@@ -10670,8 +10670,8 @@
    ],
    "video": {
     "thoi_luong": 159.9,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD1-02.mp4"
    },
    "youtube": null,
@@ -10697,8 +10697,8 @@
    ],
    "video": {
     "thoi_luong": 144.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD1-03.mp4"
    },
    "youtube": null,
@@ -10725,8 +10725,8 @@
    ],
    "video": {
     "thoi_luong": 114.1,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD1-04.mp4"
    },
    "youtube": null,
@@ -10752,8 +10752,8 @@
    ],
    "video": {
     "thoi_luong": 111.0,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD2-01.mp4"
    },
    "youtube": null,
@@ -10778,8 +10778,8 @@
    ],
    "video": {
     "thoi_luong": 115.3,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD2-02.mp4"
    },
    "youtube": null,
@@ -10805,8 +10805,8 @@
    ],
    "video": {
     "thoi_luong": 52.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-CD2-03.mp4"
    },
    "youtube": null,
@@ -10833,8 +10833,8 @@
    ],
    "video": {
     "thoi_luong": 94.4,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD2-04.mp4"
    },
    "youtube": null,
@@ -10862,8 +10862,8 @@
    ],
    "video": {
     "thoi_luong": 235.6,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD2-05.mp4"
    },
    "youtube": null,
@@ -10890,8 +10890,8 @@
    ],
    "video": {
     "thoi_luong": 171.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD3-01.mp4"
    },
    "youtube": null,
@@ -10917,8 +10917,8 @@
    ],
    "video": {
     "thoi_luong": 186.7,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD3-02.mp4"
    },
    "youtube": null,
@@ -10943,8 +10943,8 @@
    ],
    "video": {
     "thoi_luong": 113.2,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD3-03.mp4"
    },
    "youtube": null,
@@ -10970,8 +10970,8 @@
    ],
    "video": {
     "thoi_luong": 130.5,
-    "rong": 1920,
-    "cao": 1080,
+    "rong": 1280,
+    "cao": 720,
     "tep": "videos/L9-CD3-04.mp4"
    },
    "youtube": null,
@@ -10999,8 +10999,8 @@
    ],
    "video": {
     "thoi_luong": 44.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/L9-CD3-05.mp4"
    },
    "youtube": null,
@@ -11013,14 +11013,34 @@
  ],
  "chuyen_su": [
   {
+   "ma": "TT-14",
+   "ten": "Cân voi bằng một chiếc thuyền",
+   "ten_en": "Weighing an Elephant with a Boat",
+   "trang": "chuyen-su/TT-14.html",
+   "video": {
+    "thoi_luong": 29.9,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-14.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-14.jpg",
+   "bai_goc": "L7-B17",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 17. Đại Việt thời Lê sơ (1428 – 1527)",
+   "nguon_mo_rong": [
+    "https://tuoitre.vn/lam-cach-nao-can-mot-con-ca-voi-190-tan-dang-boi-tren-bien-20191002145015029.htm",
+    "https://vietnamnet.vn/trieu-dai-dau-tien-nao-dua-mon-toan-vao-noi-dung-thi-cu-2188569.html"
+   ]
+  },
+  {
    "ma": "TT-01",
    "ten": "Kho vũ khí bí mật dưới lòng đất Cổ Loa",
    "ten_en": "The Secret Arsenal under Co Loa",
    "trang": "chuyen-su/TT-01.html",
    "video": {
     "thoi_luong": 49.9,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-01.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-01.jpg",
@@ -11039,8 +11059,8 @@
    "trang": "chuyen-su/TT-02.html",
    "video": {
     "thoi_luong": 53.4,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-02.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-02.jpg",
@@ -11059,8 +11079,8 @@
    "trang": "chuyen-su/TT-03.html",
    "video": {
     "thoi_luong": 45.7,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-03.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-03.jpg",
@@ -11079,8 +11099,8 @@
    "trang": "chuyen-su/TT-04.html",
    "video": {
     "thoi_luong": 44.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-04.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-04.jpg",
@@ -11099,8 +11119,8 @@
    "trang": "chuyen-su/TT-05.html",
    "video": {
     "thoi_luong": 45.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-05.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-05.jpg",
@@ -11119,8 +11139,8 @@
    "trang": "chuyen-su/TT-06.html",
    "video": {
     "thoi_luong": 49.1,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-06.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-06.jpg",
@@ -11138,8 +11158,8 @@
    "trang": "chuyen-su/TT-07.html",
    "video": {
     "thoi_luong": 46.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-07.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-07.jpg",
@@ -11158,8 +11178,8 @@
    "trang": "chuyen-su/TT-08.html",
    "video": {
     "thoi_luong": 52.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-08.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-08.jpg",
@@ -11177,8 +11197,8 @@
    "trang": "chuyen-su/TT-09.html",
    "video": {
     "thoi_luong": 45.0,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-09.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-09.jpg",
@@ -11197,8 +11217,8 @@
    "trang": "chuyen-su/TT-10.html",
    "video": {
     "thoi_luong": 50.6,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-10.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-10.jpg",
@@ -11217,8 +11237,8 @@
    "trang": "chuyen-su/TT-11.html",
    "video": {
     "thoi_luong": 51.8,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-11.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-11.jpg",
@@ -11237,8 +11257,8 @@
    "trang": "chuyen-su/TT-12.html",
    "video": {
     "thoi_luong": 49.3,
-    "rong": 1080,
-    "cao": 1920,
+    "rong": 720,
+    "cao": 1280,
     "tep": "videos/TT-12.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-12.jpg",

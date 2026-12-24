@@ -1249,7 +1249,9 @@ def doc_chuyen_su(ch, bai_ds, kiem_tra):
                    "sach": t.get("nguon", {}).get("sach", ""), "bai_chu": t.get("nguon", {}).get("bai", ""),
                    "bai": bai, "nhan": nhan, "nguon_mo_rong": t.get("nguon_mo_rong", []),
                    "ghi_chu": t.get("ghi_chu_tai_hien", ""),
+                   "loai": t.get("loai", ""),
                    "loi": [l for c in t.get("canh", []) for l in c.get("loi", []) if len(l) >= 2]})
+    ds.sort(key=lambda x: x["loai"] != "san_khau_giay")          # loạt phim giấy cắt 3D lên đầu kệ
     return ds
 
 
