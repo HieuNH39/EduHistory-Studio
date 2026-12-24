@@ -1,0 +1,101 @@
+{
+ "ma": "TT-36",
+ "ten_tap": "Ngủ ngày 4, dậy ngày 15",
+ "ten_tap_en": "Asleep on the 4th, Awake on the 15th",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo"
+ },
+ "nguon_mo_rong": [
+  "https://blog.oup.com/2011/10/gregorian-calendar/",
+  "https://encyclopediavirginia.org/entries/the-gregorian-calendar/",
+  "https://www.atlasobscura.com/articles/when-the-pope-made-10-days-disappear"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đi ngủ ngày mồng bốn. Sáng dậy, đã là… ngày mười lăm!",
+     "Go to bed on the fourth. Wake up and it's… the fifteenth!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chuyện có thật, tháng 10 năm 1582, ở I-ta-li-a, Tây Ban Nha, Bồ Đào Nha.",
+     "It really happened, in October 1582, in Italy, Spain and Portugal."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bác nông dân",
+     "Hả? Mười ngày của tôi đâu rồi?",
+     "What? Where did my ten days go?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lịch cũ tính một năm dài hơn thật khoảng mười một phút. Ít nhỉ? Nhưng cộng dồn hơn một nghìn năm… lệch tới mười ngày!",
+     "The old calendar made each year about eleven minutes too long. Not much? Over more than a thousand years it added up to ten days!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế là Giáo hoàng ra lệnh: xoá luôn mười ngày, rồi sửa quy tắc năm nhuận.",
+     "So the Pope gave the order: delete ten days, and fix the leap-year rule."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó chính là dương lịch chúng ta dùng hôm nay. Nhiều điện thoại kéo về tháng ấy vẫn thấy… thiếu mười ngày!",
+     "That is the calendar we use today. Scroll back to that month on many phones and ten days are still missing!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu được xoá một ngày trong năm, bạn xoá ngày nào?",
+     "If you could erase one day of the year, which would it be?"
+    ]
+   ]
+  }
+ ]
+}
