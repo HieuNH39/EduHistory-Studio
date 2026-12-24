@@ -1,0 +1,111 @@
+{
+ "ma": "TT-40",
+ "ten_tap": "Muốn làm quan? Chặt ngón chân!",
+ "ten_tap_en": "Want the Job? Lose a Toe!",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 13. Đại Việt thời Trần (1226 – 1400)"
+ },
+ "nguon_mo_rong": [
+  "https://loigiaihay.com/soan-bai-thai-su-tran-thu-do-trich-dai-viet-su-ki-toan-thu-ngo-si-lien-a5310.html",
+  "https://en.wikipedia.org/wiki/Tr%E1%BA%A7n_Th%E1%BB%A7_%C4%90%E1%BB%99"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Muốn làm quan? Được thôi! Nhưng phải… chặt một ngón chân!",
+     "Want to be an official? Fine! But first… chop off a toe!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người ra điều kiện là Trần Thủ Độ, thái sư đầu triều nhà Trần.",
+     "The man who set that condition was Tran Thu Do, grand chancellor of the Tran court."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sử chép: có người nhờ vợ ông xin giúp một chức nhỏ trong xã. Ông nghe xong, gật đầu!",
+     "The chronicle says someone asked his wife to get him a small village post. He listened… and nodded!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người xin chức",
+     "Dạ, con đây ạ! Con cảm ơn thái sư!",
+     "Yes, that's me, sir! Thank you, Grand Chancellor!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Trần Thủ Độ",
+     "Ngươi nhờ phu nhân xin hộ, thì phải khác người ta. Chặt một ngón chân làm dấu!",
+     "My wife asked on your behalf, so you must look different from the others. Cut off a toe as a mark!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Anh ta tái mặt, kêu van mãi mới được tha về.",
+     "The man went pale and begged and begged until he was let go."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Từ đó, không ai dám đến nhà ông xin xỏ việc riêng.",
+     "From then on nobody dared come to his house asking for favours."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn chấm cách xử lí này mấy điểm?",
+     "How many points would you give this solution?"
+    ]
+   ]
+  }
+ ]
+}
