@@ -1,0 +1,111 @@
+{
+ "ma": "TT-29",
+ "ten_tap": "Người khiến tướng giặc sợ phát ốm",
+ "ten_tap_en": "The Man Who Scared a Governor Sick",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X"
+ },
+ "nguon_mo_rong": [
+  "https://daibieunhandan.vn/viet-su-giai-thoai-bo-cai-dai-vuong-phung-hung-10039041.html",
+  "https://www.vtcnews.vn/vi-vua-nao-giet-ho-du-khien-tuong-giac-so-hai-phat-benh-ma-chet-ar768798.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông nổi dậy, tướng giặc sợ quá… phát ốm! Ông là ai?",
+     "He rose up, and the enemy governor was so scared… he fell ill! Who was he?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thế kỉ tám, nước ta bị nhà Đường đô hộ. Ở Đường Lâm có một người khoẻ lạ thường:",
+     "In the 8th century our land was ruled by the Tang. In Duong Lam lived an unusually strong man:"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "vật được trâu, đánh được hổ! Đó là Phùng Hưng.",
+     "he could wrestle a buffalo and fight a tiger! This was Phung Hung."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quan đô hộ Cao Chính Bình vơ vét, bắt dân đóng thuế nặng. Phùng Hưng đứng lên.",
+     "The governor Cao Chinh Binh plundered the people with heavy taxes. Phung Hung stood up."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Phùng Hưng",
+     "Bà con! Theo ta, vây thành!",
+     "Everyone! Follow me, surround the citadel!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân Đường thua trận. Cao Chính Bình lo sợ, đổ bệnh rồi chết.",
+     "The Tang troops lost. Cao Chinh Binh, sick with fear, died."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông làm chủ thành, lo cho dân. Sau khi mất, ông được gọi là Bố Cái Đại Vương. Bố là cha, cái là mẹ.",
+     "Phung Hung took the citadel and cared for the people. After his death he was called Bo Cai Dai Vuong. Bo means father, cai means mother."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả cha lẫn mẹ trong một cái tên. Bạn thấy tên này hay không?",
+     "Father and mother in one name. Do you like it?"
+    ]
+   ]
+  }
+ ]
+}
