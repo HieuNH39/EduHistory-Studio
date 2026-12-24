@@ -1,0 +1,101 @@
+{
+ "ma": "TT-33",
+ "ten_tap": "Chú chó đợi chủ gần mười năm",
+ "ten_tap_en": "The Dog Who Waited Nearly Ten Years",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 3. Châu Á từ năm 1918 đến năm 1945"
+ },
+ "nguon_mo_rong": [
+  "https://www.nippon.com/en/japan-glances/jg00137/hachiko-the-faithful-dog.html",
+  "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+  "https://www.worldhistory.org/image/21043/anniversary-of-hachikos-death/"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chủ đã mất rồi… mà chú chó này vẫn ra ga đợi, suốt gần mười năm!",
+     "His master was gone… yet this dog kept waiting at the station for almost ten years!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhật Bản, năm 1924. Chiều nào, Ha-chi-kô cũng ra ga Si-bu-y-a đón chủ, một giáo sư đại học.",
+     "Japan, 1924. Every afternoon Hachiko went to Shibuya Station to meet his master, a university professor."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Giáo sư",
+     "Ha-chi! Mình về nhà thôi!",
+     "Hachi! Let's go home!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng 5 năm 1925, giáo sư đột ngột qua đời khi đang làm việc. Chiều hôm ấy, không ai bước ra.",
+     "In May 1925 the professor died suddenly at work. That afternoon, no one stepped out."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ha-chi-kô không biết. Mùa hè, mùa thu, mùa đông… chú vẫn đến, nhìn từng người đi qua.",
+     "Hachiko didn't know. Summer, autumn, winter… he still came, looking at everyone who passed."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả nước xúc động, góp tiền dựng tượng đồng ngay trước ga. Ngày khánh thành, chú cũng có mặt!",
+     "The whole country was moved and raised money for a bronze statue in front of the station. Hachiko was there at the unveiling!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nay, bức tượng ấy là chỗ hẹn nổi tiếng của Tô-ky-ô. Còn bạn, bạn từng chờ ai lâu nhất là bao lâu?",
+     "Today the statue is one of Tokyo's best-known meeting spots. How long have you ever waited for someone?"
+    ]
+   ]
+  }
+ ]
+}
