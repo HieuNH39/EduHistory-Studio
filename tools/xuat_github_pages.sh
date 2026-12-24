@@ -26,6 +26,7 @@ for v in web/videos/*.mp4; do
        -c:a aac -b:a 80k -aac_is 0 -aac_pns 0 -movflags +faststart "$dich.tmp.mp4" && mv "$dich.tmp.mp4" "$dich" && { grep -qx "$ma" tmp/pages/v32.txt 2>/dev/null || echo "$ma" >> tmp/pages/v32.txt; }
   echo "nén $ma: $(du -h "$dich" | cut -f1)"
 done
+python3 tools/va_trang_dang.py "$OUT/site"   # thẻ chia sẻ, sitemap, trang 404
 touch "$OUT/site/.nojekyll"
 du -sh "$OUT/site"
 [ "$1" == "--khong-day" ] && exit 0

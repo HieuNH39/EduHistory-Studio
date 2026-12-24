@@ -480,7 +480,7 @@
         p.appendChild(document.createTextNode(dung === n ? 'Tuyệt vời, em trả lời đúng tất cả!'
           : (dung * 2 >= n ? 'Khá lắm! Xem lại câu sai theo số trang SGK nhé.' : 'Hãy xem lại video và SGK rồi thử lại nhé.')));
         tong.appendChild(p);
-        var lam = el('button', 'nut-lam-lai', 'Làm lại (đảo thứ tự đáp án)');
+        var lam = el('button', 'nut-lam-lai', 'Làm lại');
         lam.type = 'button';
         lam.addEventListener('click', function () {
           ve(true);
@@ -492,7 +492,7 @@
       }
       hop.appendChild(tong);
     }
-    ve(false);
+    ve(true);
   }
 
 

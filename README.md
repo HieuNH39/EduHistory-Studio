@@ -1,12 +1,14 @@
 # EduHistory Studio
 
-Hệ thống học liệu Lịch sử lớp 6–9 bằng video kể chuyện, video mô phỏng dựng bằng code, mô phỏng tương tác và website học tập có trợ lý hỏi đáp AI.
+Hệ thống học liệu Lịch sử lớp 6–9 bằng video kể chuyện, video mô phỏng dựng bằng code, mô phỏng tương tác và website học tập có câu hỏi tự chấm.
 
 Dự án dự thi **FPT School STEMPETITION 2027** – Tiểu ban Nghiên cứu khoa học, bảng THCS, Challenge 3 Smart Education.
 Đội **ChronoVibe** – Trường TH, THCS & THPT FPT Bắc Giang. Giáo viên hướng dẫn: Nguyễn Hữu Hiệu, Trần Khánh Ly.
 
 ## Nguồn kiến thức
-Bộ SGK *Lịch sử và Địa lí* 6–9 (Kết nối tri thức với cuộc sống), bộ sách dùng chung toàn quốc từ năm học 2026–2027.
+Sách giáo khoa *Lịch sử và Địa lí* 6–9 thống nhất toàn quốc, NXB Giáo dục Việt Nam.
+
+Website: https://hieunh39.github.io/EduHistory-Studio/
 Kho dữ liệu chỉ lưu **dữ kiện đã diễn đạt lại kèm số trang** để đối chiếu; không lưu và không công bố nguyên văn sách.
 
 ## Cấu trúc

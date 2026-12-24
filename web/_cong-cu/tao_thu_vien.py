@@ -1308,7 +1308,8 @@ def trang_chuyen_su(x, truoc, sau, cap_nhat):
                    f'<details class="loi-thoai" open><summary>Bản chữ song ngữ của video ({len(x["loi"])} câu)</summary>'
                    f'<ol class="ds-thoai">{dong}</ol></details></section>')
     if x["nguon_mo_rong"]:
-        li = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener noreferrer">{e(_ten_mien(u))}</a></li>' for u in x["nguon_mo_rong"])
+        li = "".join(f'<li><a href="{e(u)}" target="_blank" rel="noopener noreferrer">{e(_ten_mien(u))}</a></li>' if u.startswith("http")
+                     else f"<li>{e(u)}</li>" for u in x["nguon_mo_rong"])
         muc.append(f'<section class="muc" aria-labelledby="h-nguon-mr"><h2 id="h-nguon-mr">Nguồn kiểm chứng</h2>'
                    f'<p class="phu-de-muc">Phần kể thêm ngoài SGK được đối chiếu với các bài viết sau (mở trang web bên ngoài).</p>'
                    f'<ul class="ds-nguon">{li}</ul></section>')
