@@ -15,10 +15,12 @@ def chinh(ds):
     for ma in ds:
         du_lieu(ma); shutil.copy2(f"{ROOT}/renders/san_khau/{ma}/{ma}.mp4", f"{ROOT}/renders/tiktok/{ma}.mp4")
         r("node", "san_khau/quay.mjs", ma, "--anh", str(BIA.get(ma, 3)), "--khong-chu", "--co", "0.7", "--ten", "bia"); r("ffmpeg", "-y", "-v", "error", "-i", f"renders/san_khau/{ma}/anh/bia00.jpg", "-vf", "scale=540:960:flags=lanczos", "-q:v", "3", f"web/du-lieu/anh-bia/{ma}.jpg")
-    print(r("python3", "web/_cong-cu/tao_thu_vien.py")[-300:]); print(r("python3", "tools/va_trang_dang.py", "web")[-200:])
+    print(r("python3", "web/_cong-cu/tao_thu_vien.py", "--khong-anh-bia")[-300:]); print(r("python3", "tools/va_trang_dang.py", "web")[-200:])
     ten = "; ".join(f"{m} {kich_ban.C[m]['ten']}" for m in ds)
     r("git", "add", "san_khau", "data/tiktok", "web"); r("git", *G, "commit", "-m", f"Chuyện sử mở rộng – phim giấy cắt 3D: {ten}" + DUOI); print(r("git", "push", "origin", "HEAD:main", timeout=600))
-    print(r("bash", "/tmp/ap.sh")); print(open("/tmp/doi.txt").read()[:1500])
+    r("git", "read-tree", "HEAD", cwd=GHP); r("bash", "/tmp/ap.sh"); n = len(open("/tmp/doi.txt").read().split("\n")) - 1
+    if n > 60: raise SystemExit(f"gh-pages đổi {n} tệp – bất thường, dừng lại để xem")
+    print(open("/tmp/doi.txt").read()[:1500])
     for ma in ds:
         t = f"/tmp/{ma}.web.mp4"; r("ffmpeg", "-y", "-v", "error", "-i", f"renders/tiktok/{ma}.mp4", "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "slow", "-crf", "28", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "96k", "-aac_is", "0", "-aac_pns", "0", "-movflags", "+faststart", t)
         h = r("git", "hash-object", "-w", t, cwd=GHP); r("git", "update-index", "--add", "--cacheinfo", f"100644,{h},videos/{ma}.mp4", cwd=GHP); print(ma, os.path.getsize(t) // 1024, "KB")

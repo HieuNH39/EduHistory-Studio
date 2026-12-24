@@ -40,7 +40,7 @@ def am(ma):
     gan = [t for t, _ in L["tieng"]]
     for i, t in enumerate(L["canh"][1:]): cong(hu, cat(r), t - .12, .10 if all(abs(t - g) > .3 for g in gan) else .05)
     raw = subprocess.run(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", f"{ROOT}/assets/music/{L['nhac']}.mp3", "-t", str(L["dai"]), "-ar", str(SR), "-ac", "2", "-f", "f32le", "-"], capture_output=True, check=True).stdout
-    nhac = np.frombuffer(raw, np.float32).reshape(-1, 2)[:n].copy(); nhac = np.pad(nhac, ((0, n - len(nhac)), (0, 0))); nhac *= 10 ** ((-21 - D.lufs(nhac)) / 20); nhac *= 1 - .52 * duck
+    nhac = np.frombuffer(raw, np.float32).reshape(-1, 2)[:n].copy(); nhac = np.pad(nhac, ((0, n - len(nhac)), (0, 0))); nhac *= 10 ** ((-21 - D.lufs(nhac)) / 20); nhac *= 1 - .6 * duck
     nen = np.zeros_like(loi)
     for a in L["nen_am"]: v = N.vong_lap(a); nen += np.resize(v, (n, 2)) * 10 ** (-9 / 20)
     mix = loi * 1.12 + hu * (1 - .15 * duck) + nhac + nen; fo = np.ones(n, np.float32); m = int(.35 * SR); fo[-m:] = np.linspace(1, 0, m) ** 1.5; mix *= fo[:, None]
