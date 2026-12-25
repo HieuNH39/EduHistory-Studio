@@ -1,0 +1,111 @@
+{
+ "ma": "TT-93",
+ "ten_tap": "Kéo pháo ra (phần 2)",
+ "ten_tap_en": "Hauling the Guns Out (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://special.nhandan.vn/keo-phao-vao-keo-phao-ra/index.html",
+  "https://vi.wikipedia.org/wiki/Tô_Vĩnh_Diện"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lệnh ấy là… kéo pháo ra! Vừa kéo vào mười ngày đêm, giờ kéo ra hết?",
+     "The order was… pull the guns out! Ten days and nights hauling them in, and now all the way back?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Pháo thủ",
+     "Sao lại rút? Địch ngay trước mắt kia mà!",
+     "Why withdraw? The enemy's right there!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vì địch đã đào thêm hầm hào, mạnh hơn trước nhiều. Đánh vội là thua.",
+     "Because the enemy had dug in and grown far stronger. To rush was to lose."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đại tướng đổi cách đánh: từ đánh nhanh, sang… đánh chắc, tiến chắc!",
+     "The General changed the plan: from a quick strike to… steady attack, steady advance!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kéo ra còn khó hơn kéo vào. Dây đứt, pháo lao xuống dốc. Anh Tô Vĩnh Diện lấy cả thân mình chèn bánh pháo.",
+     "Pulling out was harder still. A rope snapped and a gun hurtled downhill. To Vinh Dien blocked its wheel with his own body."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn một tháng sau, khi đã sẵn sàng, pháo ta mới gầm lên!",
+     "More than a month later, when all was ready, our guns finally roared!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm mươi sáu ngày đêm, ta toàn thắng. Đại tướng nói: đó là quyết định khó khăn nhất đời cầm quân của ông.",
+     "Fifty-six days and nights, and total victory. The General called it the hardest decision of his command."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Có khi nào lùi một bước lại giúp bạn thắng?",
+     "Has taking one step back ever helped you win?"
+    ]
+   ]
+  }
+ ]
+}

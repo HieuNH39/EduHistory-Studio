@@ -1,0 +1,111 @@
+{
+ "ma": "TT-89",
+ "ten_tap": "Dấu lông ngỗng trên đường (phần 2)",
+ "ten_tap_en": "The Trail of Feathers (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Mỵ_Châu",
+  "https://vi.wikipedia.org/wiki/Thành_Cổ_Loa"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Truyền thuyết Mỵ Châu – Trọng Thuỷ; kho mũi tên đồng Cổ Loa là hiện vật khảo cổ.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tạch! Không có gì xảy ra. Nỏ thần đã thành… nỏ thường!",
+     "Click! Nothing happened. The magic crossbow had become… an ordinary one!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua đỡ Mỵ Châu lên ngựa, phi về phương nam. Chạy tới đâu, giặc bám theo tới đó. Vì sao?",
+     "The king lifted My Chau onto his horse and galloped south. Wherever they went, the enemy followed. Why?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vì dọc đường, nàng vẫn… rắc lông ngỗng.",
+     "Because all along the way she was… scattering goose feathers."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cùng đường, trước mặt là biển. Thần Rùa Vàng hiện lên:",
+     "Nowhere left to run, only the sea ahead. The Golden Turtle rose from the waves:"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Rùa Vàng",
+     "Giặc ngồi ngay sau lưng nhà vua đó!",
+     "The enemy is sitting right behind you, Your Majesty!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua quay lại, và hiểu ra tất cả. Nhưng nước đã mất rồi.",
+     "The king turned and understood everything. But the country was already lost."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó là truyền thuyết. Còn ở Cổ Loa, người ta đào được hàng vạn mũi tên đồng thật!",
+     "That is legend. But at Co Loa, tens of thousands of real bronze arrowheads were dug up!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mỵ Châu đáng thương, hay đáng trách? Bạn chọn đi!",
+     "Is My Chau to be pitied or blamed? You decide!"
+    ]
+   ]
+  }
+ ]
+}

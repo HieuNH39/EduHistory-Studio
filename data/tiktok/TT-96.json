@@ -1,0 +1,100 @@
+{
+ "ma": "TT-96",
+ "ten_tap": "Con bọ trong máy tính",
+ "ten_tap_en": "The Bug in the Computer",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 21. Cách mạng khoa học – kĩ thuật và xu thế toàn cầu hoá"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Software_bug",
+  "https://americanhistory.si.edu/collections/search/object/nmah_334663"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Máy tính bị lỗi. Mở ra xem thì thấy… một con bướm đêm!",
+     "The computer is broken. They open it up and find… a moth!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1947, ở đại học Ha-vớt, nước Mỹ. Hồi ấy, một chiếc máy tính to bằng cả căn phòng!",
+     "Harvard University, 1947. Back then a computer filled a whole room!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nó cứ tính sai hoài. Các kĩ sư soi từng ngóc ngách.",
+     "It kept getting things wrong. The engineers checked every corner."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Kĩ sư",
+     "Đây rồi! Có con bọ kẹt trong này!",
+     "Here it is! There's a bug stuck in here!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ gắp nó ra, dán luôn vào sổ, rồi viết: lần đầu tiên tìm thấy “bug” thật!",
+     "They plucked it out, taped it into the logbook and wrote: first actual case of bug being found!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "“Bug” là con bọ. Dân kĩ thuật vẫn gọi lỗi máy như thế từ trước, nhưng bắt được bọ bằng xương bằng thịt thì chưa!",
+     "Engineers already called faults 'bugs', but nobody had ever caught a real one!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Con bướm ấy giờ nằm trong bảo tàng. Điện thoại của bạn từng dính “bọ” gì buồn cười nhất?",
+     "That moth is now in a museum. What's the funniest bug your phone has ever had?"
+    ]
+   ]
+  }
+ ]
+}

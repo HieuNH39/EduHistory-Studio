@@ -1,0 +1,100 @@
+{
+ "ma": "TT-90",
+ "ten_tap": "Con chim cuối cùng (phần 1)",
+ "ten_tap_en": "The Last Pigeon (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 12. Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Cher_Ami",
+  "https://en.wikipedia.org/wiki/Lost_Battalion_(World_War_I)"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn năm trăm người lính bị vây chặt. Mạng sống của họ trông cả vào… một con chim.",
+     "More than five hundred soldiers are surrounded. Their lives depend on… one bird."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng Mười năm 1918, trong rừng Ác-gon, nước Pháp. Không lương thực, không điện thoại.",
+     "October 1918, the Argonne forest in France. No food, no telephone."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tệ hơn nữa: pháo quân mình lại bắn nhầm vào họ!",
+     "Even worse: their own guns are shelling them by mistake!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ thả bồ câu đưa thư. Con thứ nhất… rơi. Con thứ hai… rơi.",
+     "They send messenger pigeons. The first… falls. The second… falls."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Thiếu tá",
+     "Chỉ còn mày thôi, Se A-mi. Bay đi!",
+     "You're our last one, Cher Ami. Fly!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chú vút lên giữa làn đạn. Cả đơn vị ngước nhìn theo…",
+     "Up he goes through the bullets. The whole unit watches…"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đoàng! Chú chim… rơi xuống.",
+     "Bang! The bird… falls."
+    ]
+   ]
+  }
+ ]
+}

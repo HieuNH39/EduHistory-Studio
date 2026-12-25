@@ -1,0 +1,99 @@
+{
+ "ma": "TT-73",
+ "ten_tap": "Người lính mình đầy lông (phần 2)",
+ "ten_tap_en": "The Furry Soldier (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 4. Chiến tranh thế giới thứ hai (1939 – 1945)"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Con gấu này không được ra trận. Trừ khi nó là… lính!",
+     "This bear may not go to war. Unless he is… a soldier!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Ba Lan",
+     "Báo cáo! Đây là binh nhì Vôi-tếch ạ!",
+     "Sir! This is Private Wojtek, sir!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ làm giấy tờ thật: có tên, có quân hàm, có cả số lính. Người gác tàu đành… cho qua!",
+     "They made real papers: name, rank, even a service number. The guard had to let him through!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Rồi tới trận Môn-tê Cát-xi-nô. Đạn bay mù trời. Thấy đồng đội khuân những thùng đạn nặng, chú gấu đứng dậy, và… vác giúp!",
+     "Then came Monte Cassino, shells flying. Seeing his friends lug heavy crates, the bear stood up and… helped carry them!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sau trận ấy, chú được lên hạ sĩ. Phù hiệu của đơn vị đổi thành hình chú gấu ôm đạn.",
+     "He was promoted to corporal, and the unit badge became a bear carrying a shell."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hoà bình, chú sống ở sở thú Ê-đin-bớc. Đồng đội cũ tới thăm, gọi bằng tiếng Ba Lan. Chú giơ tay chào.",
+     "In peacetime he lived in Edinburgh Zoo. When old comrades called to him in Polish, he waved."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn có muốn một người đồng đội như thế không?",
+     "Would you like a comrade like that?"
+    ]
+   ]
+  }
+ ]
+}

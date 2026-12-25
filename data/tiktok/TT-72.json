@@ -1,0 +1,99 @@
+{
+ "ma": "TT-72",
+ "ten_tap": "Người lính mình đầy lông (phần 1)",
+ "ten_tap_en": "The Furry Soldier (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 4. Chiến tranh thế giới thứ hai (1939 – 1945)"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người lính này nặng hai tạ, mình đầy lông, và là… một con gấu!",
+     "This soldier weighs two hundred kilos, is covered in fur, and is… a bear!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1942, ở I-ran, một cậu bé ôm chú gấu con mồ côi. Lính Ba Lan đổi đồ hộp với sô-cô-la, đón chú về.",
+     "Iran, 1942. A boy is holding an orphaned bear cub. Polish soldiers trade tinned food and chocolate for him."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ đặt tên chú là Vôi-tếch. Chú bú sữa bằng chai, ngủ chung lều.",
+     "They named him Wojtek. He drank milk from a bottle and slept in their tent."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lớn lên, chú mê… vật nhau, và biết giơ tay chào y như lính thật!",
+     "Growing up, he loved wrestling and even learned to salute!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người ta kể, đêm nọ có kẻ trộm lẻn vào trại. Hắn mở cửa nhà tắm ra thì… gấu!",
+     "The story goes that one night a thief crept into the camp, opened the bath-house door and… bear!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Ba Lan",
+     "Giỏi lắm! Thưởng cho chú chai nước ngọt!",
+     "Well done! A bottle of pop for you!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1944, đơn vị lên tàu sang Ý đánh trận. Từng người lính bước lên. Rồi tới lượt… Vôi-tếch.",
+     "In 1944 the unit boarded a ship for the war in Italy. One by one the soldiers climbed on. Then came… Wojtek."
+    ]
+   ]
+  }
+ ]
+}

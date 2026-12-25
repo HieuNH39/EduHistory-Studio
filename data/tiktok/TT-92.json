@@ -1,0 +1,100 @@
+{
+ "ma": "TT-92",
+ "ten_tap": "Kéo pháo vào (phần 1)",
+ "ten_tap_en": "Hauling the Guns In (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://special.nhandan.vn/keo-phao-vao-keo-phao-ra/index.html",
+  "https://voh.com.vn/tin-tp-ho-chi-minh/dien-bien-phu-khi-nhung-khoi-thep-biet-leo-doc-653719.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Khẩu pháo này nặng hơn hai tấn. Và họ kéo nó lên núi bằng… tay không!",
+     "This gun weighs over two tons. And they hauled it up the mountain… by hand!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Điện Biên Phủ, tháng Một năm 1954. Ô tô không vào được nữa. Vậy thì người kéo!",
+     "Dien Bien Phu, January 1954. The trucks can go no further. So men will pull!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Pháo thủ",
+     "Hai, ba… nào!",
+     "Two, three… heave!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Dốc dựng đứng. Tay bỏng rát vì dây thừng. Đêm kéo, ngày giấu. Mười ngày đêm ròng rã.",
+     "The slope was sheer. Ropes burned their hands. Pulling by night, hiding by day. Ten days and nights."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cuối cùng, pháo cũng vào tới trận địa. Đạn sẵn sàng. Chỉ còn chờ lệnh bắn.",
+     "At last the guns were in position. Shells ready. Only the order to fire was missing."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chiều hai mươi sáu tháng Một, chuông điện thoại… reo vang!",
+     "On the afternoon of the twenty-sixth of January the telephone… rang!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả trận địa nín thở. Đó là lệnh của Đại tướng Võ Nguyên Giáp.",
+     "Everyone held their breath. It was an order from General Vo Nguyen Giap."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "ma": "TT-85",
+ "ten_tap": "Súng lệnh không nổ (phần 2)",
+ "ten_tap_en": "The Gun That Stayed Silent (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 19. Phong trào yêu nước chống Pháp ở Việt Nam từ đầu thế kỉ XX đến năm 1917"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Duy_Tân",
+  "https://baophapluat.vn/an-vua-duy-tan-nam-1916-ky-cuoi-doi-mat-post221114.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Súng lệnh không nổ. Vì có kẻ đã mật báo!",
+     "The signal gun never fired. Someone had informed!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Pháp thu hết súng của lính Việt, đóng chặt cổng thành. Khởi nghĩa vỡ từ trong trứng.",
+     "The French took the Vietnamese soldiers' guns and locked the gates. The uprising was crushed before it began."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vài ngày sau, họ bắt được vua.",
+     "A few days later they caught the king."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Khâm sứ Pháp",
+     "Ngài có hài lòng với chuyến phiêu lưu này không?",
+     "Are you pleased with your little adventure, sir?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Duy Tân",
+     "Không. Vì tôi đã thất bại!",
+     "No. Because I failed!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ dụ ông nhận lỗi để làm vua tiếp. Ông không chịu.",
+     "They offered him the throne back if he would repent. He refused."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông bị đày ra một hòn đảo giữa Ấn Độ Dương. Mãi năm 1987, ông mới được về yên nghỉ ở Huế.",
+     "He was exiled to an island in the Indian Ocean. Only in 1987 was he brought home to rest in Hue."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mười sáu tuổi, bạn dám đánh đổi điều gì cho điều mình tin?",
+     "At sixteen, what would you risk for something you believe in?"
+    ]
+   ]
+  }
+ ]
+}

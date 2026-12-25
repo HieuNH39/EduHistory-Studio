@@ -1,0 +1,100 @@
+{
+ "ma": "TT-74",
+ "ten_tap": "Lỗ nhỏ sau cánh cửa (phần 1)",
+ "ten_tap_en": "The Hole in the Door (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 7. Ai Cập và Lưỡng Hà cổ đại"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun",
+  "https://en.wikipedia.org/wiki/Howard_Carter"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Phía sau cái lỗ nhỏ này là thứ mà hơn ba nghìn năm chưa ai nhìn thấy.",
+     "Behind this little hole is something nobody has seen for over three thousand years."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhà khảo cổ Hao-ớt Ca-tơ đi tìm lăng một ông vua trẻ: Tu-tan-kha-môn. Đào suốt mấy năm, chẳng thấy gì.",
+     "Archaeologist Howard Carter was hunting for the tomb of a young king, Tutankhamun. Years of digging, and nothing."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Ngài tài trợ",
+     "Tôi chỉ trả tiền thêm một mùa nữa thôi!",
+     "I'll pay for one more season, that's all!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng Mười một năm 1922. Tương truyền, một cậu bé gánh nước vấp phải… một bậc đá.",
+     "November 1922. The story goes that a water boy stumbled on… a stone step."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ đào xuống. Mười sáu bậc thang. Dưới cùng là… một cánh cửa, còn nguyên dấu niêm phong!",
+     "They dug down. Sixteen steps. At the bottom… a door, its seals unbroken!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ca-tơ đục một lỗ nhỏ, đưa ngọn nến vào, rồi ghé mắt nhìn.",
+     "Carter made a small hole, held in a candle and looked."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Ngài tài trợ",
+     "Ông có nhìn thấy gì không?",
+     "Can you see anything?"
+    ]
+   ]
+  }
+ ]
+}

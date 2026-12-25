@@ -1,0 +1,99 @@
+{
+ "ma": "TT-71",
+ "ten_tap": "Cơn sóng thần ngọt lịm",
+ "ten_tap_en": "The Great Molasses Flood",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 2. Châu Âu và nước Mỹ từ năm 1918 đến năm 1945"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một cơn sóng thần tràn qua thành phố. Nhưng nó làm bằng… mật đường!",
+     "A tidal wave sweeps through the city. But it's made of… molasses!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng Một năm 1919, ở Bô-xtơn, nước Mỹ. Một bể chứa hơn tám triệu lít mật kêu răng rắc rồi… nổ tung!",
+     "Boston, January 1919. A tank holding over eight million litres of molasses creaked… and burst!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Con sóng nâu sẫm cao mấy mét, nhanh hơn ngựa phi, cuốn đổ cả nhà cửa.",
+     "The dark brown wave stood metres high, faster than a galloping horse, knocking buildings over."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người lính cứu hoả",
+     "Càng vùng vẫy càng dính chặt!",
+     "The more you struggle, the tighter it sticks!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hai mươi mốt người không qua khỏi. Cả thành phố dọn hàng tuần liền, bằng… nước biển và cát.",
+     "Twenty-one people lost their lives. The clean-up took weeks, with sea water and sand."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vì sao? Bể làm vội, thép quá mỏng, rò rỉ mà công ty… sơn nâu để che!",
+     "Why? It was built in a rush, the steel too thin. When it leaked, the company painted it brown to hide it!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sau vụ ấy, luật xây dựng siết chặt hẳn lên. Nghe như bịa, mà có thật:",
+     "After that, building laws got much stricter. What harmless thing turned out to scare you?"
+    ]
+   ]
+  }
+ ]
+}

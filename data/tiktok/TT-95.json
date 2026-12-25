@@ -1,0 +1,99 @@
+{
+ "ma": "TT-95",
+ "ten_tap": "Phù thuỷ bóng đêm",
+ "ten_tap_en": "The Night Witches",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 4. Chiến tranh thế giới thứ hai (1939 – 1945)"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Night_Witches"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nửa đêm. Một tiếng gió rít qua đầu. Lính phát xít hét lên: phù thuỷ!",
+     "Midnight. A whoosh of wind overhead. The Nazi soldiers scream: witches!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "“Phù thuỷ” ấy là những cô gái Liên Xô, mười bảy tới hai mươi sáu tuổi.",
+     "Those witches were Soviet girls aged seventeen to twenty-six."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Máy bay của họ làm bằng gỗ và vải, chậm rề rề, không cả dù để nhảy.",
+     "Their planes were wood and cloth, terribly slow, and they had no parachutes."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nữ phi công",
+     "Tắt máy! Lướt thôi, đừng gây tiếng động!",
+     "Engines off! Glide, not a sound!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gần tới mục tiêu, họ tắt động cơ, lướt êm như cú đêm, thả bom, rồi nổ máy vút đi.",
+     "Near the target they cut the engine, glided like owls, dropped their bombs, then restarted and vanished."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Có đêm mỗi người bay tám chuyến. Cả cuộc chiến: hơn hai vạn chuyến!",
+     "Some nights each flew eight missions. In the whole war: over twenty thousand!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hai mươi ba cô được phong Anh hùng Liên Xô. Thảo nào lính phát xít sợ nhất là lúc…",
+     "Twenty-three became Heroes of the Soviet Union. How cool are these witches?"
+    ]
+   ]
+  }
+ ]
+}

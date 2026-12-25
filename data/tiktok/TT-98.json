@@ -1,0 +1,110 @@
+{
+ "ma": "TT-98",
+ "ten_tap": "Câu nói oan của hoàng hậu",
+ "ten_tap_en": "The Queen Who Never Said It",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Let_them_eat_cake"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "“Dân không có bánh mì? Thì cho họ ăn bánh ngọt!” Câu này… là tin giả!",
+     "'No bread? Let them eat cake!' This quote… is fake news!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn hai trăm năm nay, người ta cứ gán nó cho Ma-ri Ăng-toa-nét, hoàng hậu nước Pháp.",
+     "For over two hundred years it has been pinned on Marie Antoinette, queen of France."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thật ra, câu ấy nằm trong sách của Rút-xô, kể về một bà công chúa không tên.",
+     "In fact it comes from a book by Rousseau, about an unnamed princess."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lúc ông viết, Ma-ri còn là… cô bé sống ở nước Áo!",
+     "When he wrote it, Marie was still a little girl in Austria!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vậy sao ai cũng tin? Vì triều đình thì xa hoa…",
+     "So why did everyone believe it? Because the court lived in luxury…"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bà bán bánh",
+     "Còn ổ bánh mì thì đắt bằng cả ngày công!",
+     "While a loaf of bread cost a whole day's pay!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cơn đói ấy góp phần thổi bùng cách mạng năm 1789.",
+     "That hunger helped ignite the Revolution of 1789."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nghe hợp ý chưa chắc đã đúng. Nên lần tới, nếu có ai kể với bạn:",
+     "Sounding right doesn't make it true. Has a fake quote ever fooled you?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ma": "TT-94",
+ "ten_tap": "Đội quân… bơm hơi",
+ "ten_tap_en": "The Inflatable Army",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 4. Chiến tranh thế giới thứ hai (1939 – 1945)"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Ghost_Army"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bốn người khiêng bổng một chiếc xe tăng! Vì nó là… bóng bay!",
+     "Four men pick up a tank! Because it's… a balloon!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1944, quân Mỹ lập một đội đặc biệt, toàn hoạ sĩ, thợ thiết kế, kĩ sư âm thanh.",
+     "In 1944 the US Army formed a special unit of painters, designers and sound engineers."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ thổi phồng xe tăng, pháo, cả máy bay!",
+     "They inflated tanks, guns, even aeroplanes!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đêm xuống, loa khổng lồ phát tiếng xe tăng chạy ầm ầm.",
+     "At night, giant speakers played the roar of moving tanks."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Đức",
+     "Nguy rồi! Cả sư đoàn địch đang kéo tới!",
+     "Trouble! A whole enemy division is coming!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thực ra chỉ có hơn một nghìn người, đóng giả thành ba vạn quân!",
+     "In truth there were barely a thousand men, posing as thirty thousand!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ diễn hơn hai mươi “vở”, đánh lừa địch, cứu hàng nghìn đồng đội. Chuyện này được giữ kín suốt năm mươi năm.",
+     "They staged over twenty 'shows', fooled the enemy and saved thousands. It stayed secret for fifty years."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hồi ấy, ai đi ngang qua chắc cũng phải dụi mắt:",
+     "What fake thing ever fooled you?"
+    ]
+   ]
+  }
+ ]
+}

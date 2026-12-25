@@ -1,0 +1,100 @@
+{
+ "ma": "TT-84",
+ "ten_tap": "Ông vua 16 tuổi trốn khỏi cung (phần 1)",
+ "ten_tap_en": "The Boy King Who Slipped Away (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 19. Phong trào yêu nước chống Pháp ở Việt Nam từ đầu thế kỉ XX đến năm 1917"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Duy_Tân",
+  "https://baophapluat.vn/an-vua-duy-tan-nam-1916-ky-1-cuoc-muu-su-cua-vi-vua-tre-post220668.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Câu nói về nước bẩn là giai thoại về vua Duy Tân.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nửa đêm, một ông vua mười sáu tuổi thay áo thường dân, trốn khỏi hoàng cung!",
+     "Midnight. A sixteen-year-old king puts on commoner's clothes and slips out of the palace!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó là vua Duy Tân. Người Pháp đưa ông lên ngôi lúc bảy tuổi, tưởng còn bé thì dễ sai bảo.",
+     "He was King Duy Tan. The French had put him on the throne at seven, thinking a child would be easy to control."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giai thoại kể: có lần tay vua dính cát, người hầu bưng nước tới. Vua hỏi:",
+     "The story goes that once, his hands covered in sand, a servant brought water. The king asked:"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Duy Tân",
+     "Tay bẩn thì lấy nước rửa. Nước bẩn thì lấy gì mà rửa?",
+     "Dirty hands are washed with water. But when the water, the country, is dirty, what washes that?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Duy Tân",
+     "Phải lấy máu mà rửa!",
+     "It must be washed with blood!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng Năm năm 1916, vua bí mật hẹn với Thái Phiên, Trần Cao Vân: nghe súng lệnh là nổi dậy!",
+     "In May 1916 he secretly agreed with Thai Phien and Tran Cao Van: at the signal gun, rise up!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đêm ấy, vua ngồi trên thuyền, chờ trong bóng tối. Mười hai giờ… Một giờ sáng…",
+     "That night the king sat in a boat, waiting in the dark. Twelve o'clock… One in the morning…"
+    ]
+   ]
+  }
+ ]
+}

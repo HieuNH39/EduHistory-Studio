@@ -1,0 +1,111 @@
+{
+ "ma": "TT-87",
+ "ten_tap": "Cái tay bơm cứu cả khu phố (phần 2)",
+ "ten_tap_en": "The Pump Handle That Saved a District (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 3. Cách mạng công nghiệp (nửa sau thế kỉ XVIII – giữa thế kỉ XIX)"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+  "https://en.wikipedia.org/wiki/John_Snow"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Con trai bà",
+     "Mẹ tôi mê nước ở cái máy bơm ấy lắm. Ngày nào cũng sai người đi lấy!",
+     "My mother loved the water from that pump. She had it fetched every single day!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đúng rồi! Bà ở xa, nhưng uống cùng một thứ nước!",
+     "That's it! She lived far away but drank the same water!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn thợ xưởng bia thì sao? Họ có đồ uống riêng, không đụng tới nước máy bơm!",
+     "And the brewery men? They had their own drink and never touched the pump water!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bác sĩ Xnâu",
+     "Tháo ngay cái tay bơm ra!",
+     "Take the handle off that pump, now!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cạch! Tháo một cái tay bơm, chặn được cả ổ dịch.",
+     "Clunk! One pump handle removed, one outbreak stopped."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Về sau người ta mới biết: hố chất thải rò rỉ ngay sát giếng.",
+     "Later they discovered that a cesspit had been leaking right beside the well."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhờ bài học ấy, các thành phố xây cống ngầm, lọc nước sạch, cứu hàng triệu người.",
+     "Because of that lesson, cities built sewers and clean water systems, saving millions."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hôm nay bạn rửa tay chưa đấy?",
+     "Have you washed your hands today?"
+    ]
+   ]
+  }
+ ]
+}
