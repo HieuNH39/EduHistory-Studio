@@ -1,4 +1,4 @@
-// Phụ đề từng cụm 2–4 từ, từ đang đọc sáng lên; dấu kênh; dòng ghi chú cuối phim.
+// Phụ đề từng cụm 2–4 từ, từ đang đọc sáng lên. Logo do ghep.py đặt; trong phim không có dòng chú thích (ghi chú nằm ở trang web).
 import { nay, em, kep } from './but.js';
 const MAUNOI = ['#ffd52e', '#7fe3ff', '#ffb3d1'];
 export class PhuDe {
@@ -14,9 +14,6 @@ export class PhuDe {
   }
   ve(c, t) {
     const { W, H, L } = this, k = W / 1080; c.save(); c.scale(k, k); c.lineJoin = 'round'; c.textBaseline = 'alphabetic';
-    // dấu kênh
-    c.textAlign = 'left'; c.globalAlpha = .86; c.font = '800 34px BVP'; c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 10; c.fillStyle = '#fff'; c.fillText('EduHistory', 60, 172); const w0 = c.measureText('EduHistory').width; c.fillStyle = '#ffd52e'; c.fillText('.', 60 + w0, 172); c.globalAlpha = 1; c.shadowBlur = 0;
-    const cuoi = L.canh.at(-1); if (L.ghi && t > cuoi + .3) { c.globalAlpha = .92 * em((t - cuoi - .3) / .3); this.doan(c, L.ghi, 540, 1500, 860, 24, 32); c.globalAlpha = 1; }
     const g = this.G.find(q => t >= q.t - .03 && t < q.het - .03); if (g) {
       const size = 88, max = 900; let dong; c.textAlign = 'center'; const O = g.tu.map(x => { const s = x.n ? size * 1.16 : size; c.font = `900 ${s}px BVP`; return { x, s, w: c.measureText(x.w).width, sp: s * (x.n ? .34 : .29) }; });
       const R = L => L.reduce((a, o) => a + o.w + o.sp, 0) - (L.at(-1)?.sp || 0); if (R(O) > max && O.length > 1) { let bi = 1, bm = 1e9; for (let i = 1; i < O.length; i++) { const m = Math.max(R(O.slice(0, i)), R(O.slice(i))); if (m < bm) { bm = m; bi = i; } } dong = [O.slice(0, bi), O.slice(bi)]; } else dong = [O]; const thu = Math.min(1, max / Math.max(...dong.map(R)));
@@ -27,5 +24,4 @@ export class PhuDe {
     }
     c.restore();
   }
-  doan(c, s, x, y, w, size, lh) { c.font = `600 ${size}px BVP`; c.textAlign = 'center'; let d = ''; const D = []; for (const t of s.split(' ')) { if (c.measureText(d + t).width > w) { D.push(d); d = ''; } d += t + ' '; } D.push(d); c.lineJoin = 'round'; D.forEach((l, i) => { c.strokeStyle = 'rgba(15,10,8,.75)'; c.lineWidth = 7; c.strokeText(l, x, y + i * lh); c.fillStyle = '#fff'; c.fillText(l, x, y + i * lh); }); }
 }

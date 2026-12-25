@@ -4,7 +4,7 @@ import os, sys, json, subprocess, hashlib
 import numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path[:0] = [HERE, os.path.join(ROOT, "pipeline")]
 from am_thanh import su_kien as K, giao_dien as G, nen as N, nguon as Q, dsp as D
-SR = 48000; RA = os.path.join(ROOT, "renders/san_khau"); SANG = {"TT-14": "eq=gamma=1.1:saturation=1.05", "TT-22": "eq=gamma=1.08:saturation=1.04"}
+SR = 48000; RA = os.path.join(ROOT, "renders/san_khau"); LOGO = os.path.join(ROOT, "brand/logo/final/eduhistory-watermark-pill.png"); SANG = {"TT-14": "eq=gamma=1.1:saturation=1.05", "TT-22": "eq=gamma=1.08:saturation=1.04"}
 st = lambda x: x if getattr(x, "ndim", 1) == 2 else np.stack([x, x], 1)
 def dinh(x, d=.9): return (x / (np.abs(x).max() + 1e-9) * d).astype(np.float32)
 def _t(d): return np.arange(int(d * SR)) / SR
@@ -48,7 +48,11 @@ def am(ma):
 def ghep(ma):
     p, L = am(ma); q = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-2:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(q[q.rindex("{"):q.rindex("}") + 1])
     ln = f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true"
-    ra = f"{RA}/{ma}/{ma}.mp4"; subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{RA}/{ma}/hinh.mp4", "-i", p, "-map", "0:v", "-map", "1:a", *(["-vf", SANG[ma]] if ma in SANG else []), "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "12M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-af", ln + ",aresample=48000", "-c:a", "aac", "-b:a", "192k", "-metadata", f"title={L['ten']} – EduHistory Studio", "-movflags", "+faststart", "-shortest", ra], check=True)
+    ra = f"{RA}/{ma}/{ma}.mp4"; cuoi = f"{RA}/{ma}/cuoi.mp4"; vao = ["-i", f"{RA}/{ma}/hinh.mp4", "-i", p, "-i", LOGO]; v = "[0:v]"
+    if os.path.exists(cuoi):   # hình quay trước 25/12 còn chữ tên kênh + dòng chú thích: xoá chữ, thay cảnh cuối bằng bản quay lại (cuoi.mp4)
+        a = int(open(f"{RA}/{ma}/cuoi.txt").read()); vao += ["-i", cuoi]; v = f"[0:v]trim=end_frame={a},setpts=PTS-STARTPTS,delogo=x=50:y=134:w=230:h=58[d];[3:v]setpts=PTS-STARTPTS[e];[d][e]concat=n=2:v=1:a=0[h];[h]"
+    v += (SANG[ma] if ma in SANG else "null") + "[s];[2:v]scale=312:-1:flags=lanczos,format=rgba,colorchannelmixer=aa=.94[l];[s][l]overlay=38:108:format=auto[v]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *vao, "-filter_complex", v, "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "12M", "-bufsize", "18M", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-af", ln + ",aresample=48000", "-c:a", "aac", "-b:a", "192k", "-metadata", f"title={L['ten']} – EduHistory Studio", "-movflags", "+faststart", "-shortest", ra], check=True)
     print(ma, subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration,size", "-of", "csv=p=0", ra], capture_output=True, text=True).stdout.strip(), "| đo:", j["input_i"], "LUFS vào"); return ra
 if __name__ == "__main__":
     for m in sys.argv[1:]: ghep(m)

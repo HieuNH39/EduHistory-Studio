@@ -1294,7 +1294,8 @@ def trang_chuyen_su(x, truoc, sau, cap_nhat):
     ngoai = (f'<p class="lien-ket-ngoai">{"".join(lien_ket_ngoai)}<span>(mở trang web bên ngoài)</span></p>' if lien_ket_ngoai else "")
     video = (f'<section class="muc-video" aria-label="Video">{khoi_video(x, truoc=truoc, sau=sau)}{thanh_hanh_dong(x)}'
              f'<p class="ghi-chu-phu-de" id="ghi-chu-phu-de"><span class="bieu-tuong-cc" aria-hidden="true">CC</span>'
-             f'Phụ đề song ngữ gắn sẵn trong video: tiếng Việt ở dòng trên, tiếng Anh ở dòng dưới. Bản chữ đầy đủ ở mục “Lời kể”.</p>{ngoai}</section>')
+             + ('Phụ đề tiếng Việt gắn sẵn trong video. Lời kể tiếng Việt và tiếng Anh ở mục “Lời kể”.' if x["loai"] == "san_khau_giay" else 'Phụ đề song ngữ gắn sẵn trong video: tiếng Việt ở dòng trên, tiếng Anh ở dòng dưới. Bản chữ đầy đủ ở mục “Lời kể”.')
+             + f'</p>{ngoai}</section>')
     b = x["bai"]
     ben = (f'<section class="o-ben" aria-labelledby="h-sgk"><h2 id="h-sgk">Bài học gốc trong SGK</h2>'
            f'<p><i>{e(x["sach"])}</i></p><p>{e(x["bai_chu"])}</p>'
