@@ -174,20 +174,47 @@
       var v = $('video', k), loi = $('.video-loi', k), yt = $('.yt', k);
       if (v) {
         var src = $('source', v);
-        var daBao = false;
+        // Mạng chập chờn có thể làm hỏng lần tải đầu: tự tải lại 3 lần rồi mới báo, và luôn có nút thử lại.
+        var daBao = false, lan = 0, hen = null, an = [];
         var hong = function () {
-          if (daBao) return;
+          if (daBao || hen) return;
+          if (lan < 3) { lan++; hen = setTimeout(function () { hen = null; v.load(); }, 600 * lan); return; }
           daBao = true;
           v.hidden = true;
           k.classList.remove('co-dk');
-          $$('.dk-video, .dk-giua, .dk-het, .dk-nhan', k.parentNode).forEach(function (x) { x.hidden = true; });
+          an = $$('.dk-video, .dk-giua, .dk-het, .dk-nhan', k.parentNode).filter(function (x) { return !x.hidden; });
+          an.forEach(function (x) { x.hidden = true; });
           if (yt) yt.hidden = false;
-          else if (loi) loi.hidden = false;
+          else if (loi) {
+            loi.hidden = false;
+            $('p', loi).textContent = 'Chưa tải được video, có thể do mạng yếu. Em kiểm tra mạng rồi bấm Thử lại.';
+            if (!$('button', loi)) {
+              var nut = document.createElement('button');
+              nut.type = 'button'; nut.className = 'nut-thu-lai'; nut.textContent = 'Thử lại';
+              nut.addEventListener('click', function () { hien(); v.load(); });
+              loi.appendChild(nut);
+            }
+          }
+        };
+        var hien = function () {
+          if (!daBao) return;
+          daBao = false; lan = 0;
+          v.hidden = false;
+          if (loi) loi.hidden = true;
+          if (yt) yt.hidden = true;
+          k.classList.add('co-dk');
+          an.forEach(function (x) { x.hidden = false; });
         };
         if (src) src.addEventListener('error', hong);
         v.addEventListener('error', hong);
-        if (v.networkState === 3) hong(); // NETWORK_NO_SOURCE: lỗi xảy ra trước khi tệp này chạy
-        else dieuKhien(k, v);
+        v.addEventListener('loadeddata', hien);
+        dieuKhien(k, v);
+        // NETWORK_NO_SOURCE: lỗi có thể xảy ra mà không kèm sự kiện 'error' – tự soát vài lần trong 10 giây đầu.
+        var dem = 0, soat = function () {
+          if (v.networkState === 3) hong();
+          if (v.readyState < 1 && !daBao && dem++ < 8) setTimeout(soat, 1200);
+        };
+        soat();
       }
       if (yt) {
         var a = $('.nut-yt', yt);

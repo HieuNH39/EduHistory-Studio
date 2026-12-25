@@ -1,0 +1,112 @@
+{
+ "ma": "TT-37",
+ "ten_tap": "Đánh nhau vì một cái xô?",
+ "ten_tap_en": "A War Over a Bucket?",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 1. Quá trình hình thành và phát triển của chế độ phong kiến ở Tây Âu"
+ },
+ "nguon_mo_rong": [
+  "https://www.thecollector.com/medieval-legend-war-bucket/",
+  "https://en.wikipedia.org/wiki/War_of_the_Bucket",
+  "https://thestar.com.my/news/true-or-not/2023/01/30/quickcheck-did-stealing-a-bucket-spark-a-bloody-war"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gần bốn vạn quân đánh nhau, chỉ vì… một cái xô?",
+     "Nearly forty thousand soldiers fighting over… a bucket?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "I-ta-li-a, năm 1325. Hai thành phố hàng xóm, Bô-lô-nha và Mô-đê-na, ghét nhau ra mặt.",
+     "Italy, 1325. Two neighbouring cities, Bologna and Modena, could not stand each other."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người ta kể: lính Mô-đê-na lẻn vào thành, lấy trộm xô múc nước ở giếng.",
+     "People say Modenese soldiers sneaked into the city and stole the bucket from a well."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Bô-lô-nha",
+     "Trả xô đây!",
+     "Give back our bucket!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Mô-đê-na",
+     "Không trả!",
+     "Never!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn ba vạn quân Bô-lô-nha kéo đến, gặp bảy nghìn quân Mô-đê-na, và… thua to!",
+     "More than thirty thousand Bolognese marched out, met seven thousand Modenese and… lost badly!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng thật ra, họ đánh nhau vì đất đai, quyền lực. Cái xô bị lấy sau trận thắng, để trêu tức thôi!",
+     "In truth they fought over land and power. The bucket was taken after the victory, just to tease!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mô-đê-na vẫn giữ một chiếc xô ấy. Là bạn, bạn có trả không?",
+     "Modena still keeps a bucket like that. Would you give it back?"
+    ]
+   ]
+  }
+ ]
+}
