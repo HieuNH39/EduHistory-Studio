@@ -11589,6 +11589,104 @@
    ]
   },
   {
+   "ma": "TT-41",
+   "ten": "Chiếc bếp nuốt khói",
+   "ten_en": "The Stove That Swallowed Smoke",
+   "trang": "chuyen-su/TT-41.html",
+   "video": {
+    "thoi_luong": 36.6,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-41.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-41.jpg",
+   "bai_goc": "L9-B15",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954",
+   "nguon_mo_rong": [
+    "https://tienphong.vn/vinh-danh-nguoi-anh-nuoi-sang-tao-ra-bep-hoang-cam-post1877505.tpo",
+    "https://www.vietnamplus.vn/bep-hoang-cam-am-long-nguoi-chien-sy-tien-phuong-post940552.vnp"
+   ]
+  },
+  {
+   "ma": "TT-42",
+   "ten": "Đoàn xe đạp ra trận",
+   "ten_en": "Bicycles Go to War",
+   "trang": "chuyen-su/TT-42.html",
+   "video": {
+    "thoi_luong": 35.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-42.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-42.jpg",
+   "bai_goc": "L9-B15",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954",
+   "nguon_mo_rong": [
+    "https://nhandan.vn/post-806601.html",
+    "https://diendandoanhnghiep.vn/70-nam-chien-thang-dien-bien-phu-ky-uc-binh-chung-xe-tho-261841.html"
+   ]
+  },
+  {
+   "ma": "TT-43",
+   "ten": "Ông bán than bị vua gọi lại",
+   "ten_en": "The Charcoal Seller the King Called Back",
+   "trang": "chuyen-su/TT-43.html",
+   "video": {
+    "thoi_luong": 41.1,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-43.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-43.jpg",
+   "bai_goc": "L7-B14",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Trần_Khánh_Dư"
+   ]
+  },
+  {
+   "ma": "TT-44",
+   "ten": "“Đầu thần chưa rơi xuống đất”",
+   "ten_en": "“My Head Has Not Yet Fallen”",
+   "trang": "chuyen-su/TT-44.html",
+   "video": {
+    "thoi_luong": 39.3,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-44.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-44.jpg",
+   "bai_goc": "L7-B14",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Trần_Thủ_Độ"
+   ]
+  },
+  {
+   "ma": "TT-45",
+   "ten": "Đàn kiến biết viết chữ",
+   "ten_en": "The Ants That Could Write",
+   "trang": "chuyen-su/TT-45.html",
+   "video": {
+    "thoi_luong": 34.7,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-45.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-45.jpg",
+   "bai_goc": "L7-B16",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 16. Khởi nghĩa Lam Sơn (1418 – 1427)",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Nguyễn_Trãi",
+    "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Lam_Sơn"
+   ]
+  },
+  {
    "ma": "TT-01",
    "ten": "Kho vũ khí bí mật dưới lòng đất Cổ Loa",
    "ten_en": "The Secret Arsenal under Co Loa",
