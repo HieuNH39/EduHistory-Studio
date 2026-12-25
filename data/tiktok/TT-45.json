@@ -1,0 +1,100 @@
+{
+ "ma": "TT-45",
+ "ten_tap": "Đàn kiến biết viết chữ",
+ "ten_tap_en": "The Ants That Could Write",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 16. Khởi nghĩa Lam Sơn (1418 – 1427)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Nguyễn_Trãi",
+  "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Lam_Sơn"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện viết chữ bằng mỡ là truyền thuyết dân gian.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lá cây trôi đầy suối, trên lá có… chữ! Ai viết vậy?",
+     "Leaves floated down the stream with words on them! Who wrote them?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bác nông dân",
+     "Lê Lợi… làm vua? Trời báo điềm rồi!",
+     "Le Loi… shall be king? A sign from heaven!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tin đồn lan khắp vùng. Người người kéo về Lam Sơn đánh giặc Minh.",
+     "The rumour spread like fire. People flocked to Lam Son to fight the Ming."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng tương truyền, đó là mẹo của… Nguyễn Trãi. Ông lấy mỡ viết chữ lên lá.",
+     "But legend says it was a trick by Nguyen Trai. He wrote on the leaves with fat."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kiến ngửi thấy, gặm đúng theo nét mỡ. Thế là chữ hiện ra, như trời viết!",
+     "Ants smelled it and nibbled along the strokes. The words appeared as if heaven had written them!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn chuyện thật thì sao? Nguyễn Trãi hiến kế đánh vào lòng người, viết thư dụ hàng, khiến nhiều thành giặc tự mở cửa!",
+     "And the true part? Nguyen Trai's plan was to win hearts. His letters made enemy citadels open their gates!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mười năm gian khổ, nghĩa quân thắng. Theo bạn, bút mạnh hơn, hay gươm mạnh hơn?",
+     "After ten hard years, they won. Which is mightier, the pen or the sword?"
+    ]
+   ]
+  }
+ ]
+}

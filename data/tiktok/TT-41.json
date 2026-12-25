@@ -1,0 +1,100 @@
+{
+ "ma": "TT-41",
+ "ten_tap": "Chiếc bếp nuốt khói",
+ "ten_tap_en": "The Stove That Swallowed Smoke",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://tienphong.vn/vinh-danh-nguoi-anh-nuoi-sang-tao-ra-bep-hoang-cam-post1877505.tpo",
+  "https://www.vietnamplus.vn/bep-hoang-cam-am-long-nguoi-chien-sy-tien-phuong-post940552.vnp"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chỉ một làn khói bếp… là bom rơi trúng đầu!",
+     "Just one wisp of kitchen smoke… and the bombs came down!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kháng chiến chống Pháp, bộ đội khổ vì bữa cơm. Ban ngày nấu thì lộ khói, ban đêm nấu thì… lộ lửa.",
+     "In the war against the French, even a meal was dangerous. Cook by day, smoke gives you away. By night, the fire does."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Anh nuôi",
+     "Phải có cách nào… giấu được khói chứ?",
+     "There must be a way to hide the smoke!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Anh nuôi Hoàng Cầm thử hết kiểu này tới kiểu khác. Rồi anh đào những rãnh dài, phủ cành lá ẩm lên trên.",
+     "Army cook Hoang Cam tried one design after another. Then he dug long trenches and covered them with damp branches."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Khói chui qua rãnh, nguội dần, chỉ còn là là như… sương sớm!",
+     "The smoke crept through, cooled down and drifted low, like morning mist!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Máy bay lượn ngay trên đầu mà không thấy gì! Bộ đội thì vẫn có cơm nóng.",
+     "Planes circled right above and saw nothing! The soldiers still had hot rice."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bếp mang tên anh theo bộ đội tới tận Điện Biên Phủ. Theo bạn, vũ khí này xứng mấy điểm?",
+     "The stove bearing his name followed the troops to Dien Bien Phu. How many points for this weapon?"
+    ]
+   ]
+  }
+ ]
+}

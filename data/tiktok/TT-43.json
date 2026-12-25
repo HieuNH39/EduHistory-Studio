@@ -1,0 +1,110 @@
+{
+ "ma": "TT-43",
+ "ten_tap": "Ông bán than bị vua gọi lại",
+ "ten_tap_en": "The Charcoal Seller the King Called Back",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Trần_Khánh_Dư"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua đang đi thuyền, bỗng sai người đuổi theo một… ông bán than!",
+     "The king was on his boat when he suddenly sent men after… a charcoal seller!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Trần",
+     "Người kia… không phải người thường!",
+     "That man is no ordinary man!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông đội nón lá, áo ngắn, mặt lấm lem. Hoá ra là Trần Khánh Dư, một vị tướng giỏi, từng phạm lỗi nên bị cách chức.",
+     "Leaf hat, short coat, sooty face. It was Tran Khanh Du, a fine general once stripped of rank for his wrongs."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1282, giặc Nguyên sắp tràn sang. Vua gọi ông lên, ban áo ngự, cho bàn việc nước và… giao quân.",
+     "In 1282 the Yuan were coming. The king gave him a royal robe, a seat at the council and an army."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sáu năm sau, ở Vân Đồn, đoàn thuyền lương của giặc nặng nề kéo tới.",
+     "Six years later, at Van Don, the enemy's heavy grain fleet came along."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Trần Khánh Dư",
+     "Đánh! Không để lọt hạt gạo nào!",
+     "Attack! Not one grain gets through!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tan tành! Lương chìm xuống biển. Giặc đói, đành tính đường rút, rồi thua to ở Bạch Đằng.",
+     "Smashed! The grain went down. Starving, the enemy chose to retreat, then lost badly at Bach Dang."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Từng mắc lỗi, vẫn làm nên chuyện lớn. Bạn có cho ông cơ hội thứ hai không?",
+     "He had made mistakes, yet did something great. Would you give him a second chance?"
+    ]
+   ]
+  }
+ ]
+}

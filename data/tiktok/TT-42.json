@@ -1,0 +1,111 @@
+{
+ "ma": "TT-42",
+ "ten_tap": "Đoàn xe đạp ra trận",
+ "ten_tap_en": "Bicycles Go to War",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://nhandan.vn/post-806601.html",
+  "https://diendandoanhnghiep.vn/70-nam-chien-thang-dien-bien-phu-ky-uc-binh-chung-xe-tho-261841.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một chiếc xe đạp chở được hơn ba trăm cân! Bạn tin không?",
+     "One bicycle carrying over three hundred kilos! Can you believe it?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1954, quân Pháp ở Điện Biên Phủ yên tâm lắm:",
+     "In 1954, the French at Dien Bien Phu felt quite safe:"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Sĩ quan Pháp",
+     "Núi cao thế kia, Việt Minh lấy gì mà chở gạo?",
+     "With mountains like that, how could the Viet Minh haul rice?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Câu trả lời là… xe đạp! Hơn hai vạn chiếc!",
+     "The answer: bicycles! More than twenty thousand of them!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Dân công buộc thêm một cây tre làm tay lái, một cây nữa để đẩy, quấn vải cho lốp khỏi nổ.",
+     "Porters tied on one bamboo pole to steer, another to push, and wrapped the tyres so they wouldn't burst."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đêm đêm, họ đẩy, chứ không đạp. Vượt đèo, lội suối, hàng trăm cây số.",
+     "Night after night they pushed, not pedalled, over passes and through streams for hundreds of kilometres."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Có xe chở nặng bằng… mười mấy người gánh! Gạo ra tới mặt trận, và ta thắng.",
+     "One bike could carry as much as a dozen people! The rice reached the front, and we won."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn đèo được mấy người bằng xe đạp?",
+     "How many people can you carry on your bike?"
+    ]
+   ]
+  }
+ ]
+}

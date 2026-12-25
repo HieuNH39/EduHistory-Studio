@@ -1,0 +1,99 @@
+{
+ "ma": "TT-44",
+ "ten_tap": "“Đầu thần chưa rơi xuống đất”",
+ "ten_tap_en": "“My Head Has Not Yet Fallen”",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Trần_Thủ_Độ"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giặc mạnh nhất thế giới kéo tới. Vua hỏi: đánh, hay hàng? Có người trả lời bằng… một câu để đời.",
+     "The strongest army on earth was coming. Fight or surrender? One man answered with a line for the ages."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đầu năm 1258, quân Mông Cổ tràn vào. Triều đình phải rời Thăng Long, xuống thuyền lánh giặc.",
+     "Early 1258, the Mongols poured in. The court had to leave Thang Long by boat."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua hỏi một vị quan lớn. Ông này run, lấy tay chấm nước, viết lên mạn thuyền hai chữ: Nhập Tống. Nghĩa là… chạy sang nước Tống!",
+     "The king asked a great lord. Trembling, he wrote two words on the boat with a wet finger: 'Join Song'. Run to China!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua lại hỏi Trần Thủ Độ.",
+     "Then the king asked Tran Thu Do."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Trần Thủ Độ",
+     "Đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo!",
+     "My head has not yet fallen to the ground. Your Majesty need not worry!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả thuyền như bừng tỉnh. Chỉ ít ngày sau, quân Trần phản công ở Đông Bộ Đầu, đuổi giặc khỏi Thăng Long!",
+     "The whole boat came alive. Days later the Tran struck back at Dong Bo Dau and drove the enemy out!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một câu nói đúng lúc mạnh bằng cả đạo quân. Câu nào từng giúp bạn mạnh mẽ lên?",
+     "The right words at the right time are worth an army. Which words once made you stronger?"
+    ]
+   ]
+  }
+ ]
+}
