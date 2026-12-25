@@ -11013,6 +11013,25 @@
  ],
  "chuyen_su": [
   {
+   "ma": "TT-100",
+   "ten": "Câu chuyện thứ một trăm",
+   "ten_en": "The Hundredth Story",
+   "trang": "chuyen-su/TT-100.html",
+   "video": {
+    "thoi_luong": 28.4,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-100.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-100.jpg",
+   "bai_goc": "L6-B1",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 1. Lịch sử và cuộc sống",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Lịch_sử"
+   ]
+  },
+  {
    "ma": "TT-13",
    "ten": "Trạng nguyên 13 tuổi và chú kiến",
    "ten_en": "The 13-Year-Old Laureate and the Ant",
@@ -12257,6 +12276,182 @@
    ]
   },
   {
+   "ma": "TT-75",
+   "ten": "Lời nguyền của vua Tút (phần 2)",
+   "ten_en": "King Tut's Curse (Part 2)",
+   "trang": "chuyen-su/TT-75.html",
+   "video": {
+    "thoi_luong": 32.4,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-75.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-75.jpg",
+   "bai_goc": "L6-B7",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 7. Ai Cập và Lưỡng Hà cổ đại",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Tutankhamun",
+    "https://en.wikipedia.org/wiki/Curse_of_the_pharaohs"
+   ]
+  },
+  {
+   "ma": "TT-76",
+   "ten": "Mẩu nhựa đen trên sàn (phần 1)",
+   "ten_en": "The Black Bit of Plastic (Part 1)",
+   "trang": "chuyen-su/TT-76.html",
+   "video": {
+    "thoi_luong": 30.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-76.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-76.jpg",
+   "bai_goc": "L9-B21",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 21. Cách mạng khoa học – kĩ thuật và xu thế toàn cầu hoá",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Apollo_11"
+   ]
+  },
+  {
+   "ma": "TT-77",
+   "ten": "Cây bút dạ trên Mặt Trăng (phần 2)",
+   "ten_en": "The Pen That Saved the Moon Landing (Part 2)",
+   "trang": "chuyen-su/TT-77.html",
+   "video": {
+    "thoi_luong": 30.0,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-77.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-77.jpg",
+   "bai_goc": "L9-B21",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 21. Cách mạng khoa học – kĩ thuật và xu thế toàn cầu hoá",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Apollo_11"
+   ]
+  },
+  {
+   "ma": "TT-78",
+   "ten": "Bức tường trống ở Lu-vrơ (phần 1)",
+   "ten_en": "The Empty Wall (Part 1)",
+   "trang": "chuyen-su/TT-78.html",
+   "video": {
+    "thoi_luong": 35.7,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-78.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-78.jpg",
+   "bai_goc": "L7-B3",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+    "https://en.wikipedia.org/wiki/Mona_Lisa"
+   ]
+  },
+  {
+   "ma": "TT-79",
+   "ten": "Kẻ kí tên Lê-ô-na-đô (phần 2)",
+   "ten_en": "Signed, Leonardo (Part 2)",
+   "trang": "chuyen-su/TT-79.html",
+   "video": {
+    "thoi_luong": 41.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-79.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-79.jpg",
+   "bai_goc": "L7-B3",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+    "https://en.wikipedia.org/wiki/Mona_Lisa"
+   ]
+  },
+  {
+   "ma": "TT-80",
+   "ten": "Đường hầm dưới chân địch (phần 1)",
+   "ten_en": "The Tunnel Beneath the Enemy (Part 1)",
+   "trang": "chuyen-su/TT-80.html",
+   "video": {
+    "thoi_luong": 32.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-80.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-80.jpg",
+   "bai_goc": "L9-B15",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954",
+   "nguon_mo_rong": [
+    "https://special.nhandan.vn/chiem-thanh-cong-doi-a1/index.html",
+    "https://nhandan.vn/anh-hung-nao-duoi-day-diem-hoa-khoi-boc-pha-gan-1-tan-thuoc-no-danh-vao-doi-a1-post807700.html"
+   ]
+  },
+  {
+   "ma": "TT-81",
+   "ten": "Người giật kíp nổ (phần 2)",
+   "ten_en": "The Man Who Pulled the Fuse (Part 2)",
+   "trang": "chuyen-su/TT-81.html",
+   "video": {
+    "thoi_luong": 35.4,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-81.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-81.jpg",
+   "bai_goc": "L9-B15",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954",
+   "nguon_mo_rong": [
+    "https://nhandan.vn/anh-hung-nao-duoi-day-diem-hoa-khoi-boc-pha-gan-1-tan-thuoc-no-danh-vao-doi-a1-post807700.html",
+    "https://www.vietnamplus.vn/ngay-6-5-1954-moi-dieu-kien-deu-da-day-du-de-chuyen-sang-tong-cong-kich-post943813.vnp"
+   ]
+  },
+  {
+   "ma": "TT-82",
+   "ten": "Vụ án 5 300 năm tuổi (phần 1)",
+   "ten_en": "A 5,300-Year-Old Case (Part 1)",
+   "trang": "chuyen-su/TT-82.html",
+   "video": {
+    "thoi_luong": 34.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-82.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-82.jpg",
+   "bai_goc": "L6-B5",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 5. Xã hội nguyên thuỷ",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Ötzi"
+   ]
+  },
+  {
+   "ma": "TT-83",
+   "ten": "Ai đã bắn Ốt-di? (phần 2)",
+   "ten_en": "Who Shot Ötzi? (Part 2)",
+   "trang": "chuyen-su/TT-83.html",
+   "video": {
+    "thoi_luong": 35.9,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-83.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-83.jpg",
+   "bai_goc": "L6-B5",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 5. Xã hội nguyên thuỷ",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Ötzi"
+   ]
+  },
+  {
    "ma": "TT-84",
    "ten": "Ông vua 16 tuổi trốn khỏi cung (phần 1)",
    "ten_en": "The Boy King Who Slipped Away (Part 1)",
@@ -12297,6 +12492,26 @@
    ]
   },
   {
+   "ma": "TT-86",
+   "ten": "Sát thủ vô hình (phần 1)",
+   "ten_en": "The Invisible Killer (Part 1)",
+   "trang": "chuyen-su/TT-86.html",
+   "video": {
+    "thoi_luong": 32.9,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-86.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-86.jpg",
+   "bai_goc": "L8-B3",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 3. Cách mạng công nghiệp (nửa sau thế kỉ XVIII – giữa thế kỉ XIX)",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+    "https://en.wikipedia.org/wiki/John_Snow"
+   ]
+  },
+  {
    "ma": "TT-87",
    "ten": "Cái tay bơm cứu cả khu phố (phần 2)",
    "ten_en": "The Pump Handle That Saved a District (Part 2)",
@@ -12314,6 +12529,26 @@
    "nguon_mo_rong": [
     "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
     "https://en.wikipedia.org/wiki/John_Snow"
+   ]
+  },
+  {
+   "ma": "TT-88",
+   "ten": "Chiếc lẫy nỏ bị đánh tráo (phần 1)",
+   "ten_en": "The Stolen Trigger (Part 1)",
+   "trang": "chuyen-su/TT-88.html",
+   "video": {
+    "thoi_luong": 36.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-88.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-88.jpg",
+   "bai_goc": "L6-B14",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Mỵ_Châu",
+    "https://vi.wikipedia.org/wiki/An_Dương_Vương"
    ]
   },
   {
@@ -12348,6 +12583,26 @@
     "tep": "videos/TT-90.mp4"
    },
    "anh_bia": "du-lieu/anh-bia/TT-90.jpg",
+   "bai_goc": "L8-B12",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 12. Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Cher_Ami",
+    "https://en.wikipedia.org/wiki/Lost_Battalion_(World_War_I)"
+   ]
+  },
+  {
+   "ma": "TT-91",
+   "ten": "Đôi cánh bay lên lần nữa (phần 2)",
+   "ten_en": "Wings That Rose Again (Part 2)",
+   "trang": "chuyen-su/TT-91.html",
+   "video": {
+    "thoi_luong": 31.9,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-91.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-91.jpg",
    "bai_goc": "L8-B12",
    "sach": "Lịch sử và Địa lí 8",
    "bai": "Bài 12. Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917",
@@ -12455,6 +12710,26 @@
    ]
   },
   {
+   "ma": "TT-97",
+   "ten": "Chiếc đồng hồ chỉ có 10 giờ",
+   "ten_en": "The Clock With Only Ten Hours",
+   "trang": "chuyen-su/TT-97.html",
+   "video": {
+    "thoi_luong": 27.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-97.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-97.jpg",
+   "bai_goc": "L8-B2",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Decimal_time",
+    "https://en.wikipedia.org/wiki/French_Republican_calendar"
+   ]
+  },
+  {
    "ma": "TT-98",
    "ten": "Câu nói oan của hoàng hậu",
    "ten_en": "The Queen Who Never Said It",
@@ -12471,6 +12746,25 @@
    "bai": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII",
    "nguon_mo_rong": [
     "https://en.wikipedia.org/wiki/Let_them_eat_cake"
+   ]
+  },
+  {
+   "ma": "TT-99",
+   "ten": "Người làm vàng mất giá",
+   "ten_en": "The Man Who Broke the Price of Gold",
+   "trang": "chuyen-su/TT-99.html",
+   "video": {
+    "thoi_luong": 41.2,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-99.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-99.jpg",
+   "bai_goc": "L7-CD1",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Chủ đề chung 1. Các cuộc đại phát kiến địa lí",
+   "nguon_mo_rong": [
+    "https://en.wikipedia.org/wiki/Mansa_Musa"
    ]
   },
   {
