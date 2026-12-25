@@ -1,0 +1,111 @@
+{
+ "ma": "TT-64",
+ "ten_tap": "Con voi khóc bên bờ sông",
+ "ten_tap_en": "The Elephant That Wept",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Trần_Hưng_Đạo",
+  "https://vi.wikipedia.org/wiki/Sông_Hóa"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện voi sa lầy là truyền thuyết ở vùng A Sào.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một con voi sa lầy. Cả đoàn quân không kéo nổi. Và con voi… chảy nước mắt.",
+     "An elephant sinks in the mud. A whole army can't pull it out. And the elephant… weeps."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, năm 1288, trên đường ra trận Bạch Đằng, voi của Trần Hưng Đạo lún xuống bùn sông Hoá.",
+     "Legend says that in 1288, on the way to Bach Dang, Tran Hung Dao's elephant sank in the mud of the Hoa river."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nước triều thì đang lên. Kéo, đẩy, chèn gỗ… đều vô ích. Đành phải đi tiếp.",
+     "The tide was rising. They pulled, pushed, wedged logs… all in vain. They had to march on."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vị chủ tướng rút gươm, chỉ xuống dòng sông mà thề:",
+     "The commander drew his sword, pointed at the river and swore:"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Chủ tướng",
+     "Trận này không thắng giặc, ta không về bến sông này nữa!",
+     "If we do not win this battle, I shall never return to this river!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân sĩ gạt nước mắt, đi thẳng. Ít ngày sau, Bạch Đằng đại thắng!",
+     "The men wiped their tears and marched. Days later: a great victory at Bach Dang!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bến sông ấy nay vẫn mang tên bến Tượng. Tượng nghĩa là voi.",
+     "That landing is still called Ben Tuong today. 'Tuong' means elephant."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Con vật nào từng làm bạn thương nhất?",
+     "Which animal has touched your heart the most?"
+    ]
+   ]
+  }
+ ]
+}

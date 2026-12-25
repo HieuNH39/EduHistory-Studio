@@ -1,0 +1,122 @@
+{
+ "ma": "TT-56",
+ "ten_tap": "Đồng tiền La Mã ở miền Tây",
+ "ten_tap_en": "Roman Gold in the Mekong Delta",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 20. Vương quốc Phù Nam"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Óc_Eo",
+  "https://vjol.info.vn/ncpt-hue/article/view/4315"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cày ruộng ở An Giang, bỗng nhặt được… vàng của La Mã!",
+     "Working the fields of An Giang and turning up… Roman gold!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Khoan! La Mã cách miền Tây cả chục nghìn cây số. Sao nó lại ở đây?",
+     "Wait! Rome is some ten thousand kilometres away. How did it get here?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nhà khảo cổ",
+     "Trên này có hình hoàng đế La Mã!",
+     "There's a Roman emperor on this!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1944, cuộc khai quật ở Óc Eo làm cả giới khảo cổ sửng sốt.",
+     "In 1944 the dig at Oc Eo stunned archaeologists."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Dưới lớp bùn là cả một thành phố: kênh đào, nhà sàn, xưởng làm trang sức.",
+     "Under the mud lay a whole city: canals, stilt houses, jewellery workshops."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gần hai nghìn năm trước, nơi này là cảng lớn của vương quốc Phù Nam.",
+     "Nearly two thousand years ago this was a great port of the kingdom of Funan."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tàu từ Ấn Độ, từ Trung Hoa ghé vào, đổi vàng, ngọc, lụa, hương liệu.",
+     "Ships from India and China called here to trade gold, gems, silk and spices."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đồng vàng ấy có lẽ đã qua tay rất nhiều lái buôn, đi nửa vòng trái đất mới tới đây.",
+     "That gold probably passed through many merchants' hands, half a world, before it got here."
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu đào được nó, bạn nộp cho bảo tàng, hay… giữ lại?",
+     "If you dug it up, would you give it to a museum… or keep it?"
+    ]
+   ]
+  }
+ ]
+}

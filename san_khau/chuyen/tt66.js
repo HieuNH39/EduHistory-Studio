@@ -8,7 +8,7 @@ export const canh = phim([
   ['mau:do', { v: [[lich, 0, 1.45, .3, 1.25, 'nay', LB]], c: [1.45, 2.7, 2.3] }],
   ['nui', { d: [[[P], 9, 'di:.35', 'gian', { cam: 'sung', cot: 4, dx: .75, x: -.4 }]], fx: [['co', -1.25, 2.6, -.6, '#2f5fae', .9]], c: [1.5, 3.2, 2.9] }],
   ['rung', { f: S => don(S, 0, -2.6, .9), d: [[[P], 3, 'giat', 'to', { cot: 3, dx: .85, z: .5, t: '@boom' }]], fx: [['no', .3, .8, -.8, '@boom'], ['than', 'Bắc', 0, 3]], c: [1.6, 3.5, 3.2] }],
-  ['nui:chieu', { b: [['YÊN THẾ', 'Yên', { co: 140, k: .74 }]], d: [[NQ, 5, 'nay', 'gian', { cot: 5, dx: .7, z: -.2, cam: 'giao' }]], c: [1.55, 3.3, 3] }],
+  ['nui:chieu', { b: [['YÊN THẾ', 'Bắc', { co: 140, k: .74 }]], d: [[NQ, 5, 'nay', 'gian', { cot: 5, dx: .7, z: -.2, cam: 'giao' }]], c: [1.55, 3.3, 3] }],
   ['rung', { p: [[DT, 0, .4, 'khoanh', 'gian', { net: 2 }]], v: [[b => NV.ho(b, {}), .85, 0, -.5, 1.15, '', { box: [-270, -330, 260, 20] }]], b: [['ĐỀ THÁM', '@trong', { co: 130, k: .72, nen: '#c98f1f' }]], fx: [['lac', '@trong', .08]], c: [1.6, 2.9, 2.4] }],
   ['rung', { p: [[P, 0, .4, '', 'to', { n: 'Sĩ quan Pháp', net: 2, tp: [110, 6] }]], fx: [['hoi', 'biến', .75, 2.6]], c: [1.5, 2.6, 2.3] }],
   ['rung', { f: S => don(S, 0, -2.8, 1), c: [1.8, 4.6, 4.1] }],

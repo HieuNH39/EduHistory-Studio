@@ -1,0 +1,111 @@
+{
+ "ma": "TT-69",
+ "ten_tap": "Đôi dép từng là bánh xe",
+ "ten_tap_en": "Sandals That Were Once a Tyre",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://nhandan.vn/chinhtri/item/8475602-.html",
+  "https://vi.wikipedia.org/wiki/Dép_lốp"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đôi dép này từng là… bánh xe ô tô!",
+     "These sandals used to be… a car tyre!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1947, ở chiến khu Hoà Mỹ, Thừa Thiên, bộ đội hành quân toàn đi chân đất. Gai đâm, đá cứa…",
+     "In 1947, in the Hoa My war zone, soldiers marched barefoot. Thorns, sharp stones…"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông Hà Văn Lâu nhìn đống lốp ô tô cũ, nảy ra một ý.",
+     "Ha Van Lau looked at a pile of old car tyres and had an idea."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lốp cắt làm đế, săm xe làm quai, xỏ qua tám cái lỗ. Xong!",
+     "Cut the tyre for soles, the inner tube for straps, thread them through eight holes. Done!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Chiến sĩ",
+     "Ôi, đi êm ru! Mà mãi không hỏng!",
+     "So comfy! And they never wear out!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lội bùn? Rửa một cái là sạch. Tuột quai? Rút lại là đi tiếp.",
+     "Muddy? One rinse. Strap loose? Pull it back and keep walking."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đôi dép lốp đi suốt hai cuộc kháng chiến. Giờ đây, nó lại thành… món đồ thời trang!",
+     "Tyre sandals walked through two wars of resistance. And now? They're fashion!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lần tới gặp ai mang, bạn cứ mách nhỏ:",
+     "Would you wear tyre sandals to school?"
+    ]
+   ]
+  }
+ ]
+}

@@ -93,12 +93,12 @@ C(48, "Con hổ trên thuyền vua", "The Tiger on the King's Boat", 7, 11, [W +
 
 C(49, "Ông vua xuống ruộng đi cày", "The King Who Took the Plough", 7, 10, [W + "Lê_Hoàn", W + "Lễ_Tịch_điền"], "hoi", ["dong_que"], "VUA XUỐNG RUỘNG|ĐI CÀY?", [
  ["Bác nông dân", "Ơ… ông kia mặc {ding}*áo vua* mà… *đi cày*?", "Hey… that man's in royal robes and he's… ploughing?"],
- ["kc", "| Đúng là vua thật! | Mùa xuân năm 987, vua {trong}*Lê Hoàn* | xuống ruộng ở núi Đọi, Hà Nam.", "It really was the king! In spring 987, King Le Hoan stepped into a field at Mount Doi, Ha Nam."],
+ ["kc", "| Đúng là vua thật! | Mùa xuân năm 987, vua {trong}*Lê Hoàn* | xuống ruộng ở núi Đọi, nay thuộc Ninh Bình.", "It really was the king! In spring 987, King Le Hoan stepped into a field at Mount Doi, in today's Ninh Binh."],
  ["kc", "| Vị tướng từng {dao}*đánh tan* quân Tống, | giờ xắn quần, tay cầm cày, đi sau con trâu.", "The general who had crushed the Song army now rolled up his trousers and followed a buffalo."],
  ["kc", "| Bỗng lưỡi cày chạm phải cái gì: {nghien}*cạch*! | Bới lên… một {chuong}*hũ vàng*!", "Suddenly the plough hit something: clunk! He dug it up… a jar of gold!"],
  ["kc", "| Lần sau cày ở chỗ khác, lại được… *hũ bạc*! | Ruộng ấy được đặt tên là ruộng {lap}*Kim Ngân*, ruộng vàng bạc.", "Next time, in another field, a jar of silver! So people named them the Gold and Silver fields."],
  ["Vua Lê", "| Vàng này quý, nhưng *hạt lúa* còn quý hơn!", "This gold is precious, but rice is worth even more!"],
- ["kc", "| Lễ ấy gọi là *Tịch điền*: vua cày để khuyên dân chăm việc đồng áng. | Ngày nay, đầu xuân, Hà Nam vẫn mở hội {reo}*cày ruộng*.", "It was the Tich dien rite: the king ploughed to encourage farming. Ha Nam still holds the festival each spring."],
+ ["kc", "| Lễ ấy gọi là *Tịch điền*: vua cày để khuyên dân chăm việc đồng áng. | Ngày nay, đầu xuân, dưới chân núi Đọi vẫn mở hội {reo}*cày ruộng*.", "It was the Tich dien rite: the king ploughed to encourage farming. The festival is still held at Mount Doi each spring."],
  ["kc", "| Bạn đã bao giờ thử cầm cày chưa?", "Have you ever tried a plough?"]], "Lời thoại của vua là lời kể minh hoạ, không phải trích sử.")
 
 C(50, "Chiếc áo vua trao cho người khác", "She Gave the Royal Robe Away", 7, 10, [W + "Dương_Vân_Nga", W + "Lê_Hoàn"], "hung", [], "BÀ CỞI ÁO VUA|TRAO CHO AI?", [

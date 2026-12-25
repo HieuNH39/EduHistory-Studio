@@ -1,0 +1,111 @@
+{
+ "ma": "TT-50",
+ "ten_tap": "Chiếc áo vua trao cho người khác",
+ "ten_tap_en": "She Gave the Royal Robe Away",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 10. Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Dương_Vân_Nga",
+  "https://vi.wikipedia.org/wiki/Lê_Hoàn"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua mới sáu tuổi. Giặc thì sắp đánh tới. Một người mẹ phải chọn: con mình, hay đất nước?",
+     "The king was only six. The enemy was coming. A mother had to choose: her son or her country?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 979, vua Đinh bị ám hại. Con trai nhỏ lên ngôi, thái hậu Dương Vân Nga lo việc nước.",
+     "In 979 King Dinh was murdered. His little son took the throne, with Queen Mother Duong Van Nga beside him."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính báo tin",
+     "Bẩm! Quân Tống sắp vượt biên giới!",
+     "My lady! The Song army is about to cross the border!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trước giờ ra trận, quân lính nói thẳng: vua còn nhỏ, chúng tôi liều mình, sau này ai biết cho?",
+     "Before marching out, the soldiers said it plainly: the king is a child. If we risk our lives, who will ever know?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tất cả cùng hô: xin tôn tướng Lê Hoàn làm vua!",
+     "And all together: let General Le Hoan be king!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bà lặng lẽ cầm chiếc áo long bào, rồi tự tay khoác lên vai Lê Hoàn.",
+     "Quietly she took the dragon robe and laid it on Le Hoan's shoulders with her own hands."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 981, Lê Hoàn đánh tan quân Tống. Con bà mất ngai vàng, nhưng nước không mất.",
+     "In 981 Le Hoan crushed the Song. Her son lost a throne, but the country was not lost."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu là bà, bạn có dám trao chiếc áo ấy không?",
+     "In her place, would you dare give the robe away?"
+    ]
+   ]
+  }
+ ]
+}

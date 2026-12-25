@@ -31,7 +31,7 @@ C(62, "Thầy giáo xin chém bảy ông quan", "The Teacher Who Asked for Seven
 
 C(63, "Hai chữ trên cánh tay", "Two Words on Every Arm", 7, 14, [W + "Chiến_tranh_Nguyên_Mông_–_Đại_Việt_lần_2", W + "Hội_nghị_Diên_Hồng"], "hung", [], "CẢ ĐỘI QUÂN|RỦ NHAU XĂM TAY!", [
  ["kc", "Cả một đội quân rủ nhau… {truot}*xăm tay*! | Mà ai cũng xăm đúng *hai chữ*.", "A whole army getting tattoos! And every man chose the same two words."],
- ["kc", "| Cuối năm 1284, quân Nguyên kéo tới, đông {trong}*năm mươi vạn*. | Vua Trần mời các cụ già khắp nước về *điện Diên Hồng*, hỏi: hoà, hay đánh?", "Late 1284: the Yuan came, half a million strong. The king invited elders to Dien Hong Hall. Peace or war?"],
+ ["kc", "| Đầu năm 1285, quân Nguyên kéo tới, đông hơn {trong}*năm mươi vạn*. | Thượng hoàng Trần Thánh Tông mời các cụ già khắp nước về *điện Diên Hồng*, hỏi: hoà, hay đánh?", "Early 1285: the Yuan came, over half a million strong. The retired king Tran Thanh Tong invited elders to Dien Hong Hall. Peace or war?"],
  ["Các bô lão", "| {boom}*Đánh!* *Đánh!* *Đánh!*", "Fight! Fight! Fight!"],
  ["kc", "| Còn lính thì lấy kim, lấy mực, | {coc}*châm* lên cánh tay hai chữ: {ding}*Sát Thát*. | Nghĩa là: diệt giặc Mông Cổ!", "The soldiers took needles and ink and pricked two words into their arms: 'Sat That'. Destroy the Mongols!"],
  ["Lính Trần", "| Đau tí thôi! Nhìn vào là *hết sợ*!", "It only stings! One look and the fear is gone!"],
@@ -58,9 +58,9 @@ C(65, "Ông vua cầm cọ vẽ", "The King Who Picked Up a Brush", 8, 18, [W + 
  ["kc", "| Nhưng ông vẫn *búi tóc*, mặc áo dài Việt. | Tranh ông hay có một cái cây {lap}*đứng một mình* trong chiều tà.", "Yet he kept his hair in a bun and wore Vietnamese robes. His paintings often show a lone tree at dusk."],
  ["kc", "| Nếu phải xa quê thật lâu, bạn mang theo thứ gì?", "If you had to leave home for years, what would you take?"]])
 
-C(66, "Hùm thiêng ở Bắc Giang", "The Tiger of Bac Giang", 8, 18, [W + "Hoàng_Hoa_Thám", W + "Khởi_nghĩa_Yên_Thế"], "hung", ["con_trung_dem"], "GẦN 30 NĂM|KHÔNG DẸP NỔI!", [
- ["kc", "Gần *ba mươi năm*, | cả đội quân hiện đại của Pháp | không {boom}*dẹp nổi* một vùng đồi ở… Bắc Giang!", "For nearly thirty years a modern French army could not subdue one hilly corner of… Bac Giang!"],
- ["kc", "| Đó là đất *Yên Thế*. | Thủ lĩnh ở đây được gọi là “hùm thiêng”: {trong}*Đề Thám*!", "It was Yen The, led by the man they called the Sacred Tiger: De Tham!"],
+C(66, "Hùm thiêng Yên Thế", "The Tiger of Yen The", 8, 18, [W + "Hoàng_Hoa_Thám", W + "Khởi_nghĩa_Yên_Thế"], "hung", ["con_trung_dem"], "GẦN 30 NĂM|KHÔNG DẸP NỔI!", [
+ ["kc", "Gần *ba mươi năm*, | cả đội quân hiện đại của Pháp | không {boom}*dẹp nổi* một vùng đồi ở… Yên Thế!", "For nearly thirty years a modern French army could not subdue one hilly corner called… Yen The!"],
+ ["kc", "| Vùng đất ấy nay thuộc tỉnh *Bắc Ninh*. | Thủ lĩnh ở đây được gọi là “hùm thiêng”: {trong}*Đề Thám*!", "It is now part of Bac Ninh province. The rebels were led by the man they called the Sacred Tiger: De Tham!"],
  ["Sĩ quan Pháp", "| Rõ ràng vừa thấy ở đây… {truot}*biến đâu mất* rồi?", "They were right here… where did they go?"],
  ["kc", "| Nghĩa quân đắp đồn giữa *rừng rậm*: | tường đất dày, hào sâu, | {xoet}*lối thoát bí mật* tứ phía.", "The rebels built forts deep in the jungle: thick earth walls, deep ditches, secret ways out on every side."],
  ["kc", "| Đánh mãi không xong, Pháp đành chịu {ding}*giảng hoà*. | Không phải một, mà… *hai lần*!", "After failing again and again, the French had to make peace. Not once, but twice!"],

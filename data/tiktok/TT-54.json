@@ -1,0 +1,122 @@
+{
+ "ma": "TT-54",
+ "ten_tap": "“Tiếng nước này như chim hót!”",
+ "ten_tap_en": "“They Speak Like Birds Singing!”",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 9. Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Alexandre_de_Rhodes",
+  "https://vi.wikipedia.org/wiki/Từ_điển_Việt–Bồ–La"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bốn trăm năm trước, một ông Tây vừa xuống thuyền đã ngơ ngác:",
+     "Four hundred years ago a European stepped off a ship and stood bewildered:"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Giáo sĩ",
+     "Họ đang nói chuyện… hay là chim hót vậy?",
+     "Are they talking… or are those birds singing?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông là A-lếch-xăng đờ Rốt, một giáo sĩ người Pháp. Tiếng Việt lên xuống sáu thanh, ông nghe mà… chóng mặt!",
+     "He was Alexandre de Rhodes, a French missionary. Six rising and falling tones made him dizzy!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Cậu bé",
+     "Ông ơi, ma, má, mả… khác nhau hết đó!",
+     "Sir, ma, má, mả… they're all different!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người dạy ông giỏi nhất lại là… một cậu bé. Ông kể: chỉ ba tuần, ông đã phân biệt được các thanh.",
+     "His best teacher was… a little boy. In three weeks, he wrote, he could tell the tones apart."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông và nhiều giáo sĩ, cùng người Việt, dùng chữ La-tinh ghi lại tiếng nói ấy, thêm dấu cho từng thanh.",
+     "He and other missionaries, together with Vietnamese helpers, wrote the language in Latin letters with a mark for each tone."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1651, cuốn từ điển Việt – Bồ – La được in ở Rô-ma.",
+     "In 1651 a Vietnamese, Portuguese and Latin dictionary was printed in Rome."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mấy trăm năm sau, thứ chữ ấy thành chữ Quốc ngữ, chữ bạn đang đọc trên màn hình đây này!",
+     "Centuries later those letters became our national script, the very words on your screen!"
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Và tất cả bắt đầu từ…",
+     "Which Vietnamese word is hardest to teach a foreigner?"
+    ]
+   ]
+  }
+ ]
+}

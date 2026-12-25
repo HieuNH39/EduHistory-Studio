@@ -11594,7 +11594,7 @@
    "ten_en": "The Stove That Swallowed Smoke",
    "trang": "chuyen-su/TT-41.html",
    "video": {
-    "thoi_luong": 36.6,
+    "thoi_luong": 27.9,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-41.mp4"
@@ -11614,7 +11614,7 @@
    "ten_en": "Bicycles Go to War",
    "trang": "chuyen-su/TT-42.html",
    "video": {
-    "thoi_luong": 35.5,
+    "thoi_luong": 27.9,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-42.mp4"
@@ -11634,7 +11634,7 @@
    "ten_en": "The Charcoal Seller the King Called Back",
    "trang": "chuyen-su/TT-43.html",
    "video": {
-    "thoi_luong": 41.1,
+    "thoi_luong": 39.9,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-43.mp4"
@@ -11653,7 +11653,7 @@
    "ten_en": "“My Head Has Not Yet Fallen”",
    "trang": "chuyen-su/TT-44.html",
    "video": {
-    "thoi_luong": 39.3,
+    "thoi_luong": 38.2,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-44.mp4"
@@ -11672,7 +11672,7 @@
    "ten_en": "The Ants That Could Write",
    "trang": "chuyen-su/TT-45.html",
    "video": {
-    "thoi_luong": 34.7,
+    "thoi_luong": 33.5,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-45.mp4"
@@ -11692,7 +11692,7 @@
    "ten_en": "The Man Gold Could Not Buy",
    "trang": "chuyen-su/TT-46.html",
    "video": {
-    "thoi_luong": 38.6,
+    "thoi_luong": 30.6,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-46.mp4"
@@ -11711,7 +11711,7 @@
    "ten_en": "Throw a Blade, Win the Land",
    "trang": "chuyen-su/TT-47.html",
    "video": {
-    "thoi_luong": 39.5,
+    "thoi_luong": 38.3,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-47.mp4"
@@ -11730,7 +11730,7 @@
    "ten_en": "The Tiger on the King's Boat",
    "trang": "chuyen-su/TT-48.html",
    "video": {
-    "thoi_luong": 41.0,
+    "thoi_luong": 35.4,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-48.mp4"
@@ -11749,7 +11749,7 @@
    "ten_en": "The King Who Took the Plough",
    "trang": "chuyen-su/TT-49.html",
    "video": {
-    "thoi_luong": 39.6,
+    "thoi_luong": 33.2,
     "rong": 1080,
     "cao": 1920,
     "tep": "videos/TT-49.mp4"
@@ -11761,6 +11761,422 @@
    "nguon_mo_rong": [
     "https://vi.wikipedia.org/wiki/Lê_Hoàn",
     "https://vi.wikipedia.org/wiki/Lễ_Tịch_điền"
+   ]
+  },
+  {
+   "ma": "TT-50",
+   "ten": "Chiếc áo vua trao cho người khác",
+   "ten_en": "She Gave the Royal Robe Away",
+   "trang": "chuyen-su/TT-50.html",
+   "video": {
+    "thoi_luong": 38.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-50.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-50.jpg",
+   "bai_goc": "L7-B10",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 10. Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Dương_Vân_Nga",
+    "https://vi.wikipedia.org/wiki/Lê_Hoàn"
+   ]
+  },
+  {
+   "ma": "TT-51",
+   "ten": "Tờ tiền giấy đầu tiên của nước ta",
+   "ten_en": "Vietnam's First Paper Money",
+   "trang": "chuyen-su/TT-51.html",
+   "video": {
+    "thoi_luong": 39.4,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-51.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-51.jpg",
+   "bai_goc": "L7-B15",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 15. Nước Đại Ngu thời Hồ (1400 – 1407)",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Hồ_Quý_Ly",
+    "https://vi.wikipedia.org/wiki/Thông_bảo_hội_sao"
+   ]
+  },
+  {
+   "ma": "TT-52",
+   "ten": "Tân khoa là… con gái!",
+   "ten_en": "The Top Scholar Was a Girl",
+   "trang": "chuyen-su/TT-52.html",
+   "video": {
+    "thoi_luong": 34.0,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-52.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-52.jpg",
+   "bai_goc": "L8-B5",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 5. Cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+   "nguon_mo_rong": [
+    "https://baophapluat.vn/nu-trang-nguyen-duy-nhat-trong-lich-su-khoa-bang-viet-nam-post196190.html",
+    "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Du%E1%BB%87"
+   ]
+  },
+  {
+   "ma": "TT-53",
+   "ten": "Vì sao cậu chúa nhỏ cứ ốm mãi?",
+   "ten_en": "Why the Little Lord Was Always Ill",
+   "trang": "chuyen-su/TT-53.html",
+   "video": {
+    "thoi_luong": 39.9,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-53.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-53.jpg",
+   "bai_goc": "L8-B9",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 9. Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Lê_Hữu_Trác",
+    "https://vi.wikipedia.org/wiki/Thượng_kinh_ký_sự"
+   ]
+  },
+  {
+   "ma": "TT-54",
+   "ten": "“Tiếng nước này như chim hót!”",
+   "ten_en": "“They Speak Like Birds Singing!”",
+   "trang": "chuyen-su/TT-54.html",
+   "video": {
+    "thoi_luong": 35.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-54.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-54.jpg",
+   "bai_goc": "L8-B9",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 9. Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Alexandre_de_Rhodes",
+    "https://vi.wikipedia.org/wiki/Từ_điển_Việt–Bồ–La"
+   ]
+  },
+  {
+   "ma": "TT-55",
+   "ten": "Tấm biển gỗ giữa biển khơi",
+   "ten_en": "Wooden Markers in the Open Sea",
+   "trang": "chuyen-su/TT-55.html",
+   "video": {
+    "thoi_luong": 30.6,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-55.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-55.jpg",
+   "bai_goc": "L8-CD2",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Chủ đề chung 2. Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Phạm_Hữu_Nhật",
+    "https://vi.wikipedia.org/wiki/Quần_đảo_Hoàng_Sa"
+   ]
+  },
+  {
+   "ma": "TT-56",
+   "ten": "Đồng tiền La Mã ở miền Tây",
+   "ten_en": "Roman Gold in the Mekong Delta",
+   "trang": "chuyen-su/TT-56.html",
+   "video": {
+    "thoi_luong": 39.8,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-56.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-56.jpg",
+   "bai_goc": "L6-B20",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 20. Vương quốc Phù Nam",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Óc_Eo",
+    "https://vjol.info.vn/ncpt-hue/article/view/4315"
+   ]
+  },
+  {
+   "ma": "TT-57",
+   "ten": "Bức tường gạch không thấy vữa",
+   "ten_en": "The Brick Towers With No Mortar",
+   "trang": "chuyen-su/TT-57.html",
+   "video": {
+    "thoi_luong": 28.3,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-57.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-57.jpg",
+   "bai_goc": "L6-B19",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 19. Vương quốc Chăm-pa từ thế kỉ II đến thế kỉ X",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Thánh_địa_Mỹ_Sơn"
+   ]
+  },
+  {
+   "ma": "TT-58",
+   "ten": "Cuốn phim 2 000 năm tuổi",
+   "ten_en": "A Film 2,000 Years Old",
+   "trang": "chuyen-su/TT-58.html",
+   "video": {
+    "thoi_luong": 31.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-58.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-58.jpg",
+   "bai_goc": "L6-B14",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Trống_đồng_Ngọc_Lũ",
+    "https://vi.wikipedia.org/wiki/Trống_đồng_Đông_Sơn"
+   ]
+  },
+  {
+   "ma": "TT-59",
+   "ten": "Quả lạ trôi trên biển",
+   "ten_en": "Strange Fruit on the Sea",
+   "trang": "chuyen-su/TT-59.html",
+   "video": {
+    "thoi_luong": 37.0,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-59.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-59.jpg",
+   "bai_goc": "L6-B14",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Mai_An_Tiêm"
+   ]
+  },
+  {
+   "ma": "TT-60",
+   "ten": "Hai người phụ nữ và 65 toà thành",
+   "ten_en": "Two Sisters, Sixty-Five Citadels",
+   "trang": "chuyen-su/TT-60.html",
+   "video": {
+    "thoi_luong": 36.6,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-60.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-60.jpg",
+   "bai_goc": "L6-B16",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Hai_Bà_Trưng",
+    "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Hai_Bà_Trưng"
+   ]
+  },
+  {
+   "ma": "TT-61",
+   "ten": "Cô gái khiến quân Ngô run sợ",
+   "ten_en": "The Girl the Wu Army Feared",
+   "trang": "chuyen-su/TT-61.html",
+   "video": {
+    "thoi_luong": 29.7,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-61.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-61.jpg",
+   "bai_goc": "L6-B16",
+   "sach": "Lịch sử và Địa lí 6",
+   "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Bà_Triệu"
+   ]
+  },
+  {
+   "ma": "TT-62",
+   "ten": "Thầy giáo xin chém bảy ông quan",
+   "ten_en": "The Teacher Who Asked for Seven Heads",
+   "trang": "chuyen-su/TT-62.html",
+   "video": {
+    "thoi_luong": 35.7,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-62.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-62.jpg",
+   "bai_goc": "L7-B13",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 13. Đại Việt thời Trần (1226 – 1400)",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Chu_Văn_An",
+    "https://vi.wikipedia.org/wiki/Thất_trảm_sớ"
+   ]
+  },
+  {
+   "ma": "TT-63",
+   "ten": "Hai chữ trên cánh tay",
+   "ten_en": "Two Words on Every Arm",
+   "trang": "chuyen-su/TT-63.html",
+   "video": {
+    "thoi_luong": 38.8,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-63.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-63.jpg",
+   "bai_goc": "L7-B14",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Chiến_tranh_Nguyên_Mông_–_Đại_Việt_lần_2",
+    "https://vi.wikipedia.org/wiki/Hội_nghị_Diên_Hồng"
+   ]
+  },
+  {
+   "ma": "TT-64",
+   "ten": "Con voi khóc bên bờ sông",
+   "ten_en": "The Elephant That Wept",
+   "trang": "chuyen-su/TT-64.html",
+   "video": {
+    "thoi_luong": 35.8,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-64.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-64.jpg",
+   "bai_goc": "L7-B14",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Trần_Hưng_Đạo",
+    "https://vi.wikipedia.org/wiki/Sông_Hóa"
+   ]
+  },
+  {
+   "ma": "TT-65",
+   "ten": "Ông vua cầm cọ vẽ",
+   "ten_en": "The King Who Picked Up a Brush",
+   "trang": "chuyen-su/TT-65.html",
+   "video": {
+    "thoi_luong": 30.4,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-65.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-65.jpg",
+   "bai_goc": "L8-B18",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 18. Phong trào chống Pháp trong những năm 1885 – 1896",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Hàm_Nghi",
+    "https://tuoitre.vn/co-mot-hoa-si-da-tung-lam-vua-20210804090159767.htm",
+    "https://nhandan.vn/chuyen-ve-tranh-cua-ong-vua-hoa-si-post843477.html"
+   ]
+  },
+  {
+   "ma": "TT-66",
+   "ten": "Hùm thiêng Yên Thế",
+   "ten_en": "The Tiger of Yen The",
+   "trang": "chuyen-su/TT-66.html",
+   "video": {
+    "thoi_luong": 38.6,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-66.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-66.jpg",
+   "bai_goc": "L8-B18",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 18. Phong trào chống Pháp trong những năm 1885 – 1896",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Hoàng_Hoa_Thám",
+    "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Yên_Thế"
+   ]
+  },
+  {
+   "ma": "TT-67",
+   "ten": "Cụ quan cưỡi bò, đeo mo cau",
+   "ten_en": "The Mandarin Who Rode a Cow",
+   "trang": "chuyen-su/TT-67.html",
+   "video": {
+    "thoi_luong": 32.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-67.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-67.jpg",
+   "bai_goc": "L8-B16",
+   "sach": "Lịch sử và Địa lí 8",
+   "bai": "Bài 16. Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Nguyễn_Công_Trứ"
+   ]
+  },
+  {
+   "ma": "TT-68",
+   "ten": "Thành phố dưới gót giày",
+   "ten_en": "A City Beneath Their Boots",
+   "trang": "chuyen-su/TT-68.html",
+   "video": {
+    "thoi_luong": 27.5,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-68.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-68.jpg",
+   "bai_goc": "L9-B17",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 17. Việt Nam kháng chiến chống Mỹ, cứu nước, thống nhất đất nước giai đoạn 1965 – 1975",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi"
+   ]
+  },
+  {
+   "ma": "TT-69",
+   "ten": "Đôi dép từng là bánh xe",
+   "ten_en": "Sandals That Were Once a Tyre",
+   "trang": "chuyen-su/TT-69.html",
+   "video": {
+    "thoi_luong": 28.8,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-69.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-69.jpg",
+   "bai_goc": "L9-B15",
+   "sach": "Lịch sử và Địa lí 9",
+   "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954",
+   "nguon_mo_rong": [
+    "https://nhandan.vn/chinhtri/item/8475602-.html",
+    "https://vi.wikipedia.org/wiki/Dép_lốp"
+   ]
+  },
+  {
+   "ma": "TT-70",
+   "ten": "Ông vua dọn cả kinh đô",
+   "ten_en": "The King Who Moved the Capital",
+   "trang": "chuyen-su/TT-70.html",
+   "video": {
+    "thoi_luong": 28.1,
+    "rong": 1080,
+    "cao": 1920,
+    "tep": "videos/TT-70.mp4"
+   },
+   "anh_bia": "du-lieu/anh-bia/TT-70.jpg",
+   "bai_goc": "L7-B11",
+   "sach": "Lịch sử và Địa lí 7",
+   "bai": "Bài 11. Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)",
+   "nguon_mo_rong": [
+    "https://vi.wikipedia.org/wiki/Chiếu_dời_đô",
+    "https://vi.wikipedia.org/wiki/Lý_Thái_Tổ"
    ]
   },
   {

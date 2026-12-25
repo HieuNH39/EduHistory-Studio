@@ -1,0 +1,111 @@
+{
+ "ma": "TT-66",
+ "ten_tap": "Hùm thiêng Yên Thế",
+ "ten_tap_en": "The Tiger of Yen The",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 18. Phong trào chống Pháp trong những năm 1885 – 1896"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Hoàng_Hoa_Thám",
+  "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Yên_Thế"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gần ba mươi năm, cả đội quân hiện đại của Pháp không dẹp nổi một vùng đồi ở… Yên Thế!",
+     "For nearly thirty years a modern French army could not subdue one hilly corner called… Yen The!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vùng đất ấy nay thuộc tỉnh Bắc Ninh. Thủ lĩnh ở đây được gọi là “hùm thiêng”: Đề Thám!",
+     "It is now part of Bac Ninh province. The rebels were led by the man they called the Sacred Tiger: De Tham!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Sĩ quan Pháp",
+     "Rõ ràng vừa thấy ở đây… biến đâu mất rồi?",
+     "They were right here… where did they go?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nghĩa quân đắp đồn giữa rừng rậm: tường đất dày, hào sâu, lối thoát bí mật tứ phía.",
+     "The rebels built forts deep in the jungle: thick earth walls, deep ditches, secret ways out on every side."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đánh mãi không xong, Pháp đành chịu giảng hoà. Không phải một, mà… hai lần!",
+     "After failing again and again, the French had to make peace. Not once, but twice!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hoà rồi, ban ngày nghĩa quân cày ruộng, ban đêm… luyện võ.",
+     "In peacetime the rebels ploughed by day and trained by night."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mãi tới năm 1913, cuộc khởi nghĩa mới tắt. Ngày nay, tháng Ba về, hội Yên Thế vẫn đông nghịt.",
+     "Only in 1913 did the uprising end. Today, every March, the Yen The festival is packed."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quê bạn có vị anh hùng nào? Kể nghe với!",
+     "Which hero comes from your hometown? Tell us!"
+    ]
+   ]
+  }
+ ]
+}

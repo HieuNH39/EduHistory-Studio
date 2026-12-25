@@ -1,0 +1,111 @@
+{
+ "ma": "TT-70",
+ "ten_tap": "Ông vua dọn cả kinh đô",
+ "ten_tap_en": "The King Who Moved the Capital",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 11. Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Chiếu_dời_đô",
+  "https://vi.wikipedia.org/wiki/Lý_Thái_Tổ"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Dọn nhà đã mệt. Ông vua này dọn cả kinh đô!",
+     "Moving house is hard enough. This king moved the whole capital!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1010, kinh đô ở Hoa Lư, bốn bề núi đá. Giữ thì dễ, nhưng… chật quá!",
+     "In 1010 the capital was Hoa Lu, ringed by rocky hills. Easy to defend, but far too cramped!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua Lý Công Uẩn tự tay viết Chiếu dời đô, chọn thành Đại La:",
+     "King Ly Cong Uan wrote an edict himself, choosing the citadel of Dai La:"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Lý Thái Tổ",
+     "Nơi ấy có thế rồng cuộn hổ ngồi, đất rộng mà bằng!",
+     "There the land coils like a dragon and sits like a tiger, broad and level!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tương truyền, thuyền vua vừa cập bến, một con rồng vàng bay vút lên trời!",
+     "Legend says that as the royal boat arrived, a golden dragon soared into the sky!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua bèn đặt tên kinh đô mới là Thăng Long: rồng bay lên.",
+     "So the king named the new capital Thang Long: the rising dragon."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn một nghìn năm sau, nơi ấy là Hà Nội, thủ đô của chúng ta!",
+     "Over a thousand years later, it is Hanoi, our capital!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nên hôm nào chuyển nhà mệt quá, bạn hãy nhớ:",
+     "If you could name a city, what would you call it?"
+    ]
+   ]
+  }
+ ]
+}

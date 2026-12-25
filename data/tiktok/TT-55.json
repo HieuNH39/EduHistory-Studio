@@ -1,0 +1,111 @@
+{
+ "ma": "TT-55",
+ "ten_tap": "Tấm biển gỗ giữa biển khơi",
+ "ten_tap_en": "Wooden Markers in the Open Sea",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Chủ đề chung 2. Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Phạm_Hữu_Nhật",
+  "https://vi.wikipedia.org/wiki/Quần_đảo_Hoàng_Sa"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Hoàng Sa và Trường Sa là của Việt Nam.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đi thuyền ra giữa biển lớn, mà hành lí lại là… mười tấm gỗ?",
+     "Sailing out into the open sea with… ten wooden boards?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1836, vua Minh Mạng giao việc cho thuỷ quân: ra Hoàng Sa, đo đạc, vẽ bản đồ.",
+     "In 1836 King Minh Mang gave the navy a task: sail to Hoang Sa, survey it and draw maps."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người chỉ huy là Phạm Hữu Nhật, quê đảo Lý Sơn.",
+     "Their commander was Pham Huu Nhat, from Ly Son island."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sóng cao như mái nhà, thuyền gỗ bé như vỏ trấu.",
+     "Waves as high as rooftops, a wooden boat as small as a husk."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Phạm Hữu Nhật",
+     "Tới đảo nào, dựng mốc đảo ấy!",
+     "On every island we reach, we set a marker!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mỗi tấm gỗ khắc rõ: năm nào, ai, vâng lệnh vua ra Hoàng Sa đo đạc, lưu dấu để ghi nhớ.",
+     "Each board was carved: the year, the man, sent by royal order to survey Hoang Sa, leaving this mark to be remembered."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chuyện ấy được chép lại trong sử sách triều Nguyễn, giữ tới tận hôm nay.",
+     "It was all written down in the Nguyen dynasty's records, kept to this day."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gần hai trăm năm trước, cha ông ta đã có mặt ở đó. Vậy nếu có ai hỏi bạn: sao lại…",
+     "Nearly two hundred years ago, our forebears were there. What would you say to those sailors?"
+    ]
+   ]
+  }
+ ]
+}

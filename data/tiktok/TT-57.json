@@ -1,0 +1,110 @@
+{
+ "ma": "TT-57",
+ "ten_tap": "Bức tường gạch không thấy vữa",
+ "ten_tap_en": "The Brick Towers With No Mortar",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 19. Vương quốc Chăm-pa từ thế kỉ II đến thế kỉ X"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Thánh_địa_Mỹ_Sơn"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hơn một nghìn năm, tháp vẫn đứng. Mà giữa các viên gạch… không thấy vữa!",
+     "Over a thousand years, and the towers still stand. Yet between the bricks… no mortar to be seen!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đây là Mỹ Sơn, thánh địa của người Chăm.",
+     "This is My Son, the holy land of the Cham."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gạch khít tới mức… khó lách nổi tờ giấy!",
+     "The bricks fit so tightly you can hardly slip in a sheet of paper!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nhà khảo cổ",
+     "Họ dán bằng cái gì mới được chứ?",
+     "What on earth did they glue them with?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người thì đoán là nhựa cây dầu rái. Người lại bảo: họ mài gạch khít vào nhau.",
+     "Some say sap from the dipterocarp tree. Others say they ground the bricks to fit."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lạ hơn nữa: hoa văn được khắc thẳng lên tường, sau khi xây xong!",
+     "Stranger still: the patterns were carved straight into the wall, after it was built!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1969, bom đánh sập ngôi tháp đẹp nhất. Thợ ngày nay dựng lại, và… vẫn phải học người xưa.",
+     "In 1969 bombs brought down the finest tower. Today's restorers still have to learn from the ancients."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đến giờ, bí quyết ấy vẫn còn tranh cãi. Chỉ biết rằng…",
+     "To this day the secret is debated. How do you think they did it?"
+    ]
+   ]
+  }
+ ]
+}

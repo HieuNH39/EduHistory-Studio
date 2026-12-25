@@ -1,0 +1,110 @@
+{
+ "ma": "TT-61",
+ "ten_tap": "Cô gái khiến quân Ngô run sợ",
+ "ten_tap_en": "The Girl the Wu Army Feared",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Bà_Triệu"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Múa giáo bắt hổ thì… dễ. Đối mặt cô gái này mới khó!",
+     "Hunting a tiger with a spear? Easy. Facing this girl? That's hard!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân Ngô truyền tai nhau câu ấy, để nói về… Bà Triệu, mới ngoài hai mươi tuổi.",
+     "So the Wu soldiers whispered about Lady Trieu, barely past twenty."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Anh trai",
+     "Em ơi, lấy chồng đi cho yên thân!",
+     "Sister, just get married and live in peace!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bà Triệu",
+     "Em chỉ muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ, chém cá kình ở biển Đông!",
+     "I want to ride the strong wind, tread the wild waves and slay the whales of the Eastern Sea!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 248, bà phất cờ khởi nghĩa ở Thanh Hoá. Tương truyền bà mặc áo giáp vàng, cưỡi voi trắng một ngà.",
+     "In 248 she raised her flag in Thanh Hoa. Legend gives her golden armour and a one-tusked white elephant."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Các thành của giặc lần lượt vỡ. Vua Ngô hoảng quá, phải điều thêm tám nghìn quân!",
+     "One citadel after another fell. The alarmed Wu king had to send eight thousand more men!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cuộc khởi nghĩa rồi cũng tắt. Nhưng câu nói ấy thì sống mãi.",
+     "The uprising was put down. But her words live on."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thảo nào quân Ngô cứ bảo nhau:",
+     "What is your biggest dream? Dare to say it?"
+    ]
+   ]
+  }
+ ]
+}

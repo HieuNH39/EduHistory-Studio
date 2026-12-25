@@ -1,0 +1,122 @@
+{
+ "ma": "TT-52",
+ "ten_tap": "Tân khoa là… con gái!",
+ "ten_tap_en": "The Top Scholar Was a Girl",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 5. Cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn"
+ },
+ "nguon_mo_rong": [
+  "https://baophapluat.vn/nu-trang-nguyen-duy-nhat-trong-lich-su-khoa-bang-viet-nam-post196190.html",
+  "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%E1%BB%8B_Du%E1%BB%87"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Năm thi và chi tiết yến tiệc: các tư liệu chép không giống nhau.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua mở tiệc mừng người đỗ đầu. Nhìn kĩ… ủa, con gái?!",
+     "The king feasts the top scholar. He looks closer… wait, a girl?!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thời xưa, con gái không được đi thi. Nhưng Nguyễn Thị Duệ mê học lắm.",
+     "Long ago girls could not take exams. But Nguyen Thi Due loved learning."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chiến tranh loạn lạc, cả nhà theo nhà Mạc lên Cao Bằng. Cô búi tóc, mặc áo nam, đổi tên, xin đi học.",
+     "War drove her family to Cao Bang with the Mac. She tied up her hair, dressed as a boy, changed her name and went to school."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kì thi năm ấy, tương truyền cô đỗ đầu, còn thầy dạy của cô thì… đứng thứ hai!",
+     "That year, the story goes, she came first. Her own teacher came second!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Mạc",
+     "Tân khoa sao mà… mảnh mai thế?",
+     "Why is our scholar so… slender?"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nguyễn Thị Duệ",
+     "Thần xin chịu tội. Thần là nữ!",
+     "Punish me, sire. I am a woman!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả triều nín thở. Vua… bật cười khen ngợi, mời cô dạy học trong cung!",
+     "The court held its breath. The king laughed, praised her, and asked her to teach in the palace!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sau này, bà còn xin ruộng cho học trò nghèo, giúp chọn người tài. Bà được coi là nữ tiến sĩ đầu tiên của nước ta.",
+     "Later she won land for poor students and helped choose talent. She is seen as our first woman doctor of letters."
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thử tưởng tượng xem, cái hôm…",
+     "If school were forbidden to you, would you dare do the same?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "ma": "TT-59",
+ "ten_tap": "Quả lạ trôi trên biển",
+ "ten_tap_en": "Strange Fruit on the Sea",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Mai_An_Tiêm"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Truyện cổ tích Việt Nam.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vì một câu nói, cả nhà bị đày ra đảo hoang!",
+     "One sentence, and the whole family was banished to a desert island!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "An Tiêm",
+     "Của biếu là của lo, của cho là của nợ!",
+     "Gifts are only worries, favours are only debts!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chuyện kể, vua Hùng nghe Mai An Tiêm nói thế thì giận lắm:",
+     "The tale says King Hung was furious to hear Mai An Tiem say so:"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Hùng",
+     "Giỏi thì tự lo lấy!",
+     "If you're so clever, look after yourselves!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trên đảo chỉ có cát và gió. Một hôm, đàn chim nhả xuống mấy hạt đen lạ.",
+     "On the island, only sand and wind. One day some birds dropped strange black seeds."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hạt nảy mầm, dây bò xanh bãi. Quả to tròn, bổ ra… đỏ au, ngọt lịm!",
+     "They sprouted and covered the beach. Big round fruit, cut open… bright red and sweet!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "An Tiêm khắc tên lên vỏ, thả xuống biển. Thuyền buôn vớt được, tìm tới tận đảo đổi gạo, đổi vải.",
+     "An Tiem carved his name on the rinds and set them afloat. Traders found them and came to swap rice and cloth."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quả trôi về tới kinh thành. Vua nếm thử, hối hận, cho đón cả nhà về.",
+     "One drifted to the capital. The king tasted it, felt sorry and called them home."
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó là quả dưa hấu của Tết nay. Lạc ra đảo hoang, bạn mang theo gì?",
+     "That's the watermelon of our Tet today. On a desert island, what would you bring?"
+    ]
+   ]
+  }
+ ]
+}

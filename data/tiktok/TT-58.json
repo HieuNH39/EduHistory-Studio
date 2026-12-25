@@ -1,0 +1,111 @@
+{
+ "ma": "TT-58",
+ "ten_tap": "Cuốn phim 2 000 năm tuổi",
+ "ten_tap_en": "A Film 2,000 Years Old",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Trống_đồng_Ngọc_Lũ",
+  "https://vi.wikipedia.org/wiki/Trống_đồng_Đông_Sơn"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tổ tiên mình để lại một cuốn phim, hơn hai nghìn năm tuổi. Chiếu trên… mặt trống đồng!",
+     "Our ancestors left us a film over two thousand years old. Shown on… a bronze drum!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Khoảng năm 1893, dân đắp đê ở Hà Nam đào trúng một vật nặng trịch. Đó là trống Ngọc Lũ.",
+     "Around 1893, dyke builders in Ha Nam struck something very heavy. It was the Ngoc Lu drum."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bấm phát nhé! Chính giữa là mặt trời, mười bốn tia.",
+     "Press play! In the centre: the sun, with fourteen rays."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vòng ngoài: chim bay, hươu chạy, theo nhau một vòng.",
+     "Around it: birds flying, deer running, all in one circle."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Rồi có người giã gạo, cả nam cả nữ, người đội mũ lông chim nhảy múa, người đánh trống.",
+     "Then people pounding rice, men and women, dancers in feather headdresses, drummers."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bên thân trống, thuyền chiến lướt sóng, có người cầm giáo, có cả… con chó đứng ở mũi!",
+     "On the drum's side, war boats ride the waves, with spearmen and even… a dog at the bow!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Không có chữ viết, mà ta vẫn xem được người xưa ăn, ở, vui chơi thế nào.",
+     "With no writing, we can still watch how they ate, lived and played."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chẳng cần máy quay, vậy mà…",
+     "If you carved a drum about today, what would you put on it?"
+    ]
+   ]
+  }
+ ]
+}

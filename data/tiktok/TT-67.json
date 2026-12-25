@@ -1,0 +1,110 @@
+{
+ "ma": "TT-67",
+ "ten_tap": "Cụ quan cưỡi bò, đeo mo cau",
+ "ten_tap_en": "The Mandarin Who Rode a Cow",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 16. Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Nguyễn_Công_Trứ"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện cưỡi bò đeo mo cau là giai thoại.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quan lớn về hưu, cưỡi… bò! Sau đuôi bò còn đeo một cái mo cau!",
+     "A retired high mandarin rides… a cow! And under its tail hangs a palm sheath!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người dân",
+     "Thưa cụ, đeo mo cau làm gì ạ?",
+     "Sir, what's the palm sheath for?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Cụ Trứ",
+     "Để… che miệng thế gian!",
+     "To cover the world's mouth!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giai thoại kể thế, về cụ Nguyễn Công Trứ, người cả đời bị ganh ghét, đồn đại.",
+     "So goes the tale of Nguyen Cong Tru, envied and gossiped about all his life."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lúc thì làm tướng cầm quân, lúc bị giáng xuống lính thường. Cụ vẫn… cười.",
+     "One day a general, the next demoted to common soldier. He just kept smiling."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng việc cụ làm thì không đùa: dẫn dân ra bãi lầy, lấn biển, lập nên đất Tiền Hải, Kim Sơn!",
+     "But his work was no joke: he led people into the marshes, pushed back the sea and founded Tien Hai and Kim Son!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bãi bùn năm xưa, giờ là ruộng lúa thẳng cánh cò bay.",
+     "The mudflats of old are now endless rice fields."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bị nói xấu, bạn cãi lại, hay… đeo mo như cụ?",
+     "When people gossip about you, do you argue… or do as he did?"
+    ]
+   ]
+  }
+ ]
+}

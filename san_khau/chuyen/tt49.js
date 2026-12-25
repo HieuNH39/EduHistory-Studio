@@ -8,7 +8,7 @@ export const canh = phim([
   ['dong', { p: [['dan2', -.75, .5, '', 'to', { n: 'Bác nông dân', net: 1.8 }]], f: S => { ruong(S); cay(S, LC, { x: .9, k: .62, v: .15 }); }, c: [1.4, 2.9, 2.6] }],
   ['dong', { p: [[LC, 0, .3, 'chilen', 'vui', { net: 1.9 }]], f: ruong, fx: [['tia', 0, 1.6, .1, 1.2]], c: [1.45, 2.5, 2.1] }],
   ['dong', { p: [[LH, 0, .2, 'khoanh', 'mo', { net: 1.8 }]], b: [['VUA LÊ HOÀN', '@trong', { co: 100, k: .82 }], ['987', '987', { co: 100, k: .36, x: -.95, y: 2.1, nen: '#2f5a8a' }]], f: ruong }],
-  ['nui', { f: S => { ruong(S); cay(S, LC, { x: -.2, v: .3 }); }, b: [['NÚI ĐỌI, HÀ NAM', 'Đọi', { co: 92, k: .84, nen: '#2f7a4a' }]], c: [1.4, 3.4, 3.1] }],
+  ['nui', { f: S => { ruong(S); cay(S, LC, { x: -.2, v: .3 }); }, b: [['NÚI ĐỌI', 'Đọi', { co: 150, k: .74, nen: '#2f7a4a' }]], c: [1.4, 3.4, 3.1] }],
   ['nui', { p: [[TG, 0, .5, 'danh', 'gian', { cam: 'guom', net: 1.7 }]], d: [[['linh', 'linh2'], 6, 'chay:.4', 'gian', { cam: 'giao', cot: 3, dx: .9 }]], fx: [['bui', 0, '@dao', 1.8], ['lac', '@dao', .06], ['co', -1, 2.8, -1, '#c6281e', 1]] }],
   ['dong', { f: S => { ruong(S); cay(S, LC, { x: -.1, v: .3 }); }, c: [1.25, 3, 2.7] }],
   ['dong', { f: ruong, v: [['cay_', .1, .75, .5, 1.5, 'rung', { box: [-190, -140, 110, 80] }]], fx: [['than', '@nghien', .8, 2.1], ['lac', '@nghien', .09], ['bui', .1, '@nghien', 1]], c: [1.15, 2.5, 2] }],

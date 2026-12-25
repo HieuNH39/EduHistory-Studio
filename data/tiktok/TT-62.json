@@ -1,0 +1,111 @@
+{
+ "ma": "TT-62",
+ "ten_tap": "Thầy giáo xin chém bảy ông quan",
+ "ten_tap_en": "The Teacher Who Asked for Seven Heads",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 13. Đại Việt thời Trần (1226 – 1400)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Chu_Văn_An",
+  "https://vi.wikipedia.org/wiki/Thất_trảm_sớ"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một thầy giáo tới gặp vua, xin chém bảy ông quan! Chuyện gì vậy?",
+     "A teacher goes to the king and asks him to behead seven officials! What's going on?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thầy là Chu Văn An, người từng dạy thái tử thời Trần.",
+     "He was Chu Van An, once tutor to a Tran crown prince."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bấy giờ, vua Trần Dụ Tông mải mê ăn chơi. Bảy ông quan nịnh thần tha hồ vơ vét.",
+     "King Tran Du Tong was busy feasting, while seven flattering officials lined their pockets."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Chu Văn An",
+     "Xin bệ hạ chém bảy kẻ ấy, cho dân đỡ khổ!",
+     "Your Majesty, behead those seven and ease the people's misery!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả triều đình nín thở. Vua cầm lá sớ… rồi lờ đi.",
+     "The whole court held its breath. The king took the letter… and ignored it."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Không ồn ào, thầy trả mũ áo, về núi Chí Linh dạy học, sống giữa rừng thông.",
+     "Quietly, he handed back his hat and robe and went to teach among the pines of Chi Linh."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người đời gọi đó là Thất trảm sớ. Bản gốc đã mất, nhưng ai cũng nhớ: có một người thầy dám nói thẳng.",
+     "People call it the Seven-Heads Petition. The original is lost, but everyone remembers a teacher who dared speak the truth."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Là bạn, bạn có dám viết lá sớ ấy không?",
+     "Would you have dared to write it?"
+    ]
+   ]
+  }
+ ]
+}

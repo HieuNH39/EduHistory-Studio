@@ -1,0 +1,112 @@
+{
+ "ma": "TT-65",
+ "ten_tap": "Ông vua cầm cọ vẽ",
+ "ten_tap_en": "The King Who Picked Up a Brush",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 18. Phong trào chống Pháp trong những năm 1885 – 1896"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Hàm_Nghi",
+  "https://tuoitre.vn/co-mot-hoa-si-da-tung-lam-vua-20210804090159767.htm",
+  "https://nhandan.vn/chuyen-ve-tranh-cua-ong-vua-hoa-si-post843477.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hoạ sĩ này từng là… vua nước Việt!",
+     "This painter was once… king of Vietnam!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua Hàm Nghi lên ngôi lúc mới mười ba tuổi. Năm sau, ông rời kinh thành, ra chiếu Cần Vương, kêu gọi cả nước chống Pháp.",
+     "King Ham Nghi took the throne at thirteen. A year later he left the capital and called the country to resist the French."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ba năm ăn rừng ngủ núi. Rồi một kẻ phản bội dẫn giặc tới.",
+     "Three years living in the forest. Then a traitor led the enemy to him."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Sĩ quan Pháp",
+     "Có phải ngài là vua Hàm Nghi?",
+     "Are you King Ham Nghi?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua không thèm đáp. Họ đày ông sang An-giê-ri, tận châu Phi. Năm ấy, ông chưa đầy mười tám.",
+     "He would not answer. They exiled him to Algeria, in Africa. He was not yet eighteen."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ở đó ông học vẽ, học nặn tượng, có cả thầy là Rô-đanh lừng danh nước Pháp.",
+     "There he learned to paint and to sculpt, even with the famous Rodin."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng ông vẫn búi tóc, mặc áo dài Việt. Tranh ông hay có một cái cây đứng một mình trong chiều tà.",
+     "Yet he kept his hair in a bun and wore Vietnamese robes. His paintings often show a lone tree at dusk."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đứng trước bức tranh ấy, ít ai ngờ rằng…",
+     "If you had to leave home for years, what would you take?"
+    ]
+   ]
+  }
+ ]
+}

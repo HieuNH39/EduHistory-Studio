@@ -1,0 +1,122 @@
+{
+ "ma": "TT-53",
+ "ten_tap": "Vì sao cậu chúa nhỏ cứ ốm mãi?",
+ "ten_tap_en": "Why the Little Lord Was Always Ill",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 9. Tình hình kinh tế, văn hoá, tôn giáo trong các thế kỉ XVI – XVIII"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Lê_Hữu_Trác",
+  "https://vi.wikipedia.org/wiki/Thượng_kinh_ký_sự"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cậu bé này ở phủ chúa, ăn sơn hào hải vị, mặc toàn gấm vóc… mà ốm yếu mãi. Vì sao?",
+     "This boy lives in the lord's palace, with the finest food and silk… yet he's always ill. Why?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bao nhiêu thầy thuốc bó tay. Chúa Trịnh cho gọi Lê Hữu Trác, tức Hải Thượng Lãn Ông.",
+     "Doctor after doctor gave up. Lord Trinh sent for Le Huu Trac, known as Hai Thuong Lan Ong."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông đi qua hết cửa này đến cửa khác, màn the, đệm gấm, nến thắp giữa ban ngày.",
+     "He passed gate after gate: silk curtains, brocade cushions, candles burning in daytime."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bắt mạch xong, ông nói một câu không ai ngờ:",
+     "He felt the pulse and said something nobody expected:"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lê Hữu Trác",
+     "Vì ở trong màn che trướng phủ, ăn quá no, mặc quá ấm!",
+     "Because he lives behind curtains, eats too much and dresses too warmly!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông khó xử lắm: chữa khỏi thì bị giữ lại làm quan, mà ông chỉ mê núi rừng.",
+     "He was torn: cure the boy and he'd be kept at court, while he only loved his mountains."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng lương tâm thầy thuốc thắng. Ông vẫn kê đơn đúng bệnh.",
+     "But a doctor's conscience won. He still wrote the right prescription."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông để lại cả một bộ sách thuốc khổng lồ, người đời gọi là ông tổ nghề y nước ta.",
+     "He left a huge set of medical books, and people honour him as a father of Vietnamese medicine."
+    ]
+   ]
+  },
+  {
+   "so": 9,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hôm nay bạn đã ra ngoài vận động chưa?",
+     "Have you been outside to move today?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "ma": "TT-63",
+ "ten_tap": "Hai chữ trên cánh tay",
+ "ten_tap_en": "Two Words on Every Arm",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 14. Ba lần kháng chiến chống quân xâm lược Mông – Nguyên"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Chiến_tranh_Nguyên_Mông_–_Đại_Việt_lần_2",
+  "https://vi.wikipedia.org/wiki/Hội_nghị_Diên_Hồng"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả một đội quân rủ nhau… xăm tay! Mà ai cũng xăm đúng hai chữ.",
+     "A whole army getting tattoos! And every man chose the same two words."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đầu năm 1285, quân Nguyên kéo tới, đông hơn năm mươi vạn. Thượng hoàng Trần Thánh Tông mời các cụ già khắp nước về điện Diên Hồng, hỏi: hoà, hay đánh?",
+     "Early 1285: the Yuan came, over half a million strong. The retired king Tran Thanh Tong invited elders to Dien Hong Hall. Peace or war?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Các bô lão",
+     "Đánh! Đánh! Đánh!",
+     "Fight! Fight! Fight!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn lính thì lấy kim, lấy mực, châm lên cánh tay hai chữ: Sát Thát. Nghĩa là: diệt giặc Mông Cổ!",
+     "The soldiers took needles and ink and pricked two words into their arms: 'Sat That'. Destroy the Mongols!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Trần",
+     "Đau tí thôi! Nhìn vào là hết sợ!",
+     "It only stings! One look and the fear is gone!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giặc thấy hai chữ ấy thì tức điên. Nhưng chỉ vài tháng sau, chính chúng phải tháo chạy!",
+     "The sight drove the enemy mad. But within months they were the ones running!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trước kì thi, nếu được viết hai chữ lên tay, bạn viết gì?",
+     "Before an exam, which two words would you write on your hand?"
+    ]
+   ]
+  }
+ ]
+}

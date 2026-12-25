@@ -1,0 +1,111 @@
+{
+ "ma": "TT-60",
+ "ten_tap": "Hai người phụ nữ và 65 toà thành",
+ "ten_tap_en": "Two Sisters, Sixty-Five Citadels",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 16. Các cuộc khởi nghĩa tiêu biểu giành độc lập trước thế kỉ X"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Hai_Bà_Trưng",
+  "https://vi.wikipedia.org/wiki/Khởi_nghĩa_Hai_Bà_Trưng"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hai chị em cưỡi voi ra trận. Quan giặc sợ quá, cạo râu, bỏ chạy về nước!",
+     "Two sisters rode elephants into battle. The enemy governor shaved his beard and fled home!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mùa xuân năm 40, đất nước nằm dưới ách nhà Hán. Thái thú Tô Định tham lam, tàn bạo.",
+     "Spring, the year 40. The land lay under Han rule, and Governor To Dinh was greedy and cruel."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Trưng Trắc",
+     "Đền nợ nước, trả thù nhà. Đứng lên!",
+     "For our country, for our families: rise up!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ở cửa sông Hát, trống đồng vang lên. Người khắp nơi kéo về, có cả rất nhiều nữ tướng.",
+     "At the mouth of the Hat river bronze drums rolled. People came from everywhere, among them many women generals."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mê Linh, Cổ Loa, Luy Lâu… lần lượt vỡ. Sáu mươi lăm thành về tay nghĩa quân!",
+     "Me Linh, Co Loa, Luy Lau… fell one by one. Sixty-five citadels in rebel hands!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trưng Trắc lên ngôi vua: người phụ nữ đầu tiên làm vua trong sử Việt.",
+     "Trung Trac took the throne: the first woman to rule in Vietnamese history."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nền độc lập ấy chỉ kéo dài gần ba năm. Nhưng nó khiến người sau tin rằng: làm được!",
+     "That independence lasted barely three years. But it made those who followed believe: it can be done!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nữ tướng nào trong sử Việt làm bạn nể nhất?",
+     "Which woman warrior in our history do you admire most?"
+    ]
+   ]
+  }
+ ]
+}

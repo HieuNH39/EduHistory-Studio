@@ -1,0 +1,110 @@
+{
+ "ma": "TT-68",
+ "ten_tap": "Thành phố dưới gót giày",
+ "ten_tap_en": "A City Beneath Their Boots",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 17. Việt Nam kháng chiến chống Mỹ, cứu nước, thống nhất đất nước giai đoạn 1965 – 1975"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Địa_đạo_Củ_Chi"
+ ],
+ "nhac": {
+  "tep": "assets/music/atlas-vietnam.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ngay dưới chân lính Mỹ có cả một thành phố! Mà họ… không hề biết.",
+     "Right under the American soldiers' feet lies a whole town! And they have no idea."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ở Củ Chi, người ta đào hơn hai trăm cây số đường hầm, chỉ bằng cuốc và ki xúc đất.",
+     "At Cu Chi, people dug over two hundred kilometres of tunnels with just hoes and baskets."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ba tầng: tầng trên để đánh, tầng dưới có phòng họp, trạm xá, bếp, giếng nước.",
+     "Three levels: fighting on top, and below, meeting rooms, a clinic, kitchens and wells."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lính Mỹ",
+     "Cửa hầm bé tí thế này… ai chui lọt?",
+     "This hole is tiny… who could fit in there?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một người Việt nhỏ nhắn thì… lọt! Còn lỗ thông hơi, họ giấu trong ụ mối.",
+     "A slim Vietnamese could! And the air holes were hidden in termite mounds."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Địch thả chó săn? Du kích để xà phòng Mỹ ở cửa hầm. Chó ngửi thấy mùi quen, quay đi!",
+     "Tracker dogs? The guerrillas left American soap at the entrances. The dogs smelled something familiar and turned away!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ngày nay, ai tới Củ Chi cũng được chui thử.",
+     "Today every visitor to Cu Chi can try crawling through."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn ngày ấy thì…",
+     "How many days could you live underground?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "ma": "TT-51",
+ "ten_tap": "Tờ tiền giấy đầu tiên của nước ta",
+ "ten_tap_en": "Vietnam's First Paper Money",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 15. Nước Đại Ngu thời Hồ (1400 – 1407)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Hồ_Quý_Ly",
+  "https://vi.wikipedia.org/wiki/Thông_bảo_hội_sao"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đang tiêu tiền đồng, bỗng vua bảo: đổi hết lấy… giấy!",
+     "People were spending copper coins when the court said: swap them all for… paper!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1396, Hồ Quý Ly cho in tờ tiền giấy đầu tiên của nước ta.",
+     "In 1396 Ho Quy Ly had our country's very first paper money printed."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mệnh giá nhỏ thì vẽ rong biển, sóng nước. To hơn thì có rùa, lân, phượng. Oách nhất là tờ một quan: con rồng!",
+     "Small notes showed seaweed and waves. Bigger ones, a turtle, a unicorn, a phoenix. The grandest had a dragon!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bà bán hàng",
+     "Tờ giấy này mà mua được cả thúng gạo á?",
+     "This bit of paper buys a whole basket of rice?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tiền đồng thì phải nộp cho triều đình, ai giấu sẽ bị phạt nặng. Làm tiền giả thì… mất đầu!",
+     "Coins had to be handed in; hide them and be punished. Forge a note and… lose your head!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Triều đình được đồng để đúc súng, đúc vũ khí. Nhưng dân thì không tin giấy.",
+     "The court got copper for guns and weapons. But people did not trust paper."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mười năm sau, nhà Hồ mất, tiền giấy cũng mất luôn.",
+     "About ten years later the Ho fell, and the paper money vanished with it."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hoá ra, tiền sống được là nhờ niềm tin. Bạn có dám cầm tờ tiền ấy không?",
+     "It turns out money lives on trust. Would you have dared take that note?"
+    ]
+   ]
+  }
+ ]
+}
