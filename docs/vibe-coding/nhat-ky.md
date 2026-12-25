@@ -202,3 +202,20 @@ và 11 tiếng giao diện (tích theo nốt ngũ cung cho trục thời gian, b
 | 33 | Bỏ ô thống kê “359 video đã hoàn thành / tập có câu hỏi ôn tập / tập trong kế hoạch”, đoạn mô tả dưới “Chuyện sử mở rộng” và chữ “(bộ sách dùng chung)” | Chữ “(bộ sách dùng chung)” không chỉ nằm trong mã web mà có sẵn trong trường nguồn của cả 359 kịch bản | Lọc bỏ cụm này khi sinh trang web, giữ nguyên dữ liệu kịch bản; chụp màn hình trang chủ và trang tập để kiểm tra trước khi đăng |
 | 34 | Thay 34 thẻ thay ảnh (23 thẻ “xem hình trong SGK”, 11 thẻ chữ) bằng hình tự vẽ: 28 tranh minh hoạ do Gemini vẽ, 6 hình vẽ bằng mã | (1) Ảnh Gemini đầu tiên trông như ảnh chụp thật, dễ bị hiểu là tư liệu; (2) lệnh “lấy tệp tải về mới nhất” đổi tên nhầm một tệp Gemini cũ từ ngày 14/11 vì ảnh mới chưa tải xong; (3) sau khoảng 16 ảnh, nút tải bản gốc của Gemini không còn phản hồi; (4) lời đọc hai cảnh ASEAN nói “Đây là ảnh tư liệu…”, không còn khớp hình | (1) Yêu cầu phong cách tranh màu nước rõ là tranh vẽ, in dòng “Tranh minh hoạ do AI (Gemini) vẽ – không phải ảnh tư liệu” trên hình; (2) trả lại tên cũ ngay, viết lại lệnh chỉ nhận đúng 1 tệp tạo trong 3 phút gần nhất, sai thì dừng; (3) lấy bản xem trước 1024 px qua canvas của trang; (4) sửa 2 câu lời đọc theo đúng câu chữ SGK rồi dựng lại tập. Không vẽ AI chân dung lãnh tụ, người có danh tính, tượng thờ: tượng Quan Âm, báo Le Paria, ASEAN, bia lời thề Vị Xuyên vẽ bằng mã; 5 cảnh chân dung và Di chúc giữ thẻ chữ |
 | 35 | Kiểm tra âm lượng 359 video | 3 tập (L6-B16-02, L6-B18-01, L9-B21-04) có đỉnh thật vượt −1 dBTP dù khâu chuẩn âm lượng đặt −2 dBTP: mã hoá AAC làm đỉnh nhô lên | Thêm bộ giới hạn đỉnh chỉ cho phần tiếng, giữ nguyên hình; đo lại: đỉnh ≤ −2,7 dBTP, độ to −14,4 đến −14,8 LUFS |
+
+## Phiên 9 – 24 và 25/12/2026: Loạt “phim giấy cắt 3D” cho Chuyện sử mở rộng
+
+**Yêu cầu:** GVHD yêu cầu trực tiếp trợ lí AI (Claude) tự dựng một quy trình video hoàn toàn bằng mã, không dùng công cụ tạo ảnh/video nào khác, không dùng hai nhân vật dẫn chuyện cũ, mỗi chuyện tối đa 1 phút, có thuyết minh và lời thoại nhân vật.
+
+**Ghi rõ vai trò:** kịch bản, mã dựng hình và video của loạt này do trợ lí AI làm theo yêu cầu của GVHD, không phải phần việc học sinh tự làm. Khi thuyết trình cần nói đúng như vậy; học sinh muốn nhận phần nào thì tự chạy lại, sửa và ghi nhật kí phần đó.
+
+Quy trình (`san_khau/`): `kich_ban.py` (lời kể, nguồn, chỗ cắt cảnh) → `lap_lich.py` (giọng đọc VieNeu, đo mốc từng từ) → `quay.mjs` (nhân vật giấy cắt trong sân khấu 3D, vẽ từng khung hình) → `ghep.py` (giọng, tiếng động, nhạc) → `dang_web.py` (đăng web).
+
+| # | AI làm | Lỗi / vấn đề phát hiện khi kiểm tra | Cách xử lý |
+| --- | --- | --- | --- |
+| 36 | Bản thử đầu tiên vẽ tranh phẳng 2D | GVHD yêu cầu bỏ, làm một quy trình hoàn toàn mới và cuốn hút người xem hơn | Bỏ hẳn, thiết kế lại: nhân vật giấy cắt đứng trong sân khấu 3D có ánh sáng, đổ bóng, xoá phông; cắt cảnh 1–3 giây, phụ đề nảy theo từng từ |
+| 37 | Dựng khung hình 3D trên máy không có cạc đồ hoạ | Mỗi khung mất 3 giây, một video 30 giây phải chạy gần 45 phút | Thay vật liệu, tự viết phần đổ bóng nhẹ hơn, dựng ở 5/6 cỡ rồi phóng lên có làm nét: còn khoảng 0,6 giây mỗi khung |
+| 38 | Đăng tập đầu tiên (TT-14) lên web | Lệnh tạo trang sinh lại khoảng 410 ảnh bìa cũ thành ảnh chung chung vì máy dựng không còn ảnh nguồn | Dừng trước khi trang công khai bị đổi, khôi phục ảnh bìa từ bản lưu; thêm khoá an toàn: quá 60 tệp thay đổi thì tự dừng |
+| 39 | Vẽ nhân vật nữ tóc dài (Ỷ Lan, công chúa mang trứng tằm) | Lọn tóc trước cổ trông như bộ râu | Tách tóc thành hai lọn hai bên mặt, vẽ thử lại rồi mới dựng |
+| 40 | Vẽ lính nước Úc 1932, lính I-ta-li-a 1325 | Dùng lại mũ có sẵn nên sai thời đại (mũ kê-pi, mũ sắt có chóp nhọn kiểu Phổ) | Vẽ thêm mũ vành rộng và mũ trụ sắt trung cổ, thay vào các cảnh |
+| 41 | Viết lời cho các chuyện lưu truyền | Nhiều chuyện nổi tiếng trên mạng không đúng sử: “đánh nhau vì cái xô”, mẹo cho lính gác ruộng khoai | Tra nguồn từng chuyện, ghi đường dẫn vào kịch bản; trong video nói rõ đâu là giai thoại, đâu là sự thật |
