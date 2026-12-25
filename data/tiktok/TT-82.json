@@ -1,0 +1,99 @@
+{
+ "ma": "TT-82",
+ "ten_tap": "Vụ án 5 300 năm tuổi (phần 1)",
+ "ten_tap_en": "A 5,300-Year-Old Case (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 5. Xã hội nguyên thuỷ"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Ötzi"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giữa núi tuyết, hai người leo núi bỗng thấy… một xác người!",
+     "High on a snowy mountain, two hikers suddenly find… a body!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1991, trên dãy An-pơ. Cảnh sát tưởng đó là một nhà leo núi mới gặp nạn.",
+     "1991, in the Alps. The police think it's a climber who died recently."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng khoan… sao ông ấy đi giày nhồi cỏ khô, bên cạnh lại có rìu đồng?",
+     "But wait… why are his shoes stuffed with hay, and why is there a copper axe?"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Nhà khoa học",
+     "Trời ơi! Ông này… hơn năm nghìn tuổi!",
+     "Good heavens! This man is… over five thousand years old!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người ta gọi ông là Ốt-di. Băng giữ nguyên cả làn da, cả bữa ăn cuối: thịt dê núi và lúa mì.",
+     "They named him Ötzi. The ice had preserved his skin and even his last meal: mountain goat and wheat."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Suốt mười năm, ai cũng nghĩ ông chết cóng.",
+     "For ten years everyone thought he had frozen to death."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cho tới khi bác sĩ xem lại phim X-quang, và thấy trong vai trái có… một vệt lạ.",
+     "Until doctors looked again at an X-ray and saw, in his left shoulder… a strange mark."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "ma": "TT-76",
+ "ten_tap": "Mẩu nhựa đen trên sàn (phần 1)",
+ "ten_tap_en": "The Black Bit of Plastic (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 21. Cách mạng khoa học – kĩ thuật và xu thế toàn cầu hoá"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Apollo_11"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhiên liệu chỉ còn chưa đầy một phút. Mà họ vẫn chưa đáp được xuống Mặt Trăng!",
+     "Less than a minute of fuel left, and they still haven't landed on the Moon!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng Bảy năm 1969, tàu A-pô-lô 11. Máy tính kêu báo lỗi liên tục.",
+     "July 1969, Apollo 11. The computer keeps flashing alarms."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chỗ định đáp toàn đá tảng! Am-xtơ-rông đành tự tay lái đi chỗ khác.",
+     "The landing spot is full of boulders! Armstrong has to fly on by hand."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Mặt đất",
+     "Sáu mươi giây… Ba mươi giây…",
+     "Sixty seconds… Thirty seconds…"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Và… chạm đất! Cả thế giới vỡ oà.",
+     "And… touchdown! The whole world erupts."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Họ đi bộ, cắm cờ, nhặt đá, rồi chui vào khoang, chuẩn bị về nhà.",
+     "They walk, plant a flag, collect rocks, then climb back in to go home."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bỗng một người nhìn xuống sàn. Ở đó có một mẩu nhựa đen… gãy rời.",
+     "Then one of them looks at the floor. There lies a bit of black plastic… snapped off."
+    ]
+   ]
+  }
+ ]
+}

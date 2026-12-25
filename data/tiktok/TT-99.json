@@ -1,0 +1,110 @@
+{
+ "ma": "TT-99",
+ "ten_tap": "Người làm vàng mất giá",
+ "ten_tap_en": "The Man Who Broke the Price of Gold",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Chủ đề chung 1. Các cuộc đại phát kiến địa lí"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Mansa_Musa"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông này giàu tới mức đi xa một chuyến, làm vàng mất giá suốt hơn mười năm!",
+     "This man was so rich that one trip made gold lose its value for more than ten years!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông là Man-xa Mu-xa, vua xứ Ma-li ở Tây Phi, thế kỉ mười bốn.",
+     "He was Mansa Musa, king of Mali in West Africa, in the fourteenth century."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1324, ông băng qua sa mạc Xa-ha-ra. Sử cũ kể đoàn đi tới sáu vạn người, lạc đà chở toàn vàng!",
+     "In 1324 he crossed the Sahara. Old accounts speak of sixty thousand people and camels loaded with gold!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tới Cai-rô, gặp ai ông cũng tặng. Tặng, tặng, tặng…",
+     "In Cairo he gave gold to everyone he met. Gave, and gave, and gave…"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Thương nhân",
+     "Khoan! Ai cũng có vàng, thì vàng… còn quý gì nữa!",
+     "Wait! If everyone has gold, then gold… isn't precious any more!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đúng thế. Giá vàng ở Cai-rô rớt thảm.",
+     "Exactly. The price of gold in Cairo collapsed."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tiếng đồn bay tới tận châu Âu. Người ta vẽ ông lên bản đồ, tay cầm thỏi vàng. Và nhiều người bắt đầu mơ đi tìm xứ sở vàng…",
+     "Rumour flew to Europe. Mapmakers drew him holding a gold nugget. And many began to dream of finding the land of gold…"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giàu như ông, bạn sẽ tặng ai đầu tiên?",
+     "If you were that rich, who would you give to first?"
+    ]
+   ]
+  }
+ ]
+}

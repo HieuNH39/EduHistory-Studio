@@ -23,12 +23,12 @@ def bia(ma, tep): ch("ffmpeg", "-y", "-v", "error", "-ss", "0.6", "-i", tep, "-f
 def xuat(ma):
     """Một lượt duy nhất: hình + tiếng + logo + tiêu đề + đoạn hé tập sau → bản 1080p và bản 720p cho web."""
     D = f"{ROOT}/renders/san_khau/{ma}"; p, L = ghep.am(ma); td, H = tieu_de.the(ma); y = tieu_de.CAO.get(int(ma[3:]), 440) - H // 2; het = next((x["b"] for x in L["tu"] if x["b"] > 2.3), 2.6); t1 = round(min(max(het, 2.4), 2.85), 2); s = nhu.sau(ma)
-    dai = round(L["dai"] if L.get("vong") else min(L["dai"], L["tu"][-1]["b"] + (.42 if s else .75)), 2); vao = ["-i", f"{D}/hinh.mp4", "-i", p, "-i", ghep.LOGO, "-loop", "1", "-framerate", "24", "-t", "3.4", "-i", td]
+    dai = round(L["dai"] if L.get("vong") else min(L["dai"], L["tu"][-1]["b"] + (.42 if s else L.get("duoi", .75))), 2); vao = ["-i", f"{D}/hinh.mp4", "-i", p, "-i", ghep.LOGO, "-loop", "1", "-framerate", "24", "-t", "3.4", "-i", td]
     fc = f"[0:v]trim=0:{dai},setpts=PTS-STARTPTS[g0];[3:v]format=rgba,scale=w='2*trunc(540*(1+.17*exp(-t*10)))':h=-2:flags=bilinear:eval=frame[t];[g0][t]overlay=x='(W-w)/2':y='{y + H / 2}-h/2+5*sin(t*7)-if(gt(t,{t1}),pow((t-{t1})/.28,2)*{y + H + 60},0)':enable='lt(t,{t1 + .3:.2f})':eof_action=pass:format=auto[g];[1:a]atrim=0:{dai},{do_am(p)}{'' if L.get('vong') else f',afade=t=out:st={dai - .16:.2f}:d=0.16'}[b];"
     if s: h2, p2, d2 = quay_nhu(s); vao += ["-i", h2, "-i", p2]; fc += f"[4:v]setpts=PTS-STARTPTS[g2];[5:a]{do_am(p2)}[b2];[g][b][g2][b2]concat=n=2:v=1:a=1[h][m];"; dai = round(dai + d2, 2)
     else: fc += "[g]null[h];[b]anull[m];"
     fc += f"[2:v]scale=312:-1:flags=lanczos,format=rgba,colorchannelmixer=aa=.94[l];[h][l]overlay=38:108:format=auto,split[v][w];[w]{WEB}[v2];[m]asplit[a][a2]"
-    ch("ffmpeg", "-y", "-v", "error", *vao, "-filter_complex", fc, *RA2(ma, f"{D}/{ma}.mp4", [*MAU, "-t", str(dai), "-metadata", f"title={L['ten']} – EduHistory Studio", "-movflags", "+faststart"], dai)); bia(ma, f"{D}/{ma}.mp4")
+    ch("ffmpeg", "-y", "-v", "error", *vao, "-filter_complex", fc, *RA2(ma, f"{D}/{ma}.mp4", [*MAU, "-t", str(dai), "-metadata", f"title={L['ten']} – {L.get('hieu', 'EduHistory Studio')}", "-movflags", "+faststart"], dai)); bia(ma, f"{D}/{ma}.mp4")
 def tieng_dap(p):
     """Tiếng đập + vút của cú mở đầu, trộn thêm vào các tập đợt 1."""
     import numpy as np, soundfile as sf

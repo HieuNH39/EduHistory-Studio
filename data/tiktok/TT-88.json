@@ -1,0 +1,111 @@
+{
+ "ma": "TT-88",
+ "ten_tap": "Chiếc lẫy nỏ bị đánh tráo (phần 1)",
+ "ten_tap_en": "The Stolen Trigger (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 14. Nhà nước Văn Lang, Âu Lạc"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Mỵ_Châu",
+  "https://vi.wikipedia.org/wiki/An_Dương_Vương"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Truyền thuyết Mỵ Châu – Trọng Thuỷ.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả một đất nước rơi vào tay giặc, chỉ vì… chàng rể!",
+     "A whole country fell to the enemy, all because of… a son-in-law!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Truyền thuyết kể, vua An Dương Vương có chiếc nỏ thần. Một phát bắn ra hàng nghìn mũi tên!",
+     "Legend says King An Duong had a magic crossbow. One shot loosed thousands of arrows!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Triệu Đà đánh mãi không được, bèn… xin cưới công chúa Mỵ Châu cho con trai mình.",
+     "Trieu Da could not win, so he asked for Princess My Chau's hand… for his own son."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Trọng Thuỷ",
+     "Nàng cho ta xem nỏ thần một chút nhé?",
+     "Will you let me see the magic crossbow, just for a moment?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nàng tin chồng, lấy cho xem. Đêm ấy, hắn lẳng lặng… tráo mất lẫy nỏ!",
+     "She trusted her husband and showed him. That night, silently, he… swapped the trigger!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Rồi hắn xin về thăm cha. Nàng dặn:",
+     "Then he asked leave to visit his father. She told him:"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Mỵ Châu",
+     "Thiếp có áo lông ngỗng. Lạc nhau, cứ theo dấu lông mà tìm!",
+     "I have a cloak of goose feathers. If we are parted, follow the feathers!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ít lâu sau, giặc kéo tới chân thành. Vua cười, ung dung đánh cờ, rồi mới giương nỏ lên…",
+     "Before long the enemy reached the walls. The king laughed, finished his game of chess and only then raised the crossbow…"
+    ]
+   ]
+  }
+ ]
+}

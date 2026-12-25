@@ -19,8 +19,8 @@ def the(ma):
     for x, y, g in ((A, 16, 2.2), (B, A.height + 2, -1.8)):
         r = x.rotate(g, Image.BICUBIC, expand=True); im.alpha_composite(r, ((W - r.width) // 2, y + (x.height - r.height) // 2 + 10))
     bong = Image.new("RGBA", im.size, (0, 0, 0, 0)); bong.putalpha(im.getchannel("A").point(lambda v: v * 115 // 255)); bong = bong.filter(ImageFilter.GaussianBlur(9)); ra = Image.new("RGBA", (W, H)); ra.alpha_composite(bong, (0, 10)); ra.alpha_composite(im)
-    if (ph := kich_ban.C.get(ma, {}).get("phan")):   # chuyện hai phần: nhãn nhỏ phía trên tiêu đề
-        n = dai_chu(f"PHẦN {ph}", "#e3213a", "#ffffff", 420); n = n.resize((int(n.width * .62), int(n.height * .62)), Image.LANCZOS); q = Image.new("RGBA", (W, H + n.height + 2)); q.alpha_composite(ra, (0, n.height + 2)); q.alpha_composite(n, ((W - n.width) // 2, 8)); ra, H = q, H + n.height + 2
+    if (ph := kich_ban.C.get(ma, {}).get("siri") or (f"PHẦN {x}" if (x := kich_ban.C.get(ma, {}).get("phan")) else None)):   # chuyện hai phần: nhãn nhỏ phía trên tiêu đề
+        n = dai_chu(ph, kich_ban.C[ma].get("mausiri", "#e3213a"), "#ffffff", 420 if "siri" not in kich_ban.C[ma] else 900); n = n.resize((int(n.width * .62), int(n.height * .62)), Image.LANCZOS); q = Image.new("RGBA", (W, H + n.height + 2)); q.alpha_composite(ra, (0, n.height + 2)); q.alpha_composite(n, (min(W - n.width - 8, max((W - n.width) // 2, 385 - (1080 - W) // 2 if 'siri' in kich_ban.C[ma] else 0)), 8)); ra, H = q, H + n.height + 2
     p = f"{RA}/{ma}/tieude.png"; os.makedirs(os.path.dirname(p), exist_ok=True); ra.save(p); return p, H
 def lam(ma):
     p, H = the(ma); L = json.load(open(f"{RA}/{ma}/lich.json")); y = CAO.get(int(ma[3:]), 440) - H // 2; ra = f"{RA}/{ma}/{ma}.tieude.mp4"; het = next((x["b"] for x in L["tu"] if x["b"] > 1.75), 2.0); t1 = round(min(max(het, 1.9), 2.4), 2)

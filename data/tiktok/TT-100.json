@@ -1,0 +1,110 @@
+{
+ "ma": "TT-100",
+ "ten_tap": "Câu chuyện thứ một trăm",
+ "ten_tap_en": "The Hundredth Story",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 1. Lịch sử và cuộc sống"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Lịch_sử"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đây là câu chuyện thứ một trăm. Nhân vật chính là người… bạn biết rất rõ.",
+     "This is story number one hundred. The hero is someone… you know very well."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chín mươi chín chuyện trước có vua, có tướng, có cả bồ câu, voi, và một chú gấu.",
+     "The first ninety-nine had kings and generals, even a pigeon, an elephant and a bear."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng khi còn sống, chẳng ai biết mình sẽ được kể lại.",
+     "Yet while they lived, none of them knew their story would be told."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Anh nuôi chỉ muốn nấu cơm không khói. Cậu bé chỉ bóp nát một quả cam.",
+     "The cook only wanted a kitchen without smoke. The boy only crushed an orange."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn bạn, hôm nay cũng đang để lại dấu vết: một tấm ảnh, một dòng chữ, một việc tốt.",
+     "And you too leave traces today: a photo, a line of writing, a good deed."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một trăm năm sau, có người mở ra xem, và hỏi: người này… là ai?",
+     "A hundred years from now someone will open them and ask: who… was this?"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhân vật thứ một trăm… là bạn đó!",
+     "The hundredth hero… is you!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn muốn họ kể chuyện gì về mình?",
+     "What story do you want them to tell about you?"
+    ]
+   ]
+  }
+ ]
+}

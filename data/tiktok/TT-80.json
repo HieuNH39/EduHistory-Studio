@@ -1,0 +1,100 @@
+{
+ "ma": "TT-80",
+ "ten_tap": "Đường hầm dưới chân địch (phần 1)",
+ "ten_tap_en": "The Tunnel Beneath the Enemy (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://special.nhandan.vn/chiem-thanh-cong-doi-a1/index.html",
+  "https://nhandan.vn/anh-hung-nao-duoi-day-diem-hoa-khoi-boc-pha-gan-1-tan-thuoc-no-danh-vao-doi-a1-post807700.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Suốt mười lăm đêm, họ đào một đường hầm ngay dưới chân quân địch!",
+     "For fifteen nights they dug a tunnel right beneath the enemy's feet!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Điện Biên Phủ, năm 1954. Đồi A1 là chốt chặn quan trọng nhất. Đánh mãi vẫn chưa chiếm được.",
+     "Dien Bien Phu, 1954. Hill A1 is the key position, and attack after attack has failed."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Dưới hầm tối om, ngạt thở, đèn cũng tắt. Đất đào ra phải đựng trong túi vải dù, kéo đi giấu.",
+     "It was pitch dark and airless; even lamps went out. The soil was dragged away in bags sewn from parachute cloth."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trên đầu, địch vẫn đi lại. Chỉ một tiếng động mạnh là lộ hết.",
+     "Overhead the enemy walked about. One loud noise and all was lost."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bốn mươi chín mét! Cuối hầm, họ xếp vào… gần một tấn thuốc nổ.",
+     "Forty-nine metres! At the far end they stacked… nearly a ton of explosives."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Chỉ huy",
+     "Thử điểm hoả bằng điện!",
+     "Test the electric firing!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nối dây. Quay máy… Không nổ!",
+     "Wires connected. Crank the generator… Nothing!"
+    ]
+   ]
+  }
+ ]
+}

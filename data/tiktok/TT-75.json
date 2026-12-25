@@ -1,0 +1,100 @@
+{
+ "ma": "TT-75",
+ "ten_tap": "Lời nguyền của vua Tút (phần 2)",
+ "ten_tap_en": "King Tut's Curse (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 7. Ai Cập và Lưỡng Hà cổ đại"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Tutankhamun",
+  "https://en.wikipedia.org/wiki/Curse_of_the_pharaohs"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Ca-tơ",
+     "Có! Những thứ… tuyệt vời!",
+     "Yes! Wonderful things!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ngọn nến vừa lọt vào, vàng loé lên khắp nơi. Hơn năm nghìn món đồ!",
+     "As the candle went in, gold flashed everywhere. More than five thousand objects!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Xe ngựa, ngai vàng, trò chơi, có cả… bánh mì. Phải gần mười năm mới dọn xong.",
+     "Chariots, a throne, board games, even… bread. It took nearly ten years to clear."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trong cùng là chiếc quan tài bằng vàng ròng, nặng hơn một tạ.",
+     "Innermost of all was a coffin of solid gold weighing over a hundred kilos."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng vài tháng sau, người tài trợ qua đời. Báo chí la lên: lời nguyền pha-ra-ông!",
+     "But months later the sponsor died. The papers screamed: the pharaoh's curse!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sự thật là… muỗi đốt, rồi nhiễm trùng. Còn Ca-tơ, chính người mở lăng, sống thêm mười sáu năm!",
+     "The truth? A mosquito bite that got infected. Carter himself, who opened the tomb, lived sixteen more years!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Là bạn, bạn có dám ghé mắt vào cái lỗ ấy không?",
+     "Would you have dared to look through that hole?"
+    ]
+   ]
+  }
+ ]
+}

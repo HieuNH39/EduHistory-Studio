@@ -1,0 +1,111 @@
+{
+ "ma": "TT-81",
+ "ten_tap": "Người giật kíp nổ (phần 2)",
+ "ten_tap_en": "The Man Who Pulled the Fuse (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 15. Việt Nam kháng chiến chống thực dân Pháp xâm lược giai đoạn 1951 – 1954"
+ },
+ "nguon_mo_rong": [
+  "https://nhandan.vn/anh-hung-nao-duoi-day-diem-hoa-khoi-boc-pha-gan-1-tan-thuoc-no-danh-vao-doi-a1-post807700.html",
+  "https://www.vietnamplus.vn/ngay-6-5-1954-moi-dieu-kien-deu-da-day-du-de-chuyen-sang-tong-cong-kich-post943813.vnp"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gần một tấn thuốc nổ, mà phải có người chui vào, giật bằng tay!",
+     "Nearly a ton of explosives, and someone has to crawl in and set it off by hand!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Anh Bạch",
+     "Để tôi!",
+     "Let me do it!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Anh là tiểu đội trưởng Nguyễn Văn Bạch. Đêm mồng sáu tháng Năm, anh bò vào đường hầm tối đen.",
+     "He was squad leader Nguyen Van Bach. On the night of the sixth of May he crept into the dark tunnel."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ngoài này, cả mặt trận nằm sát chiến hào, nín thở. Hai mươi giờ ba mươi…",
+     "Outside, the whole front pressed flat in the trenches and held its breath. Half past eight…"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ùm! Một tiếng nổ trầm. Cả quả đồi rung lên.",
+     "Boom! A deep, heavy blast. The whole hill shook."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó chính là hiệu lệnh tổng công kích! Bộ đội từ khắp chiến hào ào lên.",
+     "It was the signal for the general assault! Soldiers surged from every trench."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Rạng sáng, ta chiếm được đồi A1. Chiều hôm ấy, cờ Quyết chiến quyết thắng tung bay!",
+     "By dawn Hill A1 was taken. That afternoon the flag 'Determined to Fight, Determined to Win' was flying!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cái hố khổng lồ ấy nay vẫn còn trên đồi. Bạn tới đó chưa?",
+     "The huge crater is still there on the hill. Have you been?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "ma": "TT-83",
+ "ten_tap": "Ai đã bắn Ốt-di? (phần 2)",
+ "ten_tap_en": "Who Shot Ötzi? (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 6",
+  "bai": "Bài 5. Xã hội nguyên thuỷ"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Ötzi"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trong vai ông là… một mũi tên đá! Ông bị bắn từ sau lưng!",
+     "In his shoulder was… a stone arrowhead! He was shot from behind!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vụ án hơn năm nghìn năm, giờ mới lộ.",
+     "A case more than five thousand years old, only now revealed."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Manh mối một: tay ông có vết cắt sâu, từ mấy ngày trước. Ông vừa đánh nhau với ai đó.",
+     "Clue one: a deep cut on his hand, days old. He had just been in a fight."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Manh mối hai: ông vừa ăn rất no. Chắc ông tưởng mình đã trốn thoát.",
+     "Clue two: he had just eaten his fill. He must have thought he had escaped."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Manh mối ba: chiếc rìu đồng quý giá… vẫn còn nguyên! Kẻ bắn không hề cướp của.",
+     "Clue three: his precious copper axe… was still there! The killer stole nothing."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thù riêng? Tranh đất? Tranh quyền? Không ai biết.",
+     "A grudge? Land? Power? Nobody knows."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng nhờ ông, ta biết người thời đồ đồng ăn gì, mặc gì, và xăm mình ra sao: sáu mươi mốt hình xăm!",
+     "But thanks to him we know what people of the Copper Age ate and wore, and how they tattooed: sixty-one tattoos!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thám tử ơi, theo bạn, ai là thủ phạm?",
+     "Detective, who do you think did it?"
+    ]
+   ]
+  }
+ ]
+}

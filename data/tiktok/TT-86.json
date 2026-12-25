@@ -1,0 +1,100 @@
+{
+ "ma": "TT-86",
+ "ten_tap": "Sát thủ vô hình (phần 1)",
+ "ten_tap_en": "The Invisible Killer (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 3. Cách mạng công nghiệp (nửa sau thế kỉ XVIII – giữa thế kỉ XIX)"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak",
+  "https://en.wikipedia.org/wiki/John_Snow"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chỉ trong mười ngày, một khu phố mất năm trăm người. Mà hung thủ thì… vô hình.",
+     "In just ten days one neighbourhood lost five hundred people. And the killer was… invisible."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Luân Đôn, năm 1854, thời cách mạng công nghiệp. Đó là bệnh tả.",
+     "London, 1854, the age of the Industrial Revolution. It was cholera."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Quan chức",
+     "Tại khí xấu đấy! Mùi hôi sinh ra bệnh!",
+     "It's the bad air! Foul smells cause disease!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bác sĩ Giôn Xnâu không tin. Ông gõ cửa từng nhà, mỗi người mất là một chấm đen trên bản đồ.",
+     "Doctor John Snow didn't believe it. He knocked on every door and marked each death as a black dot on a map."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Các chấm đen dồn hết về… một cái máy bơm nước!",
+     "The black dots all crowded around… one water pump!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng có hai chỗ vô lí. Xưởng bia ngay sát máy bơm thì… không ai bệnh.",
+     "But two things made no sense. At the brewery right beside the pump… nobody was ill."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn một bà cụ sống rất xa, chưa hề tới phố này, lại mắc bệnh.",
+     "And an old lady living far away, who never came to this street, had caught it."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "ma": "TT-78",
+ "ten_tap": "Bức tường trống ở Lu-vrơ (phần 1)",
+ "ten_tap_en": "The Empty Wall (Part 1)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "https://en.wikipedia.org/wiki/Mona_Lisa"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bức tranh nổi tiếng nhất thế giới… biến mất! Mà hơn một ngày sau mới có người biết.",
+     "The world's most famous painting… gone! And it took over a day for anyone to notice."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tháng Tám năm 1911, bảo tàng Lu-vrơ, Pa-ri. Trên tường, chỗ nàng Mô-na Li-sa chỉ còn… bốn cái móc.",
+     "August 1911, the Louvre in Paris. Where the Mona Lisa hung there were only four hooks."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bảo vệ",
+     "Chắc người ta mang đi chụp ảnh ấy mà!",
+     "They must have taken her to be photographed!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Không phải! Lục tung cả bảo tàng, chỉ thấy cái khung vứt ở cầu thang.",
+     "They hadn't! After searching the whole museum, all they found was the frame, dumped on a staircase."
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Danh hoạ Pi-cát-xô cũng bị gọi lên hỏi! Còn dân Pa-ri thì xếp hàng dài, chỉ để ngắm… bức tường trống!",
+     "Even Picasso was questioned! And Parisians queued for hours just to look at… an empty wall!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một năm. Hai năm. Không một tin tức.",
+     "One year. Two years. Not a word."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Rồi một nhà buôn tranh ở Ý nhận được… một lá thư.",
+     "Then an art dealer in Italy received… a letter."
+    ]
+   ]
+  }
+ ]
+}

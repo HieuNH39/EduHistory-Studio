@@ -1,0 +1,111 @@
+{
+ "ma": "TT-79",
+ "ten_tap": "Kẻ kí tên Lê-ô-na-đô (phần 2)",
+ "ten_tap_en": "Signed, Leonardo (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 3. Phong trào Văn hoá Phục hưng và Cải cách tôn giáo"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+  "https://en.wikipedia.org/wiki/Mona_Lisa"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Tên trộm",
+     "Tôi đang giữ nàng Mô-na Li-sa. Kí tên: Lê-ô-na-đô!",
+     "I have the Mona Lisa. Signed: Leonardo!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhà buôn tranh tưởng trò đùa, nhưng vẫn hẹn gặp, trong một phòng trọ ở Phlo-ren-xơ.",
+     "The dealer thought it was a joke, but agreed to meet in a hotel room in Florence."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Gã đàn ông kéo ra một cái rương, lôi áo cũ, giày cũ, rồi gỡ… tấm đáy giả!",
+     "The man pulled out a trunk, tossed out old clothes and shoes, then lifted… a false bottom!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nàng ở đó, vẫn mỉm cười, gần như nguyên vẹn!",
+     "There she was, still smiling, almost unharmed!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hoá ra gã từng là thợ làm trong Lu-vrơ. Gã gỡ tranh, giấu dưới áo khoác, rồi… đi thẳng ra cửa!",
+     "It turned out he had once worked at the Louvre. He took her down, hid her under his coat and walked straight out!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Tên trộm",
+     "Tôi chỉ muốn đưa nàng về quê thôi mà!",
+     "I only wanted to take her home!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng chính Lê-ô-na-đô đã mang tranh sang Pháp, từ bốn trăm năm trước rồi! Còn nàng, nhờ vụ trộm, lại nổi tiếng hơn bao giờ hết.",
+     "But Leonardo himself had taken her to France four hundred years earlier! And thanks to the theft she became more famous than ever."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn có chịu xếp hàng để ngắm một bức tường không?",
+     "Would you queue to look at a wall?"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "ma": "TT-97",
+ "ten_tap": "Chiếc đồng hồ chỉ có 10 giờ",
+ "ten_tap_en": "The Clock With Only Ten Hours",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Decimal_time",
+  "https://en.wikipedia.org/wiki/French_Republican_calendar"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đồng hồ này chỉ có… mười giờ! Không, nó không hỏng đâu.",
+     "This clock has only… ten hours! No, it isn't broken."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1793, cách mạng Pháp muốn đổi mới tất cả. Kể cả… thời gian!",
+     "In 1793 the French Revolution wanted to change everything. Even… time!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một ngày có mười giờ. Một giờ một trăm phút. Một phút một trăm giây.",
+     "Ten hours a day. A hundred minutes an hour. A hundred seconds a minute."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Còn một tuần thì… mười ngày!",
+     "And a week had… ten days!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người thợ",
+     "Khoan! Làm chín ngày mới được nghỉ một ngày á?",
+     "Wait! Work nine days for one day off?"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ai cũng than trời. Giờ kiểu mới sống được hơn một năm thì… bị bỏ.",
+     "Everybody groaned. The new hours lasted little more than a year."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng cùng thời ấy có thứ khác sống tới tận bây giờ: mét và ki-lô-gam!",
+     "But something else from that time is still with us: the metre and the kilogram!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nên gặp nó trong bảo tàng, bạn đừng tưởng nó hỏng nhé:",
+     "So if you see one in a museum, don't think it's broken:"
+    ]
+   ]
+  }
+ ]
+}

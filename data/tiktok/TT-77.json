@@ -1,0 +1,99 @@
+{
+ "ma": "TT-77",
+ "ten_tap": "Cây bút dạ trên Mặt Trăng (phần 2)",
+ "ten_tap_en": "The Pen That Saved the Moon Landing (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 9",
+  "bai": "Bài 21. Cách mạng khoa học – kĩ thuật và xu thế toàn cầu hoá"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Apollo_11"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Câu nói của phi hành gia là lời kể minh hoạ.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hai người suýt kẹt lại Mặt Trăng, chỉ vì gãy… một cái nút!",
+     "Two men were nearly stranded on the Moon because of… one broken switch!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đó là nút để nổ máy bay về. Cách nhà gần bốn trăm nghìn cây số, gọi thợ nào đây?",
+     "It's the switch that fires the engine home. Nearly four hundred thousand kilometres away, who do you call?"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Phi hành gia",
+     "Trái Đất nghe rõ không? Chúng tôi… gãy nút rồi.",
+     "Earth, do you copy? We've… broken a switch."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thò ngón tay vào? Có điện! Dùng đồ kim loại? Càng không!",
+     "Poke a finger in? Live current! Use something metal? Even worse!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Rồi một người lục túi áo, rút ra… cây bút dạ! Ấn vào lỗ: tách!",
+     "Then one of them reached into his pocket and pulled out… a felt-tip pen! Pushed it in: click!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Động cơ bùng cháy, họ bay về nhà!",
+     "The engine roared, and they flew home!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trong hộp bút của bạn, thứ gì có thể cứu cả thế giới?",
+     "Which thing in your pencil case could save the world?"
+    ]
+   ]
+  }
+ ]
+}

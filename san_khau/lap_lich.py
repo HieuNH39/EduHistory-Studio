@@ -81,10 +81,11 @@ def moc_tu(wav, tu):
     else: print("  mốc từ ước lượng:", key[:60], flush=True); M = U
     json.dump({"k": key, "m": M}, open(cache, "w"), ensure_ascii=False); return M, D
 
+def doc(ng, chu, tk): f = giong(ng, chu); return (f, *moc_tu(f, [x["w"] for x in tk]))   # loạt 2H thay bằng bản có nhấn nhá, ngắt nghỉ
 def lap(ma, nghi=.3, C=None):
     nhu = C is not None; C = C or kich_ban.C[ma]; t = .3 if nhu else .12; tu, canh, tieng, noi, mieng, wav, hen = [], [0.0], [], [], {}, [], []
     for k, (ng, cau) in enumerate(C["loi"]):
-        chu, tk = tach(cau); f = giong(ng, chu); m, D = moc_tu(f, [x["w"] for x in tk])
+        chu, tk = tach(cau); f, m, D = doc(ng, chu, tk)
         x, _ = sf.read(f, dtype="float32"); e = np.sqrt(np.convolve(x ** 2, np.ones(1600) / 1600, "same")); e = e / (np.percentile(e, 97) + 1e-6); dau = 0.0
         def doan(s0, s1):   # một đoạn giọng [s0, s1) của câu đặt ở t + s0
             wav.append([f, round(t + s0, 4), ng, round(s0, 4), round(s1, 4)]); noi.append([ng, t + s0, t + s1, k]); mieng.setdefault(ng, []).append([round(t + s0, 3), [round(float(min(v, 1)), 2) for v in e[int(s0 * SR):int(s1 * SR):1600]]])

@@ -1,0 +1,100 @@
+{
+ "ma": "TT-91",
+ "ten_tap": "Đôi cánh bay lên lần nữa (phần 2)",
+ "ten_tap_en": "Wings That Rose Again (Part 2)",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 12. Chiến tranh thế giới thứ nhất (1914 – 1918) và Cách mạng tháng Mười Nga năm 1917"
+ },
+ "nguon_mo_rong": [
+  "https://en.wikipedia.org/wiki/Cher_Ami",
+  "https://en.wikipedia.org/wiki/Lost_Battalion_(World_War_I)"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trúng đạn, rơi xuống đất, vậy mà chú… lại bay lên!",
+     "Shot, fallen to the ground, and yet he… flew again!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bốn mươi cây số, trong chưa đầy nửa giờ!",
+     "Forty kilometres in under half an hour!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chú về tới nơi, ngực bị thương, một chân gần gãy. Nhưng ống thư thì… vẫn còn đó!",
+     "He got there with a wounded breast and a leg nearly severed. But the message tube was… still there!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Trong thư viết: pháo đang bắn vào chúng tôi. Xin ngừng ngay!",
+     "The note said: our own guns are firing on us. Please stop at once!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Pháo im bặt. Gần hai trăm người sống sót trở về.",
+     "The guns fell silent. Nearly two hundred men came home alive."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quân y cứu chữa cho chú, đẽo tặng một cái chân gỗ tí hon.",
+     "The medics saved him and carved him a tiny wooden leg."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chú được trao huân chương, như một người lính thật. Bạn muốn gửi chú lời gì?",
+     "He was given a medal like a real soldier. What would you say to him?"
+    ]
+   ]
+  }
+ ]
+}
