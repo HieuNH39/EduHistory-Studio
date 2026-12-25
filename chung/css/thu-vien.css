@@ -169,6 +169,8 @@ a.ten-tap:focus-visible::after { outline: 3px solid var(--cam); outline-offset: 
 .giu-cho, .video-loi { display: grid; place-items: center; text-align: center; }
 .video-loi { position: absolute; inset: 0; background: var(--muc); padding: 20px; }
 .video-loi p { position: relative; max-width: 46ch; margin: 0; color: var(--kem); background: rgba(16, 35, 63, .9); padding: 10px 14px; border-radius: 10px; }
+.video-loi { align-content: center; gap: 12px; }
+.nut-thu-lai { position: relative; min-height: 44px; padding: 8px 22px; border: 0; border-radius: 999px; background: var(--dong-sang); color: var(--muc); font: inherit; font-weight: 700; cursor: pointer; }
 .giu-cho-chu { position: relative; display: grid; gap: 8px; max-width: 44ch; margin: 0; padding: 14px 18px; background: rgba(16, 35, 63, .82); border-radius: 12px; }
 .giu-cho-chu b { font-family: var(--tieu-de); font-weight: 900; font-size: clamp(1.6rem, 4vw, 2.4rem); color: var(--dong-sang); }
 .giu-cho-chu span { color: var(--kem); }
