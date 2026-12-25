@@ -16,3 +16,7 @@ assets/episodes/*/canh-*.mp4
 # Hồ sơ dự thi (có tên học sinh) – chỉ giữ trên máy, không đưa lên kho công khai
 docs/ho-so/
 data/demo/*.wav
+
+# Loạt 2H của Học Sử Hữu Hiệu (chưa công bố)
+san_khau/chuyen/s[0-9]*.js
+san_khau/chuyen/_2h.js
