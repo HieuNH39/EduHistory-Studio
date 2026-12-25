@@ -1,0 +1,111 @@
+{
+ "ma": "TT-49",
+ "ten_tap": "Ông vua xuống ruộng đi cày",
+ "ten_tap_en": "The King Who Took the Plough",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 10. Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Lê_Hoàn",
+  "https://vi.wikipedia.org/wiki/Lễ_Tịch_điền"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại của vua là lời kể minh hoạ, không phải trích sử.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bác nông dân",
+     "Ơ… ông kia mặc áo vua mà… đi cày?",
+     "Hey… that man's in royal robes and he's… ploughing?"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đúng là vua thật! Mùa xuân năm 987, vua Lê Hoàn xuống ruộng ở núi Đọi, Hà Nam.",
+     "It really was the king! In spring 987, King Le Hoan stepped into a field at Mount Doi, Ha Nam."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vị tướng từng đánh tan quân Tống, giờ xắn quần, tay cầm cày, đi sau con trâu.",
+     "The general who had crushed the Song army now rolled up his trousers and followed a buffalo."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bỗng lưỡi cày chạm phải cái gì: cạch! Bới lên… một hũ vàng!",
+     "Suddenly the plough hit something: clunk! He dug it up… a jar of gold!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lần sau cày ở chỗ khác, lại được… hũ bạc! Ruộng ấy được đặt tên là ruộng Kim Ngân, ruộng vàng bạc.",
+     "Next time, in another field, a jar of silver! So people named them the Gold and Silver fields."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Lê",
+     "Vàng này quý, nhưng hạt lúa còn quý hơn!",
+     "This gold is precious, but rice is worth even more!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lễ ấy gọi là Tịch điền: vua cày để khuyên dân chăm việc đồng áng. Ngày nay, đầu xuân, Hà Nam vẫn mở hội cày ruộng.",
+     "It was the Tich dien rite: the king ploughed to encourage farming. Ha Nam still holds the festival each spring."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn đã bao giờ thử cầm cày chưa?",
+     "Have you ever tried a plough?"
+    ]
+   ]
+  }
+ ]
+}

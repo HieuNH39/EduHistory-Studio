@@ -52,7 +52,8 @@ def whisper():
 def _ch(s): return re.sub(r"[^\w]", "", unicodedata.normalize("NFC", s).lower())
 def deu(tu, D):
     """Mốc ước theo độ dài chữ (dấu câu nghỉ lâu hơn) – để soi bản nhận dạng có trôi không."""
-    c = [len(_ch(x)) + 1.5 + (3 if x[-1] in ".,!?…:" else 0) for x in tu]; S = sum(c); a = .02; M = []
+    dt = lambda s: len(s) - (d := sum(q.isdigit() for q in s)) + {0: 0, 1: 3, 2: 7, 3: 11}.get(d, 16)   # số viết bằng chữ số đọc dài hơn nhiều so với số kí tự
+    c = [dt(_ch(x)) + 1.5 + (3 if x[-1] in ".,!?…:" else 0) for x in tu]; S = sum(c); a = .02; M = []
     for x in c: e = a + (D - .04) * x / S; M.append([a, e - .02]); a = e
     return M
 def moc_tu(wav, tu):

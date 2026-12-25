@@ -1,0 +1,110 @@
+{
+ "ma": "TT-46",
+ "ten_tap": "Vàng chất đầy nhà, ông vẫn lắc đầu",
+ "ten_tap_en": "The Man Gold Could Not Buy",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 11. Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Tô_Hiến_Thành"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cả một mâm vàng đặt trước mặt. Ông chỉ… lắc đầu.",
+     "A whole tray of gold before him. He just shook his head."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Thời Lý, vua mất, thái tử còn bé xíu. Vua dặn Tô Hiến Thành giúp vua nhỏ.",
+     "Under the Ly, the king died and his heir was a toddler. He entrusted the boy to To Hien Thanh."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nhưng thái hậu muốn đưa người con khác lên ngôi. Bà sai người mang vàng tới… nhà ông.",
+     "But the queen mother wanted another son on the throne. She sent gold to his house."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Tô Hiến Thành",
+     "Nhận vàng mà phản lời vua, sau này ta còn mặt mũi nào?",
+     "If I took gold and broke my word to the king, how could I face him?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Khi ông ốm nặng, có một ông quan ngày đêm hầu hạ. Thái hậu hỏi: ai thay ông được?",
+     "When he fell gravely ill, one official nursed him day and night. Who can replace you? asked the queen mother."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ai cũng nghĩ ông sẽ chọn người ấy. Ông lại chọn… Trần Trung Tá, người bận việc nước, ít khi tới thăm!",
+     "Everyone expected that man. He named Tran Trung Ta, so busy with state work he rarely visited!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Tô Hiến Thành",
+     "Hỏi người hầu hạ, thần chọn ông kia. Hỏi người giúp nước, phải là Trung Tá!",
+     "For a nurse, I'd pick him. To serve the country, it must be Trung Ta!"
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Làm lớp trưởng, bạn chọn bạn thân, hay người giỏi?",
+     "As class monitor, would you pick a friend or the best person?"
+    ]
+   ]
+  }
+ ]
+}

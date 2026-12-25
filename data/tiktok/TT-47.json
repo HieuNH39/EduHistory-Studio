@@ -1,0 +1,110 @@
+{
+ "ma": "TT-47",
+ "ten_tap": "Ném đao tới đâu, đất tới đó",
+ "ten_tap_en": "Throw a Blade, Win the Land",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 11. Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Lê_Phụng_Hiểu"
+ ],
+ "nhac": {
+  "tep": "assets/music/vietnam-festival.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Khoảng cách ném đao là chi tiết truyền kì trong sử cũ.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lấy đất kiểu này mới lạ: đứng trên núi, ném đao. Rơi tới đâu, đất là của ông tới đó!",
+     "A strange way to get land: stand on a hill and throw a blade. Wherever it lands, it's yours!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông là Lê Phụng Hiểu, tướng thời Lý. Tương truyền từ trẻ đã ăn khoẻ, sức nhổ được cả… gốc cây!",
+     "He was Le Phung Hieu, a Ly dynasty general. As a youth, they say, he could uproot trees!"
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Kinh thành có biến loạn, ông xông ra bảo vệ vua. Rồi theo vua đánh trận, lập công lớn.",
+     "When revolt struck the capital he defended the king. Then he won glory in battle."
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Vua Lý",
+     "Khanh muốn thưởng gì?",
+     "What reward do you want?"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Lê Phụng Hiểu",
+     "Thần không cần chức tước. Cho thần… ném một nhát đao!",
+     "No titles, sire. Just let me throw my blade once!"
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông leo lên núi Băng Sơn, lấy đà… vù! Tương truyền, thanh đao bay hơn mười dặm!",
+     "He climbed Mount Bang Son, took a run and… whoosh! Legend says the blade flew over ten miles!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Vua giữ lời, ban cả vùng đất ấy, lại miễn thuế. Từ đó, ruộng thưởng công gọi là ruộng ném đao.",
+     "The king kept his word, tax-free. Ever since, reward land has been called 'blade-throwing fields'."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Nếu là bạn, bạn sẽ ném cái gì cho xa?",
+     "What would you throw to go the farthest?"
+    ]
+   ]
+  }
+ ]
+}

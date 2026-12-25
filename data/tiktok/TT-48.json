@@ -1,0 +1,110 @@
+{
+ "ma": "TT-48",
+ "ten_tap": "Con hổ trên thuyền vua",
+ "ten_tap_en": "The Tiger on the King's Boat",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 11. Nhà Lý xây dựng và phát triển đất nước (1009 – 1225)"
+ },
+ "nguon_mo_rong": [
+  "https://vi.wikipedia.org/wiki/Lê_Văn_Thịnh"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Sương mù dày đặc. Trên hồ, một chiếc thuyền lao tới. Trong thuyền có… con hổ!",
+     "Thick fog. A boat rushes across the lake. In it… a tiger!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1096, vua Lý đang chơi thuyền ở Hồ Tây. Ai cũng tái mặt.",
+     "In 1096 the Ly king was boating on West Lake. Everyone turned pale."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Ông đánh cá",
+     "Để tôi!",
+     "Leave it to me!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Một người đánh cá quăng lưới, trùm kín con hổ. Gỡ lưới ra, đó lại là… quan Thái sư Lê Văn Thịnh!",
+     "A fisherman cast his net over the beast. When they lifted it, it was Grand Preceptor Le Van Thinh!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ông là người đỗ đầu khoa thi đầu tiên của nước ta, thầy dạy của vua. Thế mà bị kết tội hoá hổ hại vua, đày lên miền núi.",
+     "He topped our country's very first royal exam and had taught the king. Yet he was convicted of turning into a tiger and exiled."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Người hoá hổ? Ngày nay không ai tin nữa. Nhiều nhà nghiên cứu cho rằng ông bị oan.",
+     "A man into a tiger? Nobody believes it today. Many scholars think he was framed."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ở quê ông, Bắc Ninh, người ta tìm thấy một con rồng đá rất lạ: tự cắn vào thân mình.",
+     "In his home village in Bac Ninh, people found a strange stone dragon, biting its own body."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn nghĩ đêm sương ấy, chuyện gì đã thật sự xảy ra?",
+     "What do you think really happened in that fog?"
+    ]
+   ]
+  }
+ ]
+}
