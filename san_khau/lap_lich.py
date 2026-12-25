@@ -16,7 +16,7 @@ GIONG = {"kc": ("Anh Khôi", 1.05, 0), "Sứ giả": ("Minh Đức", 1.08, 0), "
          "Đinh Bộ Lĩnh": ("Mạnh Dũng", 1.06, 4), "Bà cụ": ("Kim Thanh", 1.03, -1.5), "Cao Bá Quát": ("Mạnh Dũng", 1.06, 2), "Người xin chức": ("Đức Trí", 1.12, 0), "Trần Thủ Độ": ("Xuân Vĩnh", 1.04, -.5)}
 
 GIONG.update(getattr(kich_ban.kich_ban_2, "GIONG2", {}))   # vai của đợt 2
-CHAM, KHUNG_LAI = .93, 1.15      # 25/12: thầy góp ý nói hơi nhanh → chậm 7%; {hen} = khựng lại một nhịp ngay trước chỗ hé lộ
+CHAM, KHUNG_LAI = .93, 0         # 25/12: thầy góp ý nói hơi nhanh → chậm 7%; nhịp khựng {hen} ở giữa phim: thầy yêu cầu bỏ, phim chạy liền mạch (0 = tắt; loạt ôn thi tự đặt lại để đếm ngược)
 def tach(cau):
     """→ (chữ đọc, danh sách từ: {w, cat, nhan, tieng})"""
     toks, cat, tieng, nhan = [], 0, [], False
@@ -89,7 +89,7 @@ def lap(ma, nghi=.3, C=None):
         def doan(s0, s1):   # một đoạn giọng [s0, s1) của câu đặt ở t + s0
             wav.append([f, round(t + s0, 4), ng, round(s0, 4), round(s1, 4)]); noi.append([ng, t + s0, t + s1, k]); mieng.setdefault(ng, []).append([round(t + s0, 3), [round(float(min(v, 1)), 2) for v in e[int(s0 * SR):int(s1 * SR):1600]]])
         for i, (q, (a, b)) in enumerate(zip(tk, m)):
-            if "hen" in q["tieng"]:
+            if KHUNG_LAI and "hen" in q["tieng"]:
                 c = max((m[i - 1][1] + a) / 2, a - .09) if i else 0.0
                 if i: doan(dau, c)
                 hen.append([round(t + c + .02, 3), round(t + c + KHUNG_LAI, 3)]); dau = c; t += KHUNG_LAI
@@ -99,7 +99,8 @@ def lap(ma, nghi=.3, C=None):
             tu.append(dict(w=q["w"], a=round(t + a, 3), b=round(t + b, 3), n=int(q["nhan"]), g=ng, k=k))
         doan(dau, D)
         t += D + (.34 if k == len(C["loi"]) - 1 else nghi + (.1 if ng != "kc" or (k + 1 < len(C["loi"]) and C["loi"][k + 1][0] != "kc") else 0))
-    tong = round(t + 1.0, 3); L = dict(ma=ma, dai=tong, canh=canh, tu=tu, tieng=tieng, noi=noi, mieng=mieng, wav=wav, hen=hen, nhac=C.get("nhac"), nen_am=C.get("nen_am", []), ten=C.get("ten", ""), ghi=C.get("ghi", ""))
+    tong = round(t + 1.0, 3); L = dict(ma=ma, dai=tong, canh=canh, tu=tu, tieng=tieng, noi=noi, mieng=mieng, wav=wav, hen=hen, **({} if nhu else dict(mo=int(int(ma[3:]) > 40), vong=C.get("vong", 0))), nhac=C.get("nhac"), nen_am=C.get("nen_am", []), ten=C.get("ten", ""), ghi=C.get("ghi", ""))
+    if L.get('vong'): L['dai'] = round(tu[-1]['b'] + .16, 3)   # hết câu lửng là vòng lại ngay
     if nhu: g = tu[-1]["b"] + .06; L.update(nhu=1, ngat=round(g, 3), dai=round(g + 1.35, 3), phim=C["phim"], chon=C["chon"], lien=C.get("lien", 0), ma=ma)
     os.makedirs(os.path.join(RA, ma), exist_ok=True); json.dump(L, open(os.path.join(RA, ma, "lich.json"), "w"), ensure_ascii=False); return L
 

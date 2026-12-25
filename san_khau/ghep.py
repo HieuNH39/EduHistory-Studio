@@ -93,12 +93,16 @@ def am(ma):
     for i, t in enumerate(L["canh"][1:]): cong(hu, cat(r), t - .12, .10 if all(abs(t - g) > .3 for g in gan) else .05)
     if L.get("nhu"): return am_nhu(ma, L, loi, hu, r)
     for a, b in L.get("hen", []): [cong(hu, tim(r), a + d, .95) for d in (.06, .62)]
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", f"{ROOT}/assets/music/{L['nhac']}.mp3", "-t", str(L["dai"]), "-ar", str(SR), "-ac", "2", "-f", "f32le", "-"], capture_output=True, check=True).stdout
-    nhac = np.frombuffer(raw, np.float32).reshape(-1, 2)[:n].copy(); nhac = np.pad(nhac, ((0, n - len(nhac)), (0, 0))); nhac *= 10 ** ((-21 - D.lufs(nhac)) / 20); nhac *= 1 - .6 * duck
+    if L.get("mo"): cong(hu, boom(r), 0, .72); cong(hu, G.vut(r, .6), -.18, .42)   # cú mở đầu
+    if L.get("vong"): cong(hu, G.vut(r, .6), L["dai"] - .55, .4)
+    lui = .8 if L.get("vong") else 0; raw = subprocess.run(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", f"{ROOT}/assets/music/{L['nhac']}.mp3", "-t", str(L["dai"] + lui), "-ar", str(SR), "-ac", "2", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    nhac = np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
+    if lui: d0 = int(lui * SR); dau_ = nhac[:d0].copy(); nhac = nhac[d0:]; m = min(int(.6 * SR), len(nhac)); g_ = np.linspace(0, 1, m)[:, None]; nhac = nhac[:n]; nhac[-m:] = nhac[-m:] * np.sqrt(1 - g_) + dau_[-m:] * np.sqrt(g_)   # nhạc cuối hoà vào đúng đoạn ngay trước nhạc đầu → vòng lại không gợn
+    nhac = nhac[:n]; nhac = np.pad(nhac, ((0, n - len(nhac)), (0, 0))); nhac *= 10 ** ((-21 - D.lufs(nhac)) / 20); nhac *= 1 - .6 * duck
     for a, b in L.get("hen", []): i, j = int(a * SR), int(b * SR); q = int(.12 * SR); im = np.ones(n, np.float32); im[i:j] = .06; im[max(i - q, 0):i] = np.linspace(1, .06, min(q, i)); nhac *= im[:, None]   # nhạc nín lại khi khựng
     nen = np.zeros_like(loi)
     for a in L["nen_am"]: v = N.vong_lap(a); nen += np.resize(v, (n, 2)) * 10 ** (-9 / 20)
-    mix = loi * 1.12 + hu * (1 - .15 * duck) + nhac + nen; fo = np.ones(n, np.float32); m = int(.35 * SR); fo[-m:] = np.linspace(1, 0, m) ** 1.5; mix *= fo[:, None]
+    mix = loi * 1.12 + hu * (1 - .15 * duck) + nhac + nen; fo = np.ones(n, np.float32); m = int(.35 * SR); fo[-m:] = 1 if L.get('vong') else np.linspace(1, 0, m) ** 1.5; mix *= fo[:, None]
     mix = np.tanh(mix * .9) / .9; p = f"{RA}/{ma}/am.wav"; sf.write(p, mix, SR, subtype="PCM_24"); return p, L
 def ghep(ma):
     p, L = am(ma); q = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-2:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(q[q.rindex("{"):q.rindex("}") + 1])

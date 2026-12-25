@@ -1,18 +1,17 @@
 """Gây tò mò (thầy góp ý 25/12/2026):
-1) HEN – nhịp khựng {hen} ngay trước chỗ hé lộ: hình tối lại, tim đập, ba chấm hiện dần, rồi mới mở.
+1) VONG – một số tập làm thành vòng lặp: câu kết bỏ lửng chính là đầu của câu mở, xem hết là trôi luôn vào lượt sau.
+   (Nhịp khựng ba chấm ở giữa phim đã bỏ theo góp ý của thầy: vào nội dung là chạy liền mạch.)
 2) NHU – đoạn hé tập sau ở cuối mỗi video: NHU[mã tập được hé] = (lời đọc bị cắt ngang đúng chỗ gay cấn, [cảnh mượn của tập đó…]) → "CÒN TIẾP…".
    Số dấu | trong lời + 1 = số cảnh. Có thêm phần tử thứ ba = 1: chuyện hai phần, lời nối liền mạch (không ghi "TẬP SAU"). Tập nào đứng sau tập nào: xem SAU."""
 import sys
 K = sys.modules.get("kich_ban") or sys.modules["__main__"]
-HEN = {41: "{ding}*không thấy gì*", 42: "{chuong_xe}*xe đạp*", 43: "{ding}*Trần Khánh Dư*", 44: "{boom}*chưa rơi xuống đất*", 45: "{ding}*Nguyễn Trãi*", 46: "{boom}*Trần Trung Tá*", 47: "{gio}*hơn mười dặm*", 48: "quan Thái sư", 49: "{chuong}*hũ vàng*", 50: "{boom}*khoác lên vai",
-       51: "{truot}*không tin*", 52: "{reo}*bật cười", 53: "Vì ở trong màn che", 54: "{ding}*một cậu bé*", 55: "{vach}*năm nào", 56: "{trong}*thành phố*", 57: "*sau khi*", 58: "*con chó*", 59: "{chuong}*đỏ au", 60: "{reo}*lên ngôi vua*",
-       61: "*tám nghìn quân*", 62: "{truot}*lờ đi*", 63: "{boom}*Đánh!*", 64: "Trận này không thắng giặc", 65: "{truot}*không thèm đáp*", 66: "*hai lần*", 67: "*che miệng*", 68: "{vut}*lọt*", 69: "{tay}*món đồ thời trang*", 70: "{chuong}*Thăng Long*",
-       71: "{truot}*sơn nâu*", 94: "{ding}*ba vạn quân*", 95: "{reo}*Anh hùng Liên Xô*", 96: "{lap}*bằng xương bằng thịt*", 97: "{chuong}*mét*", 98: "{bop}*cô bé*"}
-for so, cho in HEN.items():
-    L = K.C[f"TT-{so}"]["loi"]; thay = 0
-    for x in L:
-        if cho in x[1] and not thay: x[1] = x[1].replace(cho, "{hen}" + cho, 1); thay = 1
-    if not thay: print("HEN không khớp:", so, cho, file=sys.stderr)
+VONG = {   # kiểu vòng lặp (thầy góp ý 25/12): câu cuối bỏ lửng, nối thẳng vào câu mở đầu; hình cuối tua ngược về đúng khung hình đầu
+  41: "Nhờ nó, bộ đội thoát hẳn cái cảnh…", 42: "Nên nếu có ai nói với bạn rằng…", 46: "Giờ thì bạn đã hiểu vì sao…", 48: "Vậy đêm sương ấy, chuyện gì đã thật sự xảy ra? Xem lại thật kĩ nhé:",
+  49: "Nên đi hội mà thấy cảnh này, bạn đừng ngạc nhiên hỏi:", 52: "Thử tưởng tượng xem, cái hôm…", 54: "Và tất cả bắt đầu từ…", 55: "Vậy nếu có ai hỏi bạn: sao lại…", 57: "Chỉ biết rằng…", 58: "Chẳng cần máy quay, vậy mà…",
+  61: "Thảo nào quân Ngô cứ bảo nhau:", 65: "Đứng trước bức tranh ấy, ít ai ngờ rằng…", 68: "Còn ngày ấy thì…", 69: "Lần tới gặp ai mang, bạn cứ mách nhỏ:", 70: "Nên hôm nào chuyển nhà mệt quá, bạn hãy nhớ:", 71: "Nghe như bịa, mà có thật:",
+  94: "Hồi ấy, ai đi ngang qua chắc cũng phải dụi mắt:", 95: "Thảo nào lính phát xít sợ nhất là lúc…", 97: "Nên gặp nó trong bảo tàng, bạn đừng tưởng nó hỏng nhé:", 98: "Nên lần tới, nếu có ai kể với bạn:"}
+for so, cau in VONG.items():
+    c = K.C[f"TT-{so}"]; x = c["loi"][-1]; p = x[1].rsplit("|", 1); x[1] = p[0] + "| " + cau; c["vong"] = 1
 NHU = K.NHU
 NHU.update({f"TT-{so}": x for so, x in {
   14: ("Con voi nặng mấy tấn, | cái cân thì bé bằng bàn tay. | Vậy mà ông bảo lính dắt nó xuống…", [0, 2, 7]),
@@ -104,4 +103,6 @@ NHU.update({f"TT-{so}": x for so, x in {
   100: ("Câu chuyện thứ một trăm. | Không có vua, không có tướng. Nhân vật chính là người đang cầm điện thoại lúc này. Đó chính là…", [0, 9]),
 }.items()})
 SAU = {}   # ngoại lệ thứ tự; mặc định tập n hé tập n + 1
-def sau(ma): m = SAU.get(ma, f"TT-{int(ma[3:]) + 1:02d}"); return m if m in NHU else None
+def sau(ma):
+    if K.C.get(ma, {}).get("vong"): return None   # tập vòng lặp không gắn đoạn hé tập sau
+    m = SAU.get(ma, f"TT-{int(ma[3:]) + 1:02d}"); return m if m in NHU else None

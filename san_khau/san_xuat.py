@@ -12,19 +12,19 @@ def quay_nhu(ma, fps="24"):
     import soundfile as sf
     for m in {ma, *(x[2] for x in kich_ban.NHU[ma][1] if isinstance(x, (list, tuple)) and len(x) > 2)}:
         if not os.path.exists(f"{ROOT}/renders/san_khau/{m}/lich.json"): LAP('lap', m)
-    L = LAP('lap_nhu', ma); p, _ = ghep.am("N-" + ma); ra = f"hinh{fps}.mp4"; ch("node", "san_khau/quay.mjs", "N-" + ma, "--fps", fps, "--tile", ".75", "--ra", ra); return f"{ROOT}/renders/san_khau/N-{ma}/{ra}", p, L["dai"]
+    L = LAP('lap_nhu', ma); p, _ = ghep.am("N-" + ma); ra = f"hinh{fps}.mp4"; (os.path.exists(f"{ROOT}/renders/san_khau/N-{ma}/{ra}") and os.path.getmtime(f"{ROOT}/renders/san_khau/N-{ma}/{ra}") > os.path.getmtime(f"{HERE}/nhu.py")) or ch("node", "san_khau/quay.mjs", "N-" + ma, "--fps", fps, "--tile", ".75", "--ra", ra); return f"{ROOT}/renders/san_khau/N-{ma}/{ra}", p, L["dai"]
 MAU = ["-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]
 def do_am(p):
     q = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-2:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(q[q.rindex("{"):q.rindex("}") + 1])
     return f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=48000"
 RA2 = lambda ma, tep, M, dai: ["-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-maxrate", f"{min(8000, int(186000 / dai) - 210)}k", "-bufsize", "9M", "-c:a", "aac", "-b:a", "192k", *M, tep, "-map", "[v2]", "-map", "[a2]", "-c:v", "libx264", "-preset", "medium", "-crf", "30", "-c:a", "aac", "-b:a", "96k", *M, f"/tmp/{ma}.web.mp4"]
 WEB = "scale=720:-2:flags=lanczos,hqdn3d=1.5:1.5:5:5"
-def bia(ma, tep): ch("ffmpeg", "-y", "-v", "error", "-ss", "0.05", "-i", tep, "-frames:v", "1", "-vf", "scale=540:960:flags=lanczos", "-q:v", "3", f"{ROOT}/web/du-lieu/anh-bia/{ma}.jpg")
+def bia(ma, tep): ch("ffmpeg", "-y", "-v", "error", "-ss", "0.6", "-i", tep, "-frames:v", "1", "-vf", "scale=540:960:flags=lanczos", "-q:v", "3", f"{ROOT}/web/du-lieu/anh-bia/{ma}.jpg")
 def xuat(ma):
     """Một lượt duy nhất: hình + tiếng + logo + tiêu đề + đoạn hé tập sau → bản 1080p và bản 720p cho web."""
     D = f"{ROOT}/renders/san_khau/{ma}"; p, L = ghep.am(ma); td, H = tieu_de.the(ma); y = tieu_de.CAO.get(int(ma[3:]), 440) - H // 2; het = next((x["b"] for x in L["tu"] if x["b"] > 2.3), 2.6); t1 = round(min(max(het, 2.4), 2.85), 2); s = nhu.sau(ma)
-    dai = round(min(L["dai"], L["tu"][-1]["b"] + (.42 if s else .75)), 2); vao = ["-i", f"{D}/hinh.mp4", "-i", p, "-i", ghep.LOGO, "-i", td]
-    fc = f"[0:v]trim=0:{dai},setpts=PTS-STARTPTS[g0];[3:v]format=rgba[t];[g0][t]overlay=x=0:y='{y}+5*sin(t*7)-if(gt(t,{t1}),pow((t-{t1})/.28,2)*{y + H + 60},0)':enable='lt(t,{t1 + .3:.2f})':format=auto[g];[1:a]atrim=0:{dai},{do_am(p)},afade=t=out:st={dai - .16:.2f}:d=0.16[b];"
+    dai = round(L["dai"] if L.get("vong") else min(L["dai"], L["tu"][-1]["b"] + (.42 if s else .75)), 2); vao = ["-i", f"{D}/hinh.mp4", "-i", p, "-i", ghep.LOGO, "-loop", "1", "-framerate", "24", "-t", "3.4", "-i", td]
+    fc = f"[0:v]trim=0:{dai},setpts=PTS-STARTPTS[g0];[3:v]format=rgba,scale=w='2*trunc(540*(1+.17*exp(-t*10)))':h=-2:flags=bilinear:eval=frame[t];[g0][t]overlay=x='(W-w)/2':y='{y + H / 2}-h/2+5*sin(t*7)-if(gt(t,{t1}),pow((t-{t1})/.28,2)*{y + H + 60},0)':enable='lt(t,{t1 + .3:.2f})':eof_action=pass:format=auto[g];[1:a]atrim=0:{dai},{do_am(p)}{'' if L.get('vong') else f',afade=t=out:st={dai - .16:.2f}:d=0.16'}[b];"
     if s: h2, p2, d2 = quay_nhu(s); vao += ["-i", h2, "-i", p2]; fc += f"[4:v]setpts=PTS-STARTPTS[g2];[5:a]{do_am(p2)}[b2];[g][b][g2][b2]concat=n=2:v=1:a=1[h][m];"; dai = round(dai + d2, 2)
     else: fc += "[g]null[h];[b]anull[m];"
     fc += f"[2:v]scale=312:-1:flags=lanczos,format=rgba,colorchannelmixer=aa=.94[l];[h][l]overlay=38:108:format=auto,split[v][w];[w]{WEB}[v2];[m]asplit[a][a2]"

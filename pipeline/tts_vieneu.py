@@ -47,7 +47,7 @@ def line_wav(speaker, text):
     out = os.path.join(CACHE, f"{key}.wav")
     if not os.path.exists(out):
         t = engine(); w = t.infer(moi, **voice_kw(speaker))
-        sf.write(out, w, t.sample_rate)
+        sf.write(f"{out}.{os.getpid()}.wav", w, t.sample_rate); os.replace(f"{out}.{os.getpid()}.wav", out)
     return out
 
 def scene(lines, out_wav, gap=0.32, pauses=None):
