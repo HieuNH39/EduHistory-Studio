@@ -1,0 +1,112 @@
+{
+ "ma": "TT-38",
+ "ten_tap": "Cậu bé cờ lau thành hoàng đế",
+ "ten_tap_en": "The Reed-Flag Boy Who Became Emperor",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 7",
+  "bai": "Bài 10. Đại Cồ Việt thời Đinh và Tiền Lê (968 – 1009)"
+ },
+ "nguon_mo_rong": [
+  "https://luatminhkhue.vn/tai-sao-dinh-bo-linh-thong-nhat-duoc-dat-nuoc.aspx",
+  "https://nhandan.vn/dinh-tien-hoang-post464023.html",
+  "https://daidoanket.vn/tai-hien-man-tap-tran-co-lau-gan-voi-vua-dinh-tien-hoang-10275933.html"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cờ là bông lau, kiệu là… tay bạn bè! Cậu bé này sẽ trở thành hoàng đế.",
+     "His flags were reeds, his throne was… his friends' arms! This boy would become an emperor."
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hoa Lư, thế kỉ mười. Đinh Bộ Lĩnh mồ côi cha, theo mẹ về quê, sống cùng lũ trẻ chăn trâu.",
+     "Hoa Lu, tenth century. Fatherless, Dinh Bo Linh went home with his mother and lived among the buffalo boys."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Đinh Bộ Lĩnh",
+     "Theo tớ! Xung phong!",
+     "Follow me! Charge!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Bạn bè khoanh tay làm kiệu rước cậu. Trẻ làng bên thấy là… chạy hết!",
+     "His friends locked arms to carry him. The boys next door took one look and… ran!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Lớn lên, đất nước rối loạn: mười hai sứ quân chia nhau từng vùng.",
+     "When he grew up the country was in chaos: twelve warlords had split it among themselves."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đinh Bộ Lĩnh dẹp yên tất cả, thống nhất non sông.",
+     "Dinh Bo Linh pacified them all and united the land."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 968, ông lên ngôi, đặt tên nước là Đại Cồ Việt.",
+     "In 968 he took the throne and named the country Dai Co Viet."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Hồi nhỏ, bạn là thủ lĩnh, hay là… người khiêng kiệu?",
+     "As a kid, were you the leader, or… the one carrying the chair?"
+    ]
+   ]
+  }
+ ]
+}
