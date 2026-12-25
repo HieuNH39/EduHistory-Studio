@@ -1,0 +1,112 @@
+{
+ "ma": "TT-35",
+ "ten_tap": "Cuộc chiến ngắn hơn một tiết học",
+ "ten_tap_en": "The War Shorter Than a Class Period",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 10. Sự hình thành chủ nghĩa đế quốc ở các nước Âu – Mỹ (cuối thế kỉ XIX – đầu thế kỉ XX)"
+ },
+ "nguon_mo_rong": [
+  "https://www.historytoday.com/archive/months-past/anglo-zanzibar-war",
+  "https://www.history.org.uk/student/categories/107/resource/7950",
+  "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+ ],
+ "nhac": {
+  "tep": "assets/music/imperial-grandeur.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Các tài liệu ghi thời gian từ 38 đến 45 phút. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Có một cuộc chiến ngắn hơn cả… một tiết học!",
+     "There was once a war shorter than… a class period!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Năm 1896, ở đảo Dan-di-ba, ngoài khơi Đông Phi, quốc vương mới lên ngôi, mà không xin phép nước Anh.",
+     "In 1896, on the island of Zanzibar off East Africa, a new sultan took the throne without asking Britain's permission."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Đô đốc Anh",
+     "Chín giờ sáng mai, phải rời cung điện!",
+     "Leave the palace by nine o'clock tomorrow morning!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Quốc vương",
+     "Ta không tin họ dám bắn!",
+     "I don't believe they will dare to fire!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Đúng khoảng chín giờ, tàu chiến Anh nổ súng. Cung điện chìm trong khói. Cờ bị hạ xuống.",
+     "At about nine, British warships opened fire. The palace vanished in smoke. The flag came down."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Tất cả chỉ kéo dài khoảng ba mươi tám phút: cuộc chiến ngắn nhất lịch sử!",
+     "It all lasted about thirty-eight minutes: the shortest war in history!"
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Ngắn, nhưng khoảng năm trăm người Dan-di-ba thương vong. Đó là cách các đế quốc giành thuộc địa.",
+     "Short, but about five hundred Zanzibaris were killed or wounded. This is how empires took colonies."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Theo bạn, kẻ mạnh hơn có phải luôn đúng?",
+     "In your view, is the stronger side always right?"
+    ]
+   ]
+  }
+ ]
+}
