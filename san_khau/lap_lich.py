@@ -36,7 +36,10 @@ def giong(ng, chu):
     ra = os.path.join(RA, "_giong", hashlib.sha1(f"{goc}{nhanh}{cao}v2".encode()).hexdigest()[:16] + ".wav"); os.makedirs(os.path.dirname(ra), exist_ok=True)
     if not os.path.exists(ra):
         k = 2 ** (cao / 12); f = f"asetrate={int(SR * k)},aresample={SR},atempo={nhanh / k:.4f}," if cao else f"atempo={nhanh},"
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", goc, "-af", f + "silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse,loudnorm=I=-17:TP=-2:LRA=8", "-ar", str(SR), "-ac", "1", ra], check=True)
+        cat = f + "silenceremove=start_periods=1:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_threshold=-42dB,areverse"; ln = "loudnorm=I=-17:TP=-2:LRA=8"; q = f"{ra}.{os.getpid()}.wav"; a = ["ffmpeg", "-y", "-v", "error", "-nostdin", "-i"]; z = ["-ar", str(SR), "-ac", "1"]
+        try: subprocess.run([*a, goc, "-af", cat + "," + ln, *z, q], check=True, timeout=25)
+        except subprocess.TimeoutExpired: subprocess.run([*a, goc, "-af", cat, *z, q + ".1.wav"], check=True, timeout=60); subprocess.run([*a, q + ".1.wav", "-af", ln, *z, q], check=True, timeout=60); os.remove(q + ".1.wav")   # vài câu làm ffmpeg kẹt khi gộp areverse với loudnorm → tách hai bước
+        os.replace(q, ra)   # ghi xong mới đổi tên: bị ngắt giữa chừng không để lại tệp hỏng
     return ra
 
 _w = None

@@ -8,7 +8,7 @@ T = {13: "LUỒN CHỈ QUA|VỎ ỐC XOẮN?", 14: "CÂN VOI|BẰNG GÌ?", 15: "
      33: "ĐỢI CHỦ|GẦN 10 NĂM", 34: "HẮN ĐEM BÁN|THÁP ÉP-PHEN", 35: "CHIẾN TRANH NGẮN|HƠN 1 TIẾT HỌC", 36: "NGỦ NGÀY 4|DẬY NGÀY 15", 37: "ĐÁNH NHAU VÌ|MỘT CÁI XÔ", 38: "CẬU BÉ CỜ LAU|THÀNH HOÀNG ĐẾ", 39: "HỎNG VIỆC VÌ|CHỮ XẤU", 40: "MUỐN LÀM QUAN?|CHẶT NGÓN CHÂN!"}
 sys.path.insert(0, HERE); import kich_ban
 T.update({int(k[3:]): v['td'] for k, v in kich_ban.C.items() if v.get('td')})
-CAO = {36: 330, 33: 1130, 28: 420, 34: 355}      # tâm tiêu đề (mặc định 440) – né chi tiết quan trọng của cảnh đầu
+CAO = {36: 330, 33: 405, 28: 420, 34: 355}      # tâm tiêu đề (mặc định 440) – né chi tiết quan trọng của cảnh đầu
 def dai_chu(chu, nen, muc, rong=900):
     s = 132; f = ImageFont.truetype(F, s)
     while f.getlength(chu) > rong - 84: s -= 2; f = ImageFont.truetype(F, s)
