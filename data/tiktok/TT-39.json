@@ -1,0 +1,112 @@
+{
+ "ma": "TT-39",
+ "ten_tap": "Thua kiện vì… chữ xấu",
+ "ten_tap_en": "The Case Lost to Bad Handwriting",
+ "khung": "≤60s",
+ "huong": "doc",
+ "loai": "san_khau_giay",
+ "nguon": {
+  "sach": "Lịch sử và Địa lí 8",
+  "bai": "Bài 16. Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)"
+ },
+ "nguon_mo_rong": [
+  "https://loigiaihay.com/soan-bai-van-hay-chu-tot-trang-129-sgk-tieng-viet-4-tap-1-a17985.html",
+  "https://vietjack.com/tieng-viet-lop-4/tap-doc-van-hay-chu-tot.jsp",
+  "https://en.wikipedia.org/wiki/Cao_B%C3%A1_Qu%C3%A1t"
+ ],
+ "nhac": {
+  "tep": "assets/music/lost-memories.mp3"
+ },
+ "ghi_chu_tai_hien": "Phim giấy cắt 3D dựng bằng mã lập trình cùng trợ lí AI. Nhân vật là hình minh hoạ khái quát, không phải chân dung hay tư liệu. Chuyện luyện chữ là giai thoại, từng kể trong sách Tiếng Việt lớp 4. Lời thoại nhân vật là phần dựng lại cho sinh động.",
+ "quy_trinh": "san_khau/: kich_ban.py → lap_lich.py (giọng đọc, mốc từng từ) → quay.mjs (three.js) → ghep.py (âm thanh)",
+ "canh": [
+  {
+   "so": 1,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Văn hay, lí lẽ đúng… mà vẫn hỏng việc, chỉ vì… chữ xấu!",
+     "Well written, well argued… and still it failed, because of… bad handwriting!"
+    ]
+   ]
+  },
+  {
+   "so": 2,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Giai thoại kể: thời nhà Nguyễn, có cậu học trò Cao Bá Quát, văn rất hay, nhưng chữ như gà bới.",
+     "The tale goes that under the Nguyen a student named Cao Ba Quat wrote beautifully, but his letters looked like chicken scratches."
+    ]
+   ]
+  },
+  {
+   "so": 3,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Bà cụ",
+     "Cậu ơi, viết giúp bà lá đơn kêu oan!",
+     "Young man, please write a petition for me!"
+    ]
+   ]
+  },
+  {
+   "so": 4,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Cao Bá Quát",
+     "Bà yên tâm, có cháu đây ạ!",
+     "Don't worry, Grandma, leave it to me!"
+    ]
+   ]
+  },
+  {
+   "so": 5,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Quan mở đơn ra… không đọc nổi, đuổi luôn bà cụ về.",
+     "The mandarin opened it… could not read a word, and sent the old lady away."
+    ]
+   ]
+  },
+  {
+   "so": 6,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Cao Bá Quát ân hận vô cùng. Sáng, cậu cầm que vạch chữ lên cột nhà. Tối, viết xong mười trang mới đi ngủ.",
+     "Cao Ba Quat was filled with regret. Mornings, he traced strokes on a house post. Evenings, he wrote ten pages before bed."
+    ]
+   ]
+  },
+  {
+   "so": 7,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Mấy năm sau, khắp nơi khen ông văn hay chữ tốt.",
+     "A few years later people everywhere praised both his writing and his hand."
+    ]
+   ]
+  },
+  {
+   "so": 8,
+   "lop": "san_khau",
+   "loi": [
+    [
+     "Người kể chuyện",
+     "Chữ của bạn bây giờ: gà bới, hay rồng bay?",
+     "And your handwriting: chicken scratches, or flying dragons?"
+    ]
+   ]
+  }
+ ]
+}
