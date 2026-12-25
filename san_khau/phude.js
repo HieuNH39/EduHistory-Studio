@@ -16,7 +16,7 @@ export class PhuDe {
   nen(c, cv, t) {
     const { W, H, L } = this, k = W / 1080; let z = 1, toi = 0; const h = (L.hen || []).find(([a, b]) => t >= a && t < b);
     if (h) { const u = (t - h[0]) / (h[1] - h[0]); toi = em(Math.min(1, u * 3.2)) * .8; z = 1 + .085 * em(u) + .012 * Math.exp(-(((t - h[0] - .06) % .56) * 9)); }
-    let lx = 0, ly = 0, loa = 0; if (L.mo) { const e = Math.exp(-t * 7.5), v = L.vong ? em(kep(1 - (L.dai - t) / .3)) : 0; z = 1 + .2 * Math.max(e, v); lx = 26 * e * Math.sin(t * 62); ly = 20 * e * Math.cos(t * 51); loa = Math.max(.55 * Math.exp(-t * 15), .55 * v ** 3); }   // cú mở đầu: hình giật phóng, rung, loé
+    let lx = 0, ly = 0, loa = 0; if (L.mo) { const e = Math.exp(-t * 7.5), v = L.vong ? em(kep(1 - (L.dai - t) / .3)) : 0; z = 1 + .2 * Math.max(e, v); lx = 26 * e * Math.sin(t * 62); ly = 20 * e * Math.cos(t * 51); loa = Math.max(.32 * Math.exp(-t * 15), .32 * v ** 3); }   // cú mở đầu: hình giật phóng, rung, loé
     if (L.nhu) { const v = t - L.ngat; toi = v < 0 ? .3 : 1; z = v < 0 ? 1.02 + .05 * t / L.ngat : 1.07 + .05 * Math.exp(-v * 7); }
     c.save(); if (z !== 1) { c.translate(W / 2 + lx * k, H * .46 + ly * k); c.scale(z, z); c.translate(-W / 2, -H * .46); } c.drawImage(cv, 0, 0, W, H); c.restore(); if (loa > .01) { c.fillStyle = `rgba(255,246,220,${loa})`; c.fillRect(0, 0, W, H); }
     if (toi) { const g = c.createRadialGradient(W / 2, H * .46, W * .2, W / 2, H * .46, H * .62); g.addColorStop(0, `rgba(8,4,14,${.12 * toi})`); g.addColorStop(.55, `rgba(8,4,14,${.62 * toi})`); g.addColorStop(1, `rgba(8,4,14,${.93 * toi})`); c.fillStyle = g; c.fillRect(0, 0, W, H); }

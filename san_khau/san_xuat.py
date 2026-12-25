@@ -17,7 +17,7 @@ MAU = ["-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709
 def do_am(p):
     q = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-2:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(q[q.rindex("{"):q.rindex("}") + 1])
     return f"loudnorm=I=-14:TP=-2:LRA=9:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true,aresample=48000"
-RA2 = lambda ma, tep, M, dai: ["-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-maxrate", f"{min(8000, int(186000 / dai) - 210)}k", "-bufsize", "9M", "-c:a", "aac", "-b:a", "192k", *M, tep, "-map", "[v2]", "-map", "[a2]", "-c:v", "libx264", "-preset", "medium", "-crf", "30", "-c:a", "aac", "-b:a", "96k", *M, f"/tmp/{ma}.web.mp4"]
+RA2 = lambda ma, tep, M, dai: ["-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{min(8000, int(186000 / dai) - 210)}k", "-bufsize", "9M", "-c:a", "aac", "-b:a", "192k", *M, tep, "-map", "[v2]", "-map", "[a2]", "-c:v", "libx264", "-preset", "medium", "-crf", "30", "-c:a", "aac", "-b:a", "96k", *M, f"/tmp/{ma}.web.mp4"]
 WEB = "scale=720:-2:flags=lanczos,hqdn3d=1.5:1.5:5:5"
 def bia(ma, tep): ch("ffmpeg", "-y", "-v", "error", "-ss", "0.6", "-i", tep, "-frames:v", "1", "-vf", "scale=540:960:flags=lanczos", "-q:v", "3", f"{ROOT}/web/du-lieu/anh-bia/{ma}.jpg")
 def xuat(ma):
