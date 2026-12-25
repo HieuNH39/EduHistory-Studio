@@ -12,7 +12,7 @@ def quay_nhu(ma, fps="24"):
     import soundfile as sf
     for m in {ma, *(x[2] for x in kich_ban.NHU[ma][1] if isinstance(x, (list, tuple)) and len(x) > 2)}:
         if not os.path.exists(f"{ROOT}/renders/san_khau/{m}/lich.json"): LAP('lap', m)
-    L = LAP('lap_nhu', ma); p, _ = ghep.am("N-" + ma); ra = f"hinh{fps}.mp4"; (os.path.exists(f"{ROOT}/renders/san_khau/N-{ma}/{ra}") and os.path.getmtime(f"{ROOT}/renders/san_khau/N-{ma}/{ra}") > os.path.getmtime(f"{HERE}/nhu.py")) or ch("node", "san_khau/quay.mjs", "N-" + ma, "--fps", fps, "--tile", ".75", "--ra", ra); return f"{ROOT}/renders/san_khau/N-{ma}/{ra}", p, L["dai"]
+    L = LAP('lap_nhu', ma); p, _ = ghep.am("N-" + ma); ra = f"hinh{fps}.mp4"; os.path.exists(f"{ROOT}/renders/san_khau/N-{ma}/{ra}") or ch("node", "san_khau/quay.mjs", "N-" + ma, "--fps", fps, "--tile", ".75", "--ra", ra); return f"{ROOT}/renders/san_khau/N-{ma}/{ra}", p, L["dai"]
 MAU = ["-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709"]
 def do_am(p):
     q = subprocess.run(["ffmpeg", "-hide_banner", "-i", p, "-af", "loudnorm=I=-14:TP=-2:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr; j = json.loads(q[q.rindex("{"):q.rindex("}") + 1])
@@ -29,11 +29,17 @@ def xuat(ma):
     else: fc += "[g]null[h];[b]anull[m];"
     fc += f"[2:v]scale=312:-1:flags=lanczos,format=rgba,colorchannelmixer=aa=.94[l];[h][l]overlay=38:108:format=auto,split[v][w];[w]{WEB}[v2];[m]asplit[a][a2]"
     ch("ffmpeg", "-y", "-v", "error", *vao, "-filter_complex", fc, *RA2(ma, f"{D}/{ma}.mp4", [*MAU, "-t", str(dai), "-metadata", f"title={L['ten']} – EduHistory Studio", "-movflags", "+faststart"], dai)); bia(ma, f"{D}/{ma}.mp4")
+def tieng_dap(p):
+    """Tiếng đập + vút của cú mở đầu, trộn thêm vào các tập đợt 1."""
+    import numpy as np, soundfile as sf
+    if os.path.exists(p): return
+    r = np.random.default_rng(7); q = np.zeros((int(1.6 * ghep.SR), 2), np.float32); ghep.cong(q, ghep.boom(r), 0, .5); ghep.cong(q, ghep.G.vut(r, .6), -.18, .28); sf.write(p, q, ghep.SR)
 def lai_cu(ma):
     """Tập đợt 1 (TT-13 → TT-40, 30 khung/giây): chậm lại còn 28/30 (giữ nguyên cao độ), nối đoạn hé tập sau → <ma>.moi.mp4."""
     D = f"{ROOT}/renders/san_khau/{ma}"; goc = f"{D}/{ma}.tieude.mp4"; d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", goc], capture_output=True, text=True).stdout); k = 28 / 30; L = json.load(open(f"{D}/lich.json")); cat = round(min(d, L["tu"][-1]["b"] + .4), 3); dai = cat / k; s = nhu.sau(ma)
-    h2, p2, d2 = quay_nhu(s, "28"); fc = f"[0:v]trim=0:{cat},setpts=(PTS-STARTPTS)*{1 / k:.6f},fps=28[g];[0:a]atrim=0:{cat},atempo={k:.6f},afade=t=out:st={dai - .16:.2f}:d=0.16[b];[1:v]setpts=PTS-STARTPTS[g2];[2:a]{do_am(p2)}[b2];[3:v]scale=312:-1:flags=lanczos,format=rgba,colorchannelmixer=aa=.94[l];[g2][l]overlay=38:108:format=auto,format=yuv420p[g3];[g][b][g3][b2]concat=n=2:v=1:a=1[v0][a0];[v0]split[v][w];[w]{WEB}[v2];[a0]asplit[a][a2]"
-    ch("ffmpeg", "-y", "-v", "error", "-i", goc, "-i", h2, "-i", p2, "-i", ghep.LOGO, "-filter_complex", fc, *RA2(ma, f"{D}/{ma}.moi.mp4", [*MAU, "-t", f"{dai + d2:.2f}", "-metadata", f"title={L['ten']} – EduHistory Studio", "-movflags", "+faststart"], dai + d2))
+    h2, p2, d2 = quay_nhu(s, "28"); dap = f"{ROOT}/renders/san_khau/dap.wav"; tieng_dap(dap)
+    fc = f"[0:v]trim=0:{cat},setpts=(PTS-STARTPTS)*{1 / k:.6f},fps=28,scale=w='2*trunc(540*(1+if(lt(t,.9),.10*exp(-t*7.5),0)))':h=-2:flags=bicubic:eval=frame,crop=1080:1920:'(iw-1080)*.3':'(ih-1920)*(.25+.2*sin(t*50))',eq=brightness='if(lt(t,.4),.16*exp(-t*15),0)':eval=frame,setsar=1[g];[0:a]atrim=0:{cat},atempo={k:.6f}[b0];[4:a]apad=whole_dur={dai:.2f}[b1];[b0][b1]amix=inputs=2:normalize=0:duration=first,alimiter=limit=.89:level=0,afade=t=out:st={dai - .16:.2f}:d=0.16[b];[1:v]setpts=PTS-STARTPTS[g2];[2:a]{do_am(p2)}[b2];[3:v]scale=312:-1:flags=lanczos,format=rgba,colorchannelmixer=aa=.94[l];[g2][l]overlay=38:108:format=auto,format=yuv420p[g3];[g][b][g3][b2]concat=n=2:v=1:a=1[v0][a0];[v0]split[v][w];[w]{WEB}[v2];[a0]asplit[a][a2]"
+    ch("ffmpeg", "-y", "-v", "error", "-i", goc, "-i", h2, "-i", p2, "-i", ghep.LOGO, "-i", dap, "-filter_complex", fc, *RA2(ma, f"{D}/{ma}.moi.mp4", [*MAU, "-t", f"{dai + d2:.2f}", "-metadata", f"title={L['ten']} – EduHistory Studio", "-movflags", "+faststart"], dai + d2))
 if __name__ == "__main__":
     for ma in sys.argv[1:]:
         if os.path.exists(f"/tmp/sx_{ma}.xong"): continue

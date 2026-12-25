@@ -2,6 +2,7 @@
 python3 san_khau/chua_nhip.py viec TT-41 … → in danh sách cảnh phải quay (mã:cảnh:khung đầu:khung cuối); ghep TT-41 … → nối hình, ghép tiếng, xuất bản."""
 import os, sys, json, subprocess, time
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); RA = f"{ROOT}/renders/san_khau"; FPS = 24; sys.path.insert(0, HERE)
+EP = json.load(open(f'{RA}/sua.json')) if os.path.exists(f'{RA}/sua.json') else {}   # {mã: [cảnh buộc quay lại]} – khi chỉ sửa vài cảnh của tập đã xong
 def canh(L):
     n = round(L["dai"] * FPS); C = L["canh"]; R = [[0, 0]]; i0 = 0
     for f in range(n):
@@ -12,7 +13,9 @@ def canh(L):
 def so(ma):
     """→ [(cảnh, đầu mới, cuối mới, đầu cũ hoặc None nếu phải quay lại)]"""
     m, c = (json.load(open(f"{RA}/{ma}/{t}.json")) for t in ("lich", "lich_cu")); A, B = canh(m), canh(c); T = lambda L, i: (L["canh"][i + 1] if i + 1 < len(L["canh"]) else L["dai"]) - L["canh"][i]; assert len(A) == len(B)
-    return [(i, *A[i], None if i == 0 or (m.get('vong') and i == len(A) - 1) or abs(T(m, i) - T(c, i)) > .02 and i < len(A) - 1 or T(m, i) - T(c, i) > 1.5 else B[i][0]) for i in range(len(A))]
+    ep = EP.get(ma); n = len(A) - 1
+    def quay_lai(i): return i in ep if ep else i == 0 or (m.get("vong") and i == n) or (abs(T(m, i) - T(c, i)) > .02 if i < n else T(m, i) - T(c, i) > 1.5)
+    return [(i, *A[i], None if quay_lai(i) else B[i][0]) for i in range(n + 1)]
 def ghep(ma):
     import san_xuat as SX
     D = f"{RA}/{ma}"; S = so(ma); cu = f"{D}/hinh_cu.mp4"
