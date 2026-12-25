@@ -1,0 +1,24 @@
+// TT-74 · Lăng Tu-tan-kha-môn (phần 1)
+import { phim, TR, DO } from '../phim.js';
+export const CT = { ...TR.khaoco, rau: 'ria', ao: '#b8a078', mu: 'vanh', maumu: '#8a6a44' }, NTT = { ...TR.ong2, ao: '#d8d0b8', mu: 'vanh', maumu: '#f0e8d0', rau: 'ria' }, THO = { ...TR.phi2 };
+export const cua = (o = {}) => b => { b.cn(-230, -330, 460, 660, '#c9a870', 7, 4); b.trong(() => { for (let i = 0; i < 9; i++) for (let j = 0; j < 4; j++) b.cn(-230 + j * 118 - (i % 2) * 40, -330 + i * 74, 114, 70, i % 2 ? '#c09c62' : '#d0b07a', 3, 3, '#8f7040'); if (o.dau !== 0) for (const [x, y] of [[-110, -120], [90, -60], [-60, 90], [120, 150]]) { b.bd(x, y, 44, 54, '#e0c898', 4); b.net([[x - 14, y - 22], [x + 12, y - 24], [x + 6, y + 4]], '#7a5a30', 6, true); b.net([[x - 16, y + 24], [x + 16, y + 24]], '#7a5a30', 6); } if (o.lo) { const r = 46 * Math.min(1, Math.max(.01, (b.t - (o.t || .1)) * 3)); b.tr(o.lo[0], o.lo[1], r + 9, '#7a5a30', 0); b.tr(o.lo[0], o.lo[1], r, '#0c0810', 0); if (o.vang) { b.c.globalAlpha = .5 + .3 * Math.sin(b.t * 7); b.tr(o.lo[0], o.lo[1], r * .8, '#ffc83a', 0); b.c.globalAlpha = 1; } } }); }, CB = { box: [-250, -350, 250, 350], net: 1.4 };
+export const nen_ = b => { b.cn(-15, -40, 30, 100, '#f4ead0', 5, 5); const q = 5 * Math.sin(b.t * 15); b.net([[0, -40], [0, -54]], '#3a3040', 5); b.cong([[-15, -58], [q, -118], [15, -58], [0, -48]], '#ffb03a', 4); b.trong(() => b.cong([[-7, -58], [q * .5, -92], [7, -58]], '#fff0a0', 0)); };
+const lo = b => { b.cn(-420, -460, 840, 920, '#c9a870', 0); b.trong(() => { for (let i = 0; i < 8; i++) for (let j = 0; j < 5; j++) b.cn(-420 + j * 180 - (i % 2) * 70, -460 + i * 118, 174, 112, i % 2 ? '#b8945a' : '#c8a66e', 4, 5, '#8f7040'); b.tr(0, 0, 150, '#6b4e28', 0); b.tr(0, 0, 130, '#07050c', 0); b.c.globalAlpha = .25 + .2 * Math.sin(b.t * 5); b.tr(0, 14, 46, '#ffc83a', 0); b.c.globalAlpha = 1; }); }, LB = { box: [-430, -470, 430, 470], net: 1.3 };
+const bac = S => { for (let i = 0; i < 6; i++) S.hop(0, -.02 - i * .0, .6 - i * .34, 1.7, .12 + i * .16, .34, i % 2 ? '#c9a870' : '#b8945a'); };
+const xuong = S => { for (let i = 0; i < 8; i++) S.hop(0, 1.05 - i * .15, 1 - i * .42, 1.9, .15, .42, i % 2 ? '#c9a870' : '#b8945a'); for (const s of [-1, 1]) S.hop(s * 1.7, 0, -.6, 1.4, 1.9, 4.4, '#d9bb84'); };
+export const canh = phim([
+  ['mau:den', { v: [[lo, 0, 1.45, .2, 1, '', LB]], c: [1.45, 2.7, 2.1] }],
+  ['mau:den', { v: [[lo, 0, 1.45, .2, 1.3, '', LB]], fx: [['lac', '@boom', .08]], c: [1.45, 2.2, 1.6] }],
+  ['hang', { p: [[{ ...CT, sau: 1 }, 0, .5, 'giu', 'mo', { net: 1.7, sau: true }]], v: [[cua({ lo: [0, -90], t: -1, vang: 1 }), 0, 1.3, -.5, 1, '', CB]], c: [1.5, 2.9, 2.6] }],
+  ['aicap', { p: [[CT, 0, .3, 'nghi', 'mo', { net: 1.8, camT: 'kinhlup' }]], b: [['HAO-ỚT CA-TƠ', '@ding', { co: 98, k: .84 }]], c: [1.5, 2.9, 2.5] }],
+  ['den_', { p: [[{ ...TR.pharaong, nho: .8 }, 0, .1, 'khoanh', 'mo', { net: 1.8 }]], b: [['TU-TAN-KHA-MÔN', 'Tu-tan-kha-môn', { co: 88, k: .86, nen: '#2f6a8a' }]], fx: [['sang']], c: [1.5, 2.9, 2.5] }],
+  ['samac', { p: [[CT, .7, .2, 'lac', 'buon', { net: 1.6 }], [THO, -.7, .2, 'lam', 'lem', { net: 1.5, cam: 'cuoc' }]], fx: [['bui', -.3, .2, 1.3, '#e0bc80'], ['bui', .2, 1, 1.1, '#e0bc80']], c: [1.4, 3, 2.7] }],
+  ['phong', { p: [[NTT, 0, .4, '', 'gian', { n: 'Ngài tài trợ', net: 2, tp: [120, 6] }]], c: [1.5, 2.4, 2.1] }],
+  ['aicap', { p: [[{ ...TR.be, kieu: 'dai', ao: '#f4eee0', mu: 'khan', maumu: '#c6502f', da: '#a86a44' }, -.3, .4, 'di:.3', 'mo', { net: 1.6 }]], v: [['hu', -.05, .85, .55, .6, 'di:.3']], b: [['11 – 1922', '1922', { co: 116, k: .66 }]], c: [1.35, 2.9, 2.6] }],
+  ['samac', { f: S => S.hop(.3, 0, .3, 1.3, .2, .6, '#b8945a'), p: [[{ ...TR.be, kieu: 'dai', ao: '#f4eee0', mu: 'khan', maumu: '#c6502f', da: '#a86a44' }, -.5, .4, 'giat', 'to', { net: 1.6, t: '@da' }]], fx: [['bui', .2, '@da', 1.2, '#e0bc80'], ['tia', .3, .4, '@da', 1]], c: [1.1, 2.6, 2.3] }],
+  ['samac', { f: xuong, p: [[THO, -.4, -.2, 'lam', 'gian', { net: 1.4, cam: 'cuoc', y: .75 }], [CT, .5, .4, 'chi', 'mo', { net: 1.5, y: 1.05 }]], fx: [['bui', 0, .1, 1.2, '#e0bc80']], c: [1.6, 3.6, 3.2] }],
+  ['hang', { v: [[cua(), 0, 1.45, -.3, 1.1, '', CB]], fx: [['tia', 0, 1.6, '@go', 1.7], ['lac', '@go', .05]], c: [1.5, 2.9, 2.4] }],
+  ['hang', { v: [[cua({ lo: [40, -80], t: .4 }), 0, 1.45, -.5, 1.1, '', CB]], p: [[{ ...CT }, -.75, .5, 'lam', 'mo', { net: 1.7, cam: 'bua', sau: true }]], fx: [['bui', .15, .4, .5, '#e0bc80']], c: [1.5, 2.8, 2.5] }],
+  ['hang', { v: [[cua({ lo: [40, -80], t: -1, vang: 1 }), 0, 1.45, -.5, 1.1, '', CB], [nen_, -.1, 1.65, .4, 1, 'rung', { box: [-40, -130, 40, 80], net: 1.8 }]], p: [[CT, -.85, .45, 'giu', 'to', { net: 1.7, nhin: 1 }]], fx: [['duoc', -1.3, 1.7, -.6, .3]], c: [1.55, 2.6, 2.1] }],
+  ['hang', { p: [[NTT, 0, .4, '', 'to', { n: 'Ngài tài trợ', net: 2.1 }]], fx: [['duoc', .9, 1.8, -.6, .4]], c: [1.55, 2.3, 1.9] }],
+]);

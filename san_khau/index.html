@@ -3,10 +3,11 @@
 <script type=module>
 import {May,Canh} from './may.js'; import './bocanh.js'; import {PhuDe} from './phude.js';
 for (const w of [600,700,800,900]) { const f=new FontFace('BVP',`url(/fonts/be-vietnam-pro-${w}-normal.ttf)`,{weight:w}); await f.load(); document.fonts.add(f); }
-const cv=document.getElementById('c'), kho={}, ra=document.createElement('canvas'); let may,mod,lich,pd,S=null,si=-1;
-window.mo=async(ma,L,W,H)=>{ lich=L; ra.width=W; ra.height=H; may=new May(cv,W,H); pd=new PhuDe(L,W,H); mod=await import(`./chuyen/${ma.toLowerCase().replace('-','')}.js`); return [mod.canh.length,L.canh.length]; };
-window.khung=(t,chu=1,q=.94)=>{ let i=lich.canh.findLastIndex(x=>x<=t+1e-6); i=Math.min(Math.max(i,0),mod.canh.length-1); if(i!==si){ if(S)S.huy(); S=new Canh(may,lich,i,kho); mod.canh[i](S,S.T); si=i; S.c.updateProjectionMatrix(); S.buoc(0);} S.buoc(t-S.t0);
-  if(!chu) return cv.toDataURL('image/jpeg',q).slice(23); const g=ra.getContext('2d'); g.drawImage(cv,0,0); pd.ve(g,t); return ra.toDataURL('image/jpeg',q).slice(23); };
+const cv=document.getElementById('c'), kho={}, ra=document.createElement('canvas'); let may,mod,lich,goc,pd,S=null,si=-1;
+window.mo=async(ma,L,W,H)=>{ lich=L; ra.width=W; ra.height=H; may=new May(cv,W,H); pd=new PhuDe(L,W,H); mod=await import(`./chuyen/${(L.phim||ma).toLowerCase().replace('-','')}.js`); goc=L; if(L.nhu){ goc={}; for(const m of new Set(L.chon.map(x=>x[2]||L.phim))) goc[m]=[await import(`./chuyen/${m.toLowerCase().replace('-','')}.js`),await (await fetch(`/lich/${m}`)).json()]; } return [mod.canh.length,L.canh.length]; };
+window.khung=(t,chu=1,q=.94)=>{ let i=lich.canh.findLastIndex(x=>x<=t+1e-6); if(lich.nhu){ const [j,off,mm]=lich.chon[Math.min(i,lich.chon.length-1)], [mo_,lg]=goc[mm||lich.phim]; if(i!==si){ if(S)S.huy(); S=new Canh(may,lg,j,kho); S.nhu=1; mo_.canh[j](S,S.T); si=i; S.c.updateProjectionMatrix(); S.buoc(0);} S.buoc(Math.min(t,lich.ngat)-lich.canh[i]+off); }
+  else { i=Math.min(Math.max(i,0),mod.canh.length-1); if(i!==si){ if(S)S.huy(); S=new Canh(may,lich,i,kho); mod.canh[i](S,S.T); si=i; S.c.updateProjectionMatrix(); S.buoc(0);} S.buoc(t-S.t0); }
+  const g=ra.getContext('2d'); g.imageSmoothingQuality='high'; pd.nen(g,cv,t); if(chu) pd.ve(g,t); return ra.toDataURL('image/jpeg',q).slice(23); };
 window.doGio=t=>{ khung(t); const g=may.r.getContext(),px=new Uint8Array(4),doc=()=>{g.bindFramebuffer(g.FRAMEBUFFER,null);g.readPixels(0,0,1,1,g.RGBA,g.UNSIGNED_BYTE,px);return performance.now();}; const K={}; const R=may.r.render.bind(may.r); let ten='cảnh'; const P=may.pas.bind(may);
   let a=doc(); for(const p of S.giay_) p.quayMat(S.c,t-S.t0); K.giay=(performance.now()-a).toFixed(0); a=doc(); S.moi.forEach(f=>f(t-S.t0,.5,S.T)); K.moi=(performance.now()-a).toFixed(0);
   a=doc(); may.r.shadowMap.autoUpdate=false; may.r.setRenderTarget(may.goc); may.r.render(S.s,S.c); let b=doc(); K.canh_khong_bong=(b-a).toFixed(0); may.r.shadowMap.autoUpdate=true; a=doc(); may.r.setRenderTarget(may.goc); may.r.render(S.s,S.c); b=doc(); K.canh=(b-a).toFixed(0);

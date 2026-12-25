@@ -1,0 +1,22 @@
+// TT-79 · Kẻ kí tên Lê-ô-na-đô (phần 2)
+import { phim, TR, DO } from '../phim.js'; import { BV, khung, KB, thu, UB, moc } from './tt78.js';
+export const TROM = { ...TR.linhtay, kieu: 'tay', ao: '#4a4038', mu: 'coianh', maumu: '#5a4a3a', rau: 'ria', da: '#f0cfa8' }, BUON = { ...TR.ong2 };
+const ruong = (o = {}) => b => { b.cn(-170, -40, 340, 150, '#8a5a34', 6, 5); b.trong(() => { b.net([[-170, 20], [170, 20]], '#6b4326', 6); for (const x of [-120, 120]) b.cn(x - 14, -40, 28, 150, '#c9953a', 4); }); b.gay([[-170, -40], [-150, -170], [190, -170], [170, -40]], '#a06a3c', 6); b.trong(() => b.gay([[-146, -54], [-130, -156], [168, -156], [148, -54]], '#5b3a26', 0)); if (o.sang) { b.c.globalAlpha = .6 + .3 * Math.sin(b.t * 6); b.gay([[-130, -40], [-210, -300], [210, -300], [130, -40]], '#ffe07a', 0); b.c.globalAlpha = 1; } }, RB = { box: [-230, -320, 230, 130], net: 1.6 };
+const ao = b => { b.cong([[-30, -60], [-90, -30], [-70, 10], [-44, -4], [-48, 80], [48, 80], [44, -4], [70, 10], [90, -30], [30, -60]], '#5a7a9a', 5); }, giay = b => { b.cong([[-60, 30], [-50, -40], [-10, -40], [0, 0], [60, 10], [70, 34]], '#5b3a26', 5); }, van = b => { b.cn(-140, -20, 280, 40, '#a06a3c', 5, 4); b.trong(() => { b.net([[-120, 0], [120, 0]], '#7a4a2a', 5); b.tr(0, 0, 9, '#c9ccd2', 0); }); };
+const giauAo = b => { b.cn(-60, -90, 120, 170, '#c9953a', 5, 4); b.trong(() => { b.cn(-46, -76, 92, 142, '#a8804c', 4, 2); b.net([[-46, -76], [46, 66]], '#8a6238', 6); b.net([[46, -76], [-46, 66]], '#8a6238', 6); }); };
+export const canh = phim([
+  ['mau:den', { v: [[thu(['Tôi đang giữ', 'nàng Mô-na Li-sa.'], ''), 0, 1.5, .3, 1.05, '', UB]], c: [1.5, 2.7, 2.4] }],
+  ['mau:den', { v: [[thu(['Tôi đang giữ', 'nàng Mô-na Li-sa.'], 'Lê-ô-na-đô'), 0, 1.5, .3, 1.2, '', UB]], fx: [['lac', '@boom', .08], ['tia', 0, 1.4, '@boom', 1.8]], c: [1.5, 2.6, 2.1] }],
+  ['pho19', { p: [[BUON, -.2, .3, 'di:.3', 'lem', { net: 1.7, camT: 'thu' }]], b: [['PHLO-REN-XƠ', 'gặp', { co: 104, k: .8 }]], c: [1.45, 3, 2.7] }],
+  ['phong:dem', { p: [[BUON, -.75, .2, 'nghi', 'mo', { net: 1.6 }], [TROM, .7, .3, 'giu', 'nham', { net: 1.7 }]], v: [['den', 0, 1.15, -.3, .7]], c: [1.4, 2.9, 2.6] }],
+  ['phong:dem', { p: [[TROM, -.85, .2, 'lam', 'mo', { net: 1.6 }]], v: [[ruong(), .3, .45, .4, .9, 'di:.2', { ...RB, huong: -1 }]], fx: [['bui', .4, .1, .8]], c: [1.2, 2.8, 2.5] }],
+  ['phong:dem', { v: [[ruong(), 0, .45, .2, 1, '', RB], [ao, -.55, 1.9, .5, .8, 'nay'], [giay, .55, 1.95, .5, .8, 'nay'], [giay, .1, 2.35, .3, .7, 'nay']], p: [[TROM, -1.1, -.1, 'lam', 'mo', { net: 1.4 }]], c: [1.3, 2.8, 2.5] }],
+  ['phong:dem', { v: [[ruong({ sang: 1 }), 0, .5, .2, 1.1, '', RB], [van, .35, 1.6, .5, .9, 'len', { goc: -.3 }]], fx: [['tia', 0, 1.3, '@go', 1.5], ['lac', '@go', .05]], c: [1.3, 2.7, 2.2] }],
+  ['phong:dem', { v: [[khung({ sang: 1 }), 0, 1.6, .2, 1.05, 'len', KB]], p: [[BUON, -.95, .3, 'giat', 'to', { net: 1.5, t: 0 }], [TROM, .95, .3, 'gat', 'vui', { net: 1.5 }]], fx: [['tia', 0, 1.6, '@lap', 1.8], ['sang']], c: [1.55, 3, 2.6] }],
+  ['luvro', { p: [[{ ...TROM, kieu: 'ngan', ao: '#e8e0d0', mu: null }, -.3, .3, 'lam', 'mo', { net: 1.7, cam: 'bua' }]], v: [[khung({ hoi: 1 }), .75, 1.7, -1.6, .75, '', KB]], b: [['THỢ TRONG BẢO TÀNG', '@ding', { co: 82, k: .86 }]], c: [1.5, 3, 2.7] }],
+  ['luvro', { p: [[TROM, -.7, .4, 'di:.5', 'nham', { net: 1.7, tt: [30, 110], tp: [30, 110] }], [BV, 1, -.4, 'nghi', 'nham', { net: 1.4 }]], v: [[giauAo, -.66, .82, .5, .62, 'di:.5', { net: 1.8 }]], fx: [['hoi', '@truot', .95, 2.6]], c: [1.35, 3, 2.7] }],
+  ['phong', { p: [[TROM, 0, .4, '', 'buon', { n: 'Tên trộm', net: 2.1 }]], c: [1.5, 2.4, 2.1] }],
+  ['nui', { p: [[{ ...TR.ong, mu: null, rau: 'dai', rauTrang: true, mautoc: '#e0dace', ao: '#7a3a4a' }, -.2, .3, 'di:.35', 'vui', { net: 1.8 }]], v: [[khung({ lung: 1 }), .5, .85, .4, .5, 'di:.35', KB]], b: [['400 NĂM TRƯỚC', 'bốn', { co: 104, k: .8, nen: '#2f5a8a' }]], c: [1.45, 3.1, 2.8] }],
+  ['luvro', { v: [[khung({ sang: 1 }), 0, 2.1, -1.8, .95, '', KB]], d: [[['ong', 'ba', 'nay2', 'nay', 'co', 'ong2', 'hs'], 9, 'reo', 'vui', { cot: 5, dx: .64, z: .4, dz: .5 }]], fx: [['tia', 0, 2.1, '@reo', 1.6], ['hoa', '#ffd23f']], c: [1.55, 3.1, 2.8] }],
+  ['luvro', { v: [[moc, .3, 2, -1.9, .85, '', { box: [-140, -190, 140, 190], quay: 0 }]], p: [['hs', -.5, .4, 'nghi', 'lem', { net: 1.7 }], ['hs2', .55, .3, 'giu', 'to', { net: 1.6 }]], fx: [['hoi', 'không', 0, 2.8]], c: [1.45, 2.8, 2.5] }],
+]);

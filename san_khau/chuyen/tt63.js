@@ -1,0 +1,19 @@
+// TT-63 · Sát Thát
+import { phim, TR, DO } from '../phim.js';
+const BL = [{ ...TR.dan3, rau: 'dai', rauTrang: true, mautoc: '#e4dfd4', ao: '#6a5a4a' }, { ...TR.dan3, rau: 'dai', rauTrang: true, mautoc: '#d8d2c8', ao: '#4a6a6a', mu: 'khan', maumu: '#5a3a2a' }, { ...TR.bacu }], LT = { ...TR.linh2, kieu: 'tran', ao: '#b5392b' };
+const tay = (chu = 1) => b => { b.cong([[-300, 60], [-160, -60], [60, -72], [170, -50], [250, -64], [290, -20], [280, 40], [200, 66], [60, 84], [-140, 110], [-280, 130]], '#f2c79c', 6); b.trong(() => { b.net([[286, -10], [230, -8]], '#c99a6e', 6); b.net([[280, 16], [226, 14]], '#c99a6e', 6); const n = chu * Math.max(0, Math.min(1, (b.t - .1) / .9)); if (n > 0) { b.c.save(); b.c.beginPath(); b.c.rect(-200, -90, 350 * n, 200); b.c.clip(); b.chu('SÁT', -124, 16, 72, '#1f3a5a', 900); b.chu('THÁT', 56, 10, 72, '#1f3a5a', 900); b.c.restore(); } }); }, TB = { box: [-320, -90, 310, 150], net: 1.6 };
+const kim = b => { b.net([[-70, -90], [40, 60]], '#8a6038', 12); b.gay([[34, 48], [48, 42], [66, 92]], '#c9ccd2', 3); };
+export const canh = phim([
+  ['nui', { p: [[LT, -.75, .4, 'chitrai', 'vui', { net: 1.6 }], ['linh', .1, .2, 'giat', 'to', { net: 1.5 }], [{ ...LT, ao: '#4f7a4a' }, .9, .4, 'chi', 'vui', { net: 1.6 }]], c: [1.35, 2.9, 2.6] }],
+  ['mau:do', { v: [[tay(0), -.1, 1.35, .3, 1.15, '', TB], [kim, .1, 1.9, .5, .8, 'rung']], fx: [['hoi', 'hai', .5, 2.4]], c: [1.45, 2.8, 2.5] }],
+  ['nui:chieu', { d: [[['giac', 'giac2'], 12, 'di:.15', 'gian', { cam: 'giao', cot: 5, dx: .62, z: .1, x: -.2 }]], b: [['50 VẠN QUÂN', 'năm#2', { co: 112, k: .8, nen: '#3a4a5a' }]], fx: [['bui', 0, .2, 2], ['lac', '@trong', .05]], c: [1.6, 3.4, 3.1] }],
+  ['trieu', { p: [['vua', 0, -.5, 'nay', 'mo', { net: 1.6, y: .3 }]], d: [[BL, 4, 'cui', 'mo', { cot: 4, dx: .82, z: .4 }]], b: [['DIÊN HỒNG', 'Diên', { co: 116, k: .78 }]], fx: [['hoi', 'hoà', .75, 2.5]], c: [1.6, 3.4, 3] }],
+  ['trieu', { p: [[BL[0], 0, .5, '', 'gian', { n: 'Các bô lão', net: 1.8, tt: [150, 8], tp: [150, 8] }], [BL[1], -.95, .1, '', 'gian', { n: 'Các bô lão', net: 1.6 }], [BL[2], .95, .1, '', 'gian', { n: 'Các bô lão', net: 1.6 }]], fx: [['lac', '@boom', .12, .5], ['tia', 0, 1.6, '@boom', 1.6]], b: [['ĐÁNH!', '@boom', { co: 170, k: .66 }]], c: [1.6, 2.9, 2.4] }],
+  ['nui:dem', { p: [[LT, -.6, .3, 'giu', 'mo', { net: 1.6 }], ['linh3', .65, .3, 'lam', 'mo', { net: 1.6, cam: kim }]], v: [['bat', .05, .3, .8, .7]], fx: [['duoc', -1.35, 1.6, -.8, .5], ['duoc', 1.35, 1.6, -.8, .5]], c: [1.4, 2.8, 2.5] }],
+  ['mau:do', { v: [[tay(1), -.1, 1.35, .3, 1.15, '', TB], [kim, .75, 1.95, .5, .8, 'rung']], b: [['SÁT THÁT', '@ding', { co: 130, k: .8, nen: '#1f3a5a' }]], c: [1.5, 2.8, 2.4] }],
+  ['nui:dem', { p: [[LT, -.6, .3, 'reo', 'gian', { net: 1.6 }], ['linh', .6, .3, 'reo', 'gian', { net: 1.6 }]], fx: [['co', 0, 2.6, -.5, '#c6281e', 1], ['duoc', -1.35, 1.6, -.8, .5]], c: [1.45, 2.8, 2.5] }],
+  ['nui:dem', { p: [[LT, 0, .4, '', 'vui', { n: 'Lính Trần', net: 2.1, tt: [120, 30] }]], fx: [['duoc', 1, 1.6, -.6, .5]], c: [1.5, 2.3, 2] }],
+  ['nui', { p: [['giac', -.5, .3, 'giat', 'gian', { net: 1.7, t: '@bich' }], ['giac2', .65, .1, 'giat', 'to', { net: 1.6, t: '@bich' }]], fx: [['khoi', -.5, 2.1, .2, .5, '#c8b8b0'], ['lac', '@bich', .08], ['than', 'tức', .2, 2.6]], c: [1.45, 2.8, 2.5] }],
+  ['nui', { d: [[['giac', 'giac2'], 6, 'chay:1.5', 'to', { cot: 3, dx: .9, x: -.8, z: .2, huong: 1 }]], fx: [['bui', -.6, .1, 2], ['co', -1.35, 2.5, -.8, '#c6281e', 1]], c: [1.5, 3.2, 3] }],
+  ['phong', { p: [['hs', -.5, .3, 'nghi', 'mo', { net: 1.7 }], ['hs2', .55, .2, 'nay', 'vui', { net: 1.6, camT: 'but' }]], v: [[b => { b.cn(-110, -50, 220, 100, '#fffdf4', 5, 12); b.trong(() => { b.chu('… …', 0, -4, 70, '#c6281e', 900); }); }, 0, 2.25, .3, .85, 'troi', { box: [-130, -70, 130, 70] }]], fx: [['hoi', 'gì', .75, 2.85]], c: [1.5, 2.9, 2.6] }],
+]);

@@ -1,0 +1,21 @@
+// TT-56 · Óc Eo và đồng vàng La Mã
+import { phim, TR, DO } from '../phim.js';
+const KC = TR.khaoco, xuLM = b => { b.tr(0, 0, 120, '#f0c040', 6); b.trong(() => { b.tr(0, 0, 100, null, 5, '#a8782a'); b.cong([[-34, 66], [-30, 20], [-46, -10], [-24, -58], [22, -62], [40, -30], [36, 4], [48, 12], [34, 24], [30, 44], [10, 50], [16, 70]], '#d9a428', 4.5, '#8a5a1c'); b.net([[-50, -20], [-30, -66], [10, -78], [44, -52]], '#5f8a3a', 9, true); for (let i = 0; i < 18; i++) { const a = i * .349; b.net([[108 * Math.cos(a), 108 * Math.sin(a)], [114 * Math.cos(a), 114 * Math.sin(a)]], '#a8782a', 5); } }); }, XB = { box: [-150, -150, 150, 150], net: 1.8 };
+const nhasan = (S, x, z, k = 1) => { for (const [a, b] of [[-.8, -.4], [.8, -.4], [-.8, .4], [.8, .4]]) S.tru(x + a * k, -.2, z + b * k, .06 * k, 1.1 * k, '#6b4326'); S.hop(x, .8 * k, z, 1.9 * k, .1 * k, 1.1 * k, '#a8743f'); S.hop(x, .9 * k, z, 1.5 * k, .8 * k, .8 * k, '#c99a60'); S.mai(x, 1.7 * k, z, 2.2 * k, 1.5 * k, .8 * k, '#c9a04a'); };
+const cang = S => { nhasan(S, -2.6, -4, 1); nhasan(S, 2.7, -4.6, 1.1); nhasan(S, -4.6, -7, 1.1); S.co_dua(-1.4, -6, 4); S.co_dua(4, -7, 4.4); };
+export const canh = phim([
+  ['dong', { f: S => { S.lua_(300, { x: 0, z: -2.6, rx: 5, rz: 2, h: .6 }); }, p: [['dan2', 0, .4, 'lam', 'mo', { cam: 'cuoc', net: 1.6 }]] }],
+  ['dong', { p: [['dan2', -.75, .2, 'giat', 'to', { t: .1, net: 1.5 }]], v: [[xuLM, .3, 1.2, .5, .62, 'len', XB]], fx: [['tia', .3, 1.25, '@chuong', 1.1], ['sang']], c: [1.35, 2.7, 2.3] }],
+  ['mau:den', { v: [[xuLM, -.75, 1.9, .3, .45, 'troi', XB], [b => { b.tr(0, 0, 150, '#3f7aa8', 5); b.trong(() => { b.cong([[-90, -70], [-20, -100], [30, -70], [10, -30], [-50, -20]], '#6fa85a', 0); b.cong([[10, -20], [90, -40], [110, 20], [60, 70], [20, 30]], '#6fa85a', 0); b.c.setLineDash([16, 12]); b.net([[-50, -56], [10, 6], [84, 34]], '#ffe14a', 8, true); b.c.setLineDash([]); b.tr(-50, -56, 11, '#ff5a36', 0); b.tr(84, 34, 11, '#ff5a36', 0); }); }, .25, 1.35, .2, .95, '', { box: [-180, -180, 180, 180], net: 1.6 }]], b: [['CHỤC NGHÌN CÂY SỐ', '@truot', { co: 84, k: .84 }]], c: [1.5, 2.9, 2.6] }],
+  ['dong', { p: [['dan', -.5, .2, 'nghi', 'to', { net: 1.5 }], [KC, .6, .1, 'nghi', 'to', { net: 1.5 }]], fx: [['hoi', .2, 0, 2.6]] }],
+  ['dong', { p: [[KC, -.2, .3, '', 'to', { n: 'Nhà khảo cổ', net: 1.9, camT: 'kinhlup', tt: [80, 70] }]], v: [[xuLM, .75, 1.3, .6, .5, 'troi', XB]], c: [1.5, 2.4, 2] }],
+  ['dong', { p: [[KC, .6, .2, 'lam', 'mo', { cam: 'cuoc', huong: -1, net: 1.5 }], ['dan2', -.75, 0, 'lam', 'mo', { cam: 'cuoc' }]], b: [['ÓC EO', '@ding', { co: 130, k: .66 }], ['1944', '1944', { co: 100, k: .34, y: 2.2, x: -.6, nen: '#2f5a8a' }]], fx: [['bui', 0, '@ding', 1.2, '#a8855c']] }],
+  ['song', { f: S => { cang(S); S.nuoc({ y: .08, song: .04, z: 2.4, rong: 24 }); }, b: [['MỘT THÀNH PHỐ!', '@trong', { co: 100, k: .84, y: 3.2 }]], c: [1.8, 4.2, 3.7] }],
+  ['song', { f: S => { cang(S); S.nuoc({ y: .08, song: .04, z: 2.4, rong: 24 }); S.thuyen({ x: .2, z: .2, dai: 2.4, rong: .7, cao: .35 }); }, p: [['dao', .2, .1, 'nay', 'vui', { y: .25, k: .75 }]], v: [[b => { for (let i = 0; i < 7; i++) b.tr(60 * Math.cos(.4 + i * .39), -20 + 60 * Math.sin(.4 + i * .39), 14, i % 2 ? '#f0c040' : '#e8506a', 4); }, -.9, 1.7, .4, .9, 'troi']], c: [1.55, 3.4, 3.1] }],
+  ['song', { f: cang, b: [['PHÙ NAM', '@lap', { co: 130, k: .74, nen: '#8a5a1c' }]], d: [[['dao', 'dan2', 'ba'], 5, 'nay', 'vui', { cot: 5, dx: .72, z: -.2 }]], c: [1.55, 3.3, 3] }],
+  ['bien', { f: S => { S.thuyenChien(.1, -2.2, { k: 1.1, co: '#e8b02e' }); S.thuyenGiac(-2.9, -5, { k: 1 }); S.thuyenChien(3, -5.6, { k: 1, buom: '#e8a0a0' }); }, fx: [['toe', .2, '@um', 1.3, .1, -.6]], c: [1.8, 4.8, 4.4] }],
+  ['song', { p: [['arap', -.6, .2, 'chi', 'vui', { net: 1.5, camT: 'vang', tt: [40, 60] }], ['dao', .65, .2, 'giu', 'vui', { net: 1.5 }]], v: [['hom', 0, .35, .7, .8]], c: [1.4, 2.8, 2.5] }],
+  ['samac', { d: [[['arap', 'luongha', 'phi2', 'luongha2'], 4, 'di:.3', 'mo', { cot: 4, dx: .82, z: -.3 }]], v: [[xuLM, -1.1, 2.4, .4, .36, 'bay:.8', XB]], c: [1.5, 3.2, 2.9] }],
+  ['song', { v: [[xuLM, 0, 1.6, .4, .95, 'roi', { ...XB, t: .1 }]], fx: [['tia', 0, 1.6, .4, 1.3], ['sang']], c: [1.6, 2.9, 2.5] }],
+  ['baotang', { p: [['hs', -.45, .2, 'giu', 'lem', { net: 1.6 }]], v: [[xuLM, .5, 1.35, .3, .55, 'troi', XB]], fx: [['hoi', 'giữ', .1, 2.6]], c: [1.4, 2.7, 2.4] }],
+]);

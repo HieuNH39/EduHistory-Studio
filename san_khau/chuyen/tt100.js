@@ -1,0 +1,23 @@
+// TT-100 · Câu chuyện thứ một trăm
+import { phim, TR, DO, NV, bocau } from '../phim.js'; import { gau, GB } from './tt72.js';
+const sachlon = (o = {}) => b => { b.gay([[-250, -160], [0, -130], [250, -160], [250, 150], [0, 180], [-250, 150]], '#fbf3dc', 7); b.trong(() => { b.net([[0, -130], [0, 180]], '#a89a80', 6); if (o.so) { b.chu(o.so, 124, 0, 130, '#c6281e', 900); for (let i = 0; i < 7; i++) b.net([[-220, -110 + i * 36], [-30, -90 + i * 36]], '#c8bca0', 6); } if (o.trong) { for (let i = 0; i < 4; i++) b.net([[30, 60 + i * 28], [220, 40 + i * 28]], '#e0d6bc', 5); b.cn(50, -110, 150, 130, '#efe6cc', 4, 8); b.chu('?', 125, -40, 110, '#c8b890', 900); for (let i = 0; i < 7; i++) b.net([[-220, -110 + i * 36], [-30, -90 + i * 36]], '#c8bca0', 6); } }); }, SB = { box: [-270, -180, 270, 200], net: 1.7 };
+const cam = b => { const q = Math.min(1, Math.max(0, (b.t - .35) / .15)); b.c.save(); b.c.scale(1 + .2 * q, 1 - .35 * q); b.tr(0, 0, 60, '#f08a2a', 6); b.net([[0, -58], [8, -78]], '#5f7a3a', 8); b.c.restore(); if (q) for (let i = 0; i < 7; i++) b.tr((i - 3) * 34, -50 - 60 * Math.sin(Math.min(3.1, (b.t - .4) * 4 + i * .2)), 9, '#ffb04a', 3); };
+const anh = b => { b.c.rotate(-.08); b.cn(-100, -120, 200, 240, '#fff', 6, 5); b.trong(() => { b.cn(-82, -102, 164, 160, '#8fc8e8', 0); b.tr(-24, -6, 34, '#f4cfa6', 0); b.tr(40, 0, 30, '#f8dcc4', 0); b.cn(-60, 30, 70, 40, '#ff9a5a', 0, 10); b.cn(12, 34, 62, 40, '#5ac0c8', 0, 10); }); }, AB = { box: [-140, -150, 140, 150], net: 1.7 };
+const guong = b => { b.bd(0, 0, 150, 200, '#c9953a', 9); b.bd(0, 0, 126, 174, '#dff2fa', 6); b.trong(() => { b.net([[-60, -110], [40, -150]], '#fff', 14); b.net([[-80, -50], [70, -120]], '#fff', 9); }); }, UB = { box: [-170, -220, 170, 220], net: 1.7 };
+export const canh = phim([
+  ['mau:do', { v: [[sachlon({ so: '100' }), 0, 1.45, .2, 1, 'hien', { ...SB, t: .1 }]], fx: [['tia', 0, 1.5, '@ding', 1.7], ['sang']], c: [1.5, 2.9, 2.5] }],
+  ['mau:den', { v: [[sachlon({ trong: 1 }), 0, 1.45, .3, 1.15, '', SB]], c: [1.4, 2.7, 1.9, .2] }],
+  ['trieu', { d: [[['vua', 'tuong', 'nutuong', 'quan2', 'hoangde', 'bacsi', 'phi', 'hiepsi'].filter(k => TR[k]), 9, 'nay', 'vui', { cot: 5, dx: .7, dz: .6, z: .3 }]], c: [1.5, 3.2, 2.9] }],
+  ['song', { f: S => { const a = S.thu('voi', { voi: .5, mat: 'vui' }, -.25, -.2, { k: .72, net: 1.4 }); S.moiKhung(t => { a.p.voi = .5 + .5 * Math.sin(t * 5); }); }, v: [[b => bocau(b), .7, 2.4, .3, .8, 'bay:-.2', { box: [-160, -140, 140, 90] }]], c: [1.5, 3.4, 3.1] }],
+  ['samac', { v: [[gau({ mu: 1, mat: 'vui', tp: t => 160 + 12 * Math.sin(t * 9), tt: 14 }), 0, 0, .2, 1, '', GB]], c: [1.4, 2.8, 2.5] }],
+  ['nui:chieu', { d: [[['linh', 'dan', 'minh', 'linhtay', 'aicap', 'co'].filter(k => TR[k]), 6, 'di:.2', 'mo', { cot: 6, dx: .6, z: .1, x: -.3 }]], c: [1.4, 3.3, 3.1] }],
+  ['mau:den', { fx: [['hoi', '@truot', -.7, 2.2, .8], ['hoi', '@truot', 0, 2.5, 1], ['hoi', '@truot', .7, 2.2, .8]], d: [[['linh', 'co', 'linhtay'].filter(k => TR[k]), 3, 'nghi', 'lem', { cot: 3, dx: .85, z: .2 }]], c: [1.45, 2.9, 2.6] }],
+  ['rung:dem', { p: [['bodoi', -.55, .3, 'lam', 'vui', { net: 1.7, cam: 'gay_' }]], v: [['bepco', .45, .3, .3, 1], ['noi', .45, .62, .4, .9]], c: [1.25, 2.8, 2.5] }],
+  ['trieu', { p: [[{ ...TR.be, ao: '#c6502f' }, -.55, .3, 'nay', 'gian', { net: 1.7 }]], v: [[cam, .45, 1.45, .5, 1.05, 'rung', { box: [-130, -150, 130, 90], net: 1.8 }]], fx: [['tia', .45, 1.45, '@bop', 1]], c: [1.4, 2.7, 2.4] }],
+  ['phong', { p: [['hs', -.5, .4, 'giu', 'mo', { net: 1.8, camT: 'dienthoai' }], ['hs2', .55, .3, 'nghi', 'vui', { net: 1.7, camT: 'sach' }]], c: [1.4, 2.7, 2.4] }],
+  ['mau:cam', { v: [[anh, -.6, 1.75, .3, .85, 'hien', { ...AB, t: 'tấm' }], ['thu', .65, 1.85, .4, 1.1, 'hien', { t: 'dòng' }], [b => { b.cong([[0, 90], [-110, -10], [-90, -80], [-30, -84], [0, -44], [30, -84], [90, -80], [110, -10]], '#e8506a', 6); }, 0, .85, .5, .85, 'hien', { t: 'việc', box: [-130, -110, 130, 110], net: 1.7 }]], c: [1.5, 2.9, 2.6] }],
+  ['baotang', { p: [[{ ...TR.nay2, ao: '#c8d8f0', ao2: '#7a5ac8', mautoc: '#7a5ac8' }, -.7, .4, 'nghi', 'to', { net: 1.7 }], [{ ...TR.nay, ao: '#d8f0e0', mautoc: '#3a8a9a' }, .75, .3, 'chitrai', 'to', { net: 1.6 }]], v: [[anh, .05, 1.35, .1, .62, '', AB]], b: [['NĂM 2126', 'trăm', { co: 120, k: .66, nen: '#5a3a9a' }]], c: [1.5, 2.9, 2.6] }],
+  ['baotang', { v: [[anh, 0, 1.5, .3, 1.35, '', AB]], fx: [['lac', '@boom', .05]], c: [1.5, 2.5, 1.8] }],
+  ['mau:tim', { v: [[guong, 0, 1.45, .2, 1, 'hien', { ...UB, t: '@reo' }]], fx: [['tia', 0, 1.5, '@reo', 1.9], ['hoa', '#ffd23f'], ['sang']], c: [1.5, 2.8, 2.4] }],
+  ['mau:den', { v: [[sachlon({ trong: 1 }), 0, 1.25, .2, .95, '', SB], ['but', .6, 1.9, .6, 1.2, 'troi']], fx: [['hoi', 'gì', -.55, 2.7]], c: [1.45, 2.8, 2.3] }],
+]);

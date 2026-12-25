@@ -1,0 +1,24 @@
+// TT-64 · Con voi khóc bên sông Hoá (không vẽ Trần Hưng Đạo: chỉ thấy tay cầm gươm)
+import { phim, TR, DO, NV } from '../phim.js';
+const voiLay = (S, x = .15, z = .1, k = .72, sau = -.42, lun = 0) => { const a = S.thu('voi', { voi: .25, mat: 'mo' }, x, z, { k, net: 1.5, y: sau }); S.moiKhung(t => { a.o.position.y = sau - lun * t + .012 * Math.sin(t * 7); a.p.voi = .2 + .25 * Math.max(0, Math.sin(t * 2.2)); }); const b = S.dat({ mau: '#6a4a30', y: .015 }); b.scale.set(.09, .035, 1); b.position.set(x, .03, z + .05); S.nuoc({ y: .05, z: z + 5.4, rong: 10, m: '#7a5a3c', song: .02 }); return a; };
+const giotNuoc = b => { const y = (b.t * 130) % 200; b.cong([[0, -22 + y], [13, 6 + y], [0, 20 + y], [-13, 6 + y]], '#8fd8f4', 3); };
+const tayGuom = b => { const q = Math.min(1, Math.max(0, (b.t - .25) / .3)); b.c.save(); b.c.rotate(1.9 * (1 - (1 - q) ** 3) - .2); b.gay([[-13, -20], [-13, -300], [0, -350], [13, -300], [13, -20]], '#e4e8ee', 5); b.cn(-40, -26, 80, 18, '#c9953a', 5, 6); b.net([[0, -10], [0, 60]], '#6b4326', 17); b.tr(0, 26, 34, '#f2c79c', 5); b.c.restore(); b.c.save(); b.c.rotate(-.2); b.cong([[-20, 20], [40, 40], [-150, 260], [-240, 200]], '#b5452f', 5); b.c.restore(); };
+const tuongVoi = (S, x, z) => { S.hop(x, 0, z, 1.7, .3, .9, '#a8a294'); S.thu('voi', { col: '#b8b4a8', voi: .1, mat: 'mo' }, x, z, { k: .62, net: 1.4, y: .3, dong: false }); };
+export const canh = phim([
+  ['song', { f: S => voiLay(S, .1, .1, .78, -.3, .16), c: [1.45, 3.3, 3] }],
+  ['song', { f: S => voiLay(S, .75, .1, .72, -.45), d: [[['linh', 'linh2', 'linh3'], 3, 'lam', 'gian', { cot: 3, dx: .55, x: -1.15, z: .4, huong: -1 }]], v: [[b => b.net([[-260, 10], [0, 24], [260, 0]], '#b89a5a', 14, true), -.35, .95, .5, .8, 'rung', { box: [-280, -30, 280, 50] }]], fx: [['bui', -.8, .3, 1, '#8a6a44']], c: [1.4, 3.4, 3.2] }],
+  ['song', { f: S => { const a = voiLay(S, -.95, .2, 1.15, -1.0); a.p.mat = 'mo'; }, v: [[giotNuoc, -.02, .72, .9, .8, '', { box: [-30, -40, 30, 240], net: 1.8, t: '@giot' }]], c: [1.05, 2, 1.7, -.1] }],
+  ['song', { d: [[['linh', 'linh2', 'tuong2', 'linh3'], 10, 'di:.4', 'gian', { cam: 'giao', cot: 5, dx: .7, x: -.3 }]], b: [['NĂM 1288', '1288', { co: 120, k: .7 }]], fx: [['co', -1.3, 2.7, -.8, '#c6281e', 1]], c: [1.55, 3.3, 3] }],
+  ['song', { f: S => voiLay(S, .1, .1, .78, .02, .3), fx: [['toe', .1, .3, 1.5, .05, .4, '#8a6a44'], ['bui', .1, .5, 1.4, '#7a5a3c']], c: [1.5, 3.4, 3.1] }],
+  ['song', { f: S => { voiLay(S, .2, -.2, .74, -.5); const n = S.nuoc({ y: .02, z: 4.4, rong: 9.6, song: .07, v: 2 }); S.moiKhung(t => { n.position.y = .02 + .2 * Math.min(1, t / 1.4); }); }, c: [1.4, 3.3, 3] }],
+  ['song', { f: S => voiLay(S, .8, .1, .72, -.5), p: [['linh2', -.9, .4, 'lam', 'gian', { net: 1.4, cam: b => b.net([[0, 160], [0, -160]], '#8a6038', 26) }], ['dan', -.2, .55, 'lam', 'gian', { net: 1.4 }]], fx: [['bui', 0, .4, 1.2, '#8a6a44']], c: [1.4, 3.2, 2.9] }],
+  ['song', { p: [['linh', -.55, .3, 'lac', 'buon', { net: 1.7 }], ['linh3', .55, .3, 'lac', 'buon', { net: 1.7 }]], c: [1.4, 2.6, 2.4] }],
+  ['song', { f: S => voiLay(S, .9, -.8, .62, -.4), d: [[['linh', 'linh2', 'linh3'], 4, 'di:.35', 'buon', { cam: 'giao', cot: 4, dx: .6, x: -1, z: .3, huong: -1 }]], c: [1.45, 3.4, 3.1] }],
+  ['song:chieu', { v: [[tayGuom, -.35, 1.75, .3, 1, '', { box: [-380, -380, 380, 300], net: 1.5 }]], fx: [['tia', .5, 1.4, '@dao', .9]], c: [1.45, 2.9, 2.6] }],
+  ['song:chieu', { d: [[['linh', 'tuong2', 'linh2', 'linh3'], 8, 'nay', 'gian', { cot: 4, dx: .78, z: -.2, cam: 'giao' }]], v: [['guom', 0, 1.15, .8, 1.5, 'rung', { net: 1.7 }]], fx: [['tia', 0, 1.6, 'thắng', 1.5]], c: [1.55, 3, 2.6] }],
+  ['song', { p: [['linh2', -.6, .4, 'di:.4', 'gian', { net: 1.6, cam: 'giao' }], ['linh', .3, .3, 'di:.4', 'gian', { net: 1.6, cam: 'giao' }]], c: [1.4, 2.8, 2.6] }],
+  ['bien', { f: S => { for (const [x, z] of [[-1.5, .8], [-.7, .3], [.3, .9], [1.2, .4]]) { const c = S.tru(x, -.2, z, .05, 1.1, '#6b4326'); c.rotation.z = -.35; } S.thuyenGiac(.3, -2.6, { k: 1.05 }); S.thuyenGiac(-2.6, -5, { k: 1 }); }, fx: [['toe', .2, '@um', 1.8, .2, -.8], ['lac', '@um', .1], ['lua', .5, .6, -2.4, 1.2]], b: [['BẠCH ĐẰNG', 'Bạch', { co: 116, k: .8, y: 3.4 }]], c: [1.7, 4.1, 3.7] }],
+  ['song', { f: S => tuongVoi(S, 0, -.6), fx: [['tia', 0, 1.7, '@lap', 1.4], ['hoa', '#ffb0c8']], b: [['BẾN TƯỢNG', '@lap', { co: 112, k: .76, nen: '#2f7a5a' }]], c: [1.55, 3.4, 3.1] }],
+  ['song', { f: S => { const a = S.thu('voi', { voi: 0, mat: 'vui' }, -.15, 0, { k: .8, net: 1.5 }); S.moiKhung(t => { a.p.voi = .5 + .5 * Math.sin(t * 4); }); }, b: [['TƯỢNG = VOI', 'voi', { co: 104, k: .78 }]], fx: [['sang']], c: [1.6, 3.4, 3.1] }],
+  ['lang', { p: [['hs2', -.7, .3, 'giu', 'vui', { net: 1.6 }], ['hs', .75, .2, 'nghi', 'mo', { net: 1.5 }]], v: [['meo', .05, .3, .7, .9]], fx: [['hoi', 'nào', 0, 2.6]], c: [1.4, 2.8, 2.5] }],
+]);

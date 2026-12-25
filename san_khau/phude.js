@@ -12,7 +12,21 @@ export class PhuDe {
     for (const e of D) { const T = dai(e.tu), n = Math.max(1, Math.ceil(T / 18)), moc = T / n; let c = [], da = 0; for (const [i, x] of e.tu.entries()) { c.push(x); da += x.w.length + 1; const con = e.tu.length - i - 1; if (con && da + (e.tu[i + 1].w.length + 1) / 2 > moc * ((D.dem ?? 0) + 1)) { G.push({ t: c[0].a, tu: c, ng: c[0].g }); c = []; D.dem = (D.dem ?? 0) + 1; } } if (c.length) G.push({ t: c[0].a, tu: c, ng: c[0].g }); D.dem = 0; }
     G.forEach((q, i) => { const e = q.tu.at(-1).b, n = G[i + 1]?.t ?? 1e9; q.het = Math.min(n, e + .4); });
   }
+  // khung hình + nhịp khựng (tối viền, đẩy sát lại, ba chấm theo nhịp tim) + màn "CÒN TIẾP…"
+  nen(c, cv, t) {
+    const { W, H, L } = this, k = W / 1080; let z = 1, toi = 0; const h = (L.hen || []).find(([a, b]) => t >= a && t < b);
+    if (h) { const u = (t - h[0]) / (h[1] - h[0]); toi = em(Math.min(1, u * 3.2)) * .8; z = 1 + .085 * em(u) + .012 * Math.exp(-(((t - h[0] - .06) % .56) * 9)); }
+    if (L.nhu) { const v = t - L.ngat; toi = v < 0 ? .3 : 1; z = v < 0 ? 1.02 + .05 * t / L.ngat : 1.07 + .05 * Math.exp(-v * 7); }
+    c.save(); if (z !== 1) { c.translate(W / 2, H * .46); c.scale(z, z); c.translate(-W / 2, -H * .46); } c.drawImage(cv, 0, 0, W, H); c.restore();
+    if (toi) { const g = c.createRadialGradient(W / 2, H * .46, W * .2, W / 2, H * .46, H * .62); g.addColorStop(0, `rgba(8,4,14,${.12 * toi})`); g.addColorStop(.55, `rgba(8,4,14,${.62 * toi})`); g.addColorStop(1, `rgba(8,4,14,${.93 * toi})`); c.fillStyle = g; c.fillRect(0, 0, W, H); }
+    c.save(); c.scale(k, k); c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round';
+    if (h) for (let i = 0; i < 3; i++) { const q = nay((t - h[0] - .08 - i * .27) / .2); if (q > .02) { c.save(); c.translate(540 + (i - 1) * 104, 1330); c.scale(q, q); c.beginPath(); c.arc(0, 0, 32, 0, 7); c.fillStyle = '#ffd52e'; c.strokeStyle = '#120c0a'; c.lineWidth = 17; c.stroke(); c.fill(); c.restore(); } }
+    if (L.nhu) { const v = t - L.ngat; if (v < 0 && L.lien) {} else if (v < 0) { const q = nay((t - .05) / .3); c.save(); c.translate(540, 330); c.rotate(-.03); c.scale(q, q); c.fillStyle = '#fbf7ee'; c.beginPath(); c.roundRect(-236, -70, 472, 140, 34); c.fill(); c.fillStyle = '#e3213a'; c.beginPath(); c.roundRect(-222, -56, 444, 112, 26); c.fill(); c.font = '900 78px BVP'; c.fillStyle = '#fff'; c.fillText('TẬP SAU', 0, 5); c.restore(); }
+      else { c.fillStyle = `rgba(6,3,12,${.5 * Math.min(1, v * 6)})`; c.fillRect(0, 0, 1080, 1920); const q = 1 + .9 * Math.exp(-v * 16); c.save(); c.translate(540, 900); c.rotate(-.045); c.scale(q, q); c.font = '900 158px BVP'; c.strokeStyle = '#120c0a'; c.lineWidth = 40; c.strokeText('CÒN TIẾP', 0, 0); c.fillStyle = '#ffd52e'; c.fillText('CÒN TIẾP', 0, 0); for (let i = 0; i < 3; i++) { const p = nay((v - .3 - i * .2) / .18); if (p > .02) { c.beginPath(); c.arc((i - 1) * 86, 150, 25 * p, 0, 7); c.lineWidth = 16; c.stroke(); c.fill(); } } c.restore(); } }
+    c.restore();
+  }
   ve(c, t) {
+    if (this.L.nhu && t >= this.L.ngat) return;
     const { W, H, L } = this, k = W / 1080; c.save(); c.scale(k, k); c.lineJoin = 'round'; c.textBaseline = 'alphabetic';
     const g = this.G.find(q => t >= q.t - .03 && t < q.het - .03); if (g) {
       const size = 88, max = 900; let dong; c.textAlign = 'center'; const O = g.tu.map(x => { const s = x.n ? size * 1.16 : size; c.font = `900 ${s}px BVP`; return { x, s, w: c.measureText(x.w).width, sp: s * (x.n ? .34 : .29) }; });

@@ -8,11 +8,11 @@ export { T };
 export const vl = (o = {}) => { const { roughness: r = .85, metalness, envMapIntensity, ...k } = o; return r < .5 ? new T.MeshPhongMaterial({ ...k, shininess: 14 + 120 * (.5 - r), specular: new T.Color(.5, .47, .4).multiplyScalar(1.1 - r) }) : new T.MeshLambertMaterial(k); };
 const FS = `varying vec2 v;void main(){v=uv;gl_Position=vec4(position.xy,0.,1.);}`;
 export class May {
-  constructor(cv, W0 = 1080, H0 = 1920, tiLe = 5 / 6) {
+  constructor(cv, W0 = 1080, H0 = 1920, tiLe = window.TILE || 5 / 6) {
     const W = Math.round(W0 * tiLe / 4) * 4, H = Math.round(H0 * tiLe / 4) * 4; this.W = W; this.H = H; const r = this.r = new T.WebGLRenderer({ canvas: cv, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
-    r.setPixelRatio(1); r.setSize(W0, H0, false); r.shadowMap.enabled = true; r.shadowMap.type = T.BasicShadowMap; r.toneMapping = T.NoToneMapping; r.outputColorSpace = T.LinearSRGBColorSpace;
+    r.setPixelRatio(1); r.setSize(window.NGUYEN ? W0 : W, window.NGUYEN ? H0 : H, false); r.shadowMap.enabled = true; r.shadowMap.type = T.BasicShadowMap; r.toneMapping = T.NoToneMapping; r.outputColorSpace = T.LinearSRGBColorSpace;
     const rt = (w, h, o = {}) => new T.WebGLRenderTarget(w, h, { type: T.HalfFloatType, minFilter: T.LinearFilter, magFilter: T.LinearFilter, ...o });
-    this.goc = rt(W, H, { samples: 4, depthBuffer: true }); this.goc.depthTexture = new T.DepthTexture(W, H, T.UnsignedIntType);
+    this.goc = rt(W, H, { samples: window.MAU ?? 0, depthBuffer: true }); this.goc.depthTexture = new T.DepthTexture(W, H, T.UnsignedIntType);
     const w2 = W >> 1, h2 = H >> 1, w4 = W >> 2, h4 = H >> 2; this.nua = rt(w2, h2); this.nua2 = rt(w2, h2); this.b1 = rt(w4, h4); this.b2 = rt(w4, h4);
     this.cam2 = new T.OrthographicCamera(-1, 1, 1, -1, 0, 1); this.q = new T.Mesh(new T.PlaneGeometry(2, 2)); this.s2 = new T.Scene(); this.s2.add(this.q);
     const U = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, { value: v }])); const m = (u, f) => new T.ShaderMaterial({ uniforms: U(u), vertexShader: FS, fragmentShader: 'varying vec2 v;' + f, depthTest: false, depthWrite: false });

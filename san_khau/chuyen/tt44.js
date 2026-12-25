@@ -1,0 +1,22 @@
+// TT-44 · Trần Thủ Độ 1258
+import { phim, TR } from '../phim.js';
+const DO_ = { ...TR.tuong, ao: '#7a2f3a', ao2: '#e8c25a', mu: 'chuon', kieu: 'dam', rau: 'dai', rauTrang: 1 }, RUN = { ...TR.quan3, rau: 'ria' };
+const khoang = S => { S.troi(['#1f2a44', '#4a5a7a', '#a89a94'], '#5a6680', 10, 46); S.nang({ mau: '#ffd8a0', manh: 2.8, tu: [3, 6, 6], nen: .75, r: 7 }); S.nuoc({ y: -.5, song: .06, z: -20, rong: 90, m: '#2a4a66' }); S.hop(0, -.12, 0, 7, .12, 3.4, '#8a5a34'); S.hop(0, 0, -1.7, 7, .55, .12, '#a84a2c'); for (const x of [-2, 2]) S.tru(x, 0, -1.6, .07, 3.6, '#7a4a2a'); S.hop(0, 3.4, -.6, 5.4, .1, 2.8, '#6b4326'); S.denlong(-1.2, 2.9, -1, { sang_: 2.6, k: .8 }); S.denlong(1.2, 2.9, -1, { sang_: 2.6, k: .8 }); };
+import { NEN } from '../phim.js'; NEN.khoang = khoang;
+export const canh = phim([
+  ['nui:chieu', { d: [[['giac', 'giac2'], 14, 'buoc:.55', 'gian', { cam: 'giao', cot: 5, dx: .74 }]], fx: [['bui', 0, .05, 2.6, '#c9ac88'], ['co', -1.3, 3, -1.8, '#4a4f6a', 1], ['co', 1.2, 3.1, -2.2, '#4a4f6a', 1]], c: [1.45, 3.4, 2.9] }],
+  ['khoang', { p: [['vua', 0, .2, 'nghi', 'buon', { net: 2 }]], b: [['ĐÁNH?', 'đánh', { x: -.5, y: 2.6, k: .36, co: 110, nen: '#1f5f9f' }], ['HÀNG?', 'hàng', { x: .5, y: 2.6, k: .36, co: 110 }]], c: [1.5, 2.6, 2.2] }],
+  ['khoang', { p: [[DO_, 0, .3, 'khoanh', 'gian', { net: 2.1 }]], fx: [['lac', 'một', .04]], c: [1.6, 2.1, 1.5] }],
+  ['dong:chieu', { v: [[b => { b.c.scale(1, 1); }, 0, 0, -9, .01]], f: S => { for (let i = 0; i < 4; i++) { const g = S.thu('ngua', { di: 0, cuoi: b => {} }, -2 + i * .3, -i * .9, { k: .55, net: 1.1 }), r = S.nguoi({ ...TR[i % 2 ? 'giac2' : 'giac'], mat: 'gian', tp: [120, 10] }, -2, -i * .9, { k: .5, net: 1 }); S.moiKhung(t => { const x = -1.9 + i * .75 + 1.1 * t; g.o.position.x = x; g.p.di = t * 15 + i; r.o.position.set(x - .03, .42 + .05 * Math.abs(Math.sin(t * 15 + i)), -i * .9 + .02); }); } }, b: [['1258', '1258', { co: 130 }]], fx: [['bui', -.4, .2, 2, '#d9c49a']], c: [1.3, 3.5, 3.2] }],
+  ['song', { f: S => { S.nuoc({ y: .1, song: .06, z: 2, rong: 22 }); S.thuyen({ x: 0, z: -.3, dai: 4.6, rong: 1.2, cao: .6, m: '#a84a2c', son: '#e8b84a' }); }, p: [['vua', -.2, -.5, 'nay', 'buon', { y: .3, k: .85 }], ['quan', .75, -.6, 'nay', 'buon', { y: .3, k: .8 }], ['quan2', -1.1, -.6, 'nay', 'buon', { y: .3, k: .8 }]], c: [1.6, 3.4, 3.1] }],
+  ['khoang', { p: [['vua', -.75, .1, 'chi', 'mo', { net: 1.5 }], [RUN, .72, .2, 'run', 'to', { net: 1.6 }]] , c: [1.45, 2.8, 2.5] }],
+  ['khoang', { p: [[RUN, .75, .2, '', 'nham', { net: 1.6, tt: [70, 10] }]], v: [[b => { b.cn(-170, -110, 340, 200, '#8a5a34', 5, 6); b.trong(() => { b.net([[-160, -40], [160, -40]], '#6b4326', 4); b.net([[-160, 30], [160, 30]], '#6b4326', 4); const s = 'NHẬP TỐNG', n = Math.min(s.length, Math.max(0, Math.floor((b.t - .5) * 9))); b.chu(s.slice(0, n), 0, -6, 48, '#bfe3f5', 900); }); }, -.3, 1.5, .55, .74, '', { box: [-190, -130, 190, 110], net: 1.8 }]], c: [1.45, 2.6, 2.1] }],
+  ['song', { p: [[RUN, -1.1, .2, 'chay:.9', 'to', { huong: 1 }]], b: [['CHẠY SANG NƯỚC TỐNG?!', .3, { co: 80, k: .86, nen: '#5a4a8a' }]], c: [1.4, 3, 2.7] }],
+  ['khoang', { p: [['vua', -.7, 0, '', 'mo', { net: 1.5 }], [DO_, .68, .2, 'khoanh', 'mo', { net: 1.6 }]], b: [['TRẦN THỦ ĐỘ', '@trong', { co: 100, k: .8 }]], c: [1.5, 2.8, 2.4] }],
+  ['khoang', { p: [[DO_, 0, .4, '', 'gian', { n: 'Trần Thủ Độ', net: 2.2 }]], fx: [['lac', '@boom', .1], ['tia', 0, 1.7, '@boom', 1.1]], c: [1.6, 2.2, 1.6] }],
+  ['khoang', { p: [['vua', 0, .2, 'reo', 'vui', { net: 1.6, t: '@lua' }], ['quan', -.95, -.2, 'reo', 'vui', { t: '@lua' }], ['quan2', .95, -.2, 'reo', 'vui', { t: '@lua' }]], fx: [['tia', 0, 1.5, '@lua', 1.2]] }],
+  ['song', { p: [['tuong', 0, .5, 'danh', 'gian', { cam: 'guom', net: 1.6 }]], d: [[['linh', 'linh2', 'linh3'], 9, 'chay:.35', 'gian', { cam: 'giao', cot: 4, dx: .8 }]], b: [['ĐÔNG BỘ ĐẦU', 'phản', { co: 100, k: .84 }]], fx: [['bui', 0, .1, 1.8], ['co', -1.1, 2.8, -1, '#c6281e', 1]], c: [1.5, 3.2, 2.9] }],
+  ['nui', { d: [[['giac', 'giac2'], 9, 'chay:1.1', 'to', { huong: 1, cot: 4, dx: .7, x: -.6 }]], fx: [['bui', -.6, .05, 2, '#d9c49a'], ['lac', .1, .05]], c: [1.35, 3.2, 3] }],
+  ['song', { p: [[DO_, 0, .3, 'gat', 'vui', { net: 1.9 }]], fx: [['hoi', 'nào', .8, 2.5], ['co', -1.1, 2.7, -1, '#c6281e', .9]], c: [1.5, 2.6, 2.2] }],
+  ['song', { p: [['hs', -.5, .3, 'nghi', 'mo', { net: 1.6 }], ['hs2', .5, .3, 'nay', 'vui', { net: 1.6 }]], fx: [['hoi', .3, 0, 2.6]], c: [1.35, 2.6, 2.3] }],
+]);

@@ -345,3 +345,8 @@ chuyen("TT-40", "Muốn làm quan? Chặt ngón chân!", "Want the Job? Lose a T
   ["kc", "| Từ đó, không ai dám đến nhà ông {sai}*xin xỏ việc riêng*."],
   ["kc", "| Bạn chấm cách xử lí này mấy điểm?"]],
  ["Want to be an official? Fine! But first… chop off a toe!", "The man who set that condition was Tran Thu Do, grand chancellor of the Tran court.", "The chronicle says someone asked his wife to get him a small village post. He listened… and nodded!", "Yes, that's me, sir! Thank you, Grand Chancellor!", "My wife asked on your behalf, so you must look different from the others. Cut off a toe as a mark!", "The man went pale and begged and begged until he was let go.", "From then on nobody dared come to his house asking for favours.", "How many points would you give this solution?"], TD)
+
+NHU = {}   # đoạn hé tập sau, xem nhu.py
+import kich_ban_2   # TT-41 trở đi (từ 25/12/2026)
+import kich_ban_3   # TT-61 → TT-80
+import nhu   # nhịp khựng {hen} cho TT-41+ và đoạn hé tập sau
